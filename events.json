@@ -1,41 +1,41 @@
 {
- "generatedAt": "2026-11-29 03:36 北京时间",
+ "generatedAt": "2026-11-29 13:54 北京时间",
  "count": 202,
  "health": {
   "curated": {
    "status": "ok",
    "count": 60,
-   "last_success": "2026-11-28"
+   "last_success": "2026-11-29"
   },
   "maoyan": {
    "status": "ok",
    "count": 72,
-   "last_success": "2026-11-28"
+   "last_success": "2026-11-29"
   },
   "jufair": {
    "status": "ok",
    "count": 122,
-   "last_success": "2026-11-28"
+   "last_success": "2026-11-29"
   },
   "shcstheatre": {
    "status": "ok",
    "count": 7,
-   "last_success": "2026-11-28"
+   "last_success": "2026-11-29"
   },
   "jussevent": {
    "status": "ok",
    "count": 155,
-   "last_success": "2026-11-28"
+   "last_success": "2026-11-29"
   },
   "cnrelay": {
    "status": "ok",
    "count": 4,
-   "last_success": "2026-11-28"
+   "last_success": "2026-11-29"
   },
   "wenhuayun": {
    "status": "ok",
    "count": 0,
-   "last_success": "2026-11-28"
+   "last_success": "2026-11-29"
   }
  },
  "events": [
@@ -1309,6 +1309,27 @@
    "sessions": []
   },
   {
+   "title": "荔枝超级演唱会上海站",
+   "type": "演出",
+   "venue": "上海虹口足球场",
+   "district": "",
+   "start_date": "2026-12-05",
+   "end_date": "",
+   "open_ticket_time": "",
+   "price_range": "",
+   "kid_friendly": false,
+   "age_range": "",
+   "tags": [],
+   "official_url": "https://search.damai.cn/search.html?keyword=%E8%8D%94%E6%9E%9D%E8%B6%85%E7%BA%A7",
+   "featured": false,
+   "note": "",
+   "first_seen": "2026-11-25",
+   "kind": "临时",
+   "audience": "公众",
+   "kid_unfit": false,
+   "sessions": []
+  },
+  {
    "title": "虞书欣U&S 心迹巡回演唱会-上海站",
    "type": "演出",
    "venue": "浦发银行东方体育中心",
@@ -1345,27 +1366,6 @@
    "featured": false,
    "note": "",
    "first_seen": "2026-11-13",
-   "kind": "临时",
-   "audience": "公众",
-   "kid_unfit": false,
-   "sessions": []
-  },
-  {
-   "title": "荔枝超级演唱会上海站",
-   "type": "演出",
-   "venue": "上海虹口足球场",
-   "district": "",
-   "start_date": "2026-12-05",
-   "end_date": "",
-   "open_ticket_time": "",
-   "price_range": "",
-   "kid_friendly": false,
-   "age_range": "",
-   "tags": [],
-   "official_url": "https://search.damai.cn/search.html?keyword=%E8%8D%94%E6%9E%9D%E8%B6%85%E7%BA%A7",
-   "featured": false,
-   "note": "",
-   "first_seen": "2026-11-25",
    "kind": "临时",
    "audience": "公众",
    "kid_unfit": false,
@@ -1542,27 +1542,6 @@
    "sessions": []
   },
   {
-   "title": "开心麻花爆笑奇谈大戏《开心聊斋·三生PLUS》",
-   "type": "演出",
-   "venue": "上海艺海剧院",
-   "district": "",
-   "start_date": "2026-11-29",
-   "end_date": "",
-   "open_ticket_time": "",
-   "price_range": "",
-   "kid_friendly": false,
-   "age_range": "",
-   "tags": [],
-   "official_url": "https://search.damai.cn/search.html?keyword=%E5%BC%80%E5%BF%83%E9%BA%BB%E8%8A%B1%E7%88%86%E7%AC%91%E5%A5%87%E8%B0%88%E5%A4%A7%E6%88%8F%20%E5%BC%80%E5%BF%83%E8%81%8A%E6%96%8B%20%E4%B8%89%E7%94%9FPLUS",
-   "featured": false,
-   "note": "",
-   "first_seen": "2026-11-28",
-   "kind": "临时",
-   "audience": "公众",
-   "kid_unfit": false,
-   "sessions": []
-  },
-  {
    "title": "开心麻花2027贺岁音乐剧《英雄本色》—永不褪色的港影巅峰",
    "type": "演出",
    "venue": "黄浦文化中心·大上海剧场",
@@ -1575,6 +1554,27 @@
    "age_range": "",
    "tags": [],
    "official_url": "https://search.damai.cn/search.html?keyword=%E5%BC%80%E5%BF%83%E9%BA%BB%E8%8A%B1%20%E8%B4%BA%E5%B2%81%E9%9F%B3%E4%B9%90%E5%89%A7%20%E8%8B%B1%E9%9B%84%E6%9C%AC%E8%89%B2%20%E6%B0%B8%E4%B8%8D%E8%A4%AA%E8%89%B2%E7%9A%84%E6%B8%AF%E5%BD%B1%E5%B7%85",
+   "featured": false,
+   "note": "",
+   "first_seen": "2026-11-28",
+   "kind": "临时",
+   "audience": "公众",
+   "kid_unfit": false,
+   "sessions": []
+  },
+  {
+   "title": "开心麻花爆笑奇谈大戏《开心聊斋·三生PLUS》",
+   "type": "演出",
+   "venue": "上海艺海剧院",
+   "district": "",
+   "start_date": "2026-11-29",
+   "end_date": "",
+   "open_ticket_time": "",
+   "price_range": "",
+   "kid_friendly": false,
+   "age_range": "",
+   "tags": [],
+   "official_url": "https://search.damai.cn/search.html?keyword=%E5%BC%80%E5%BF%83%E9%BA%BB%E8%8A%B1%E7%88%86%E7%AC%91%E5%A5%87%E8%B0%88%E5%A4%A7%E6%88%8F%20%E5%BC%80%E5%BF%83%E8%81%8A%E6%96%8B%20%E4%B8%89%E7%94%9FPLUS",
    "featured": false,
    "note": "",
    "first_seen": "2026-11-28",
@@ -1691,27 +1691,6 @@
    "sessions": []
   },
   {
-   "title": "塑我此生：贾科梅蒂艺术大展",
-   "type": "演出",
-   "venue": "【上海民生现代美术馆】塑我此生：贾科梅蒂艺术大展",
-   "district": "",
-   "start_date": "2026-07-17",
-   "end_date": "2026-12-06",
-   "open_ticket_time": "",
-   "price_range": "",
-   "kid_friendly": false,
-   "age_range": "",
-   "tags": [],
-   "official_url": "https://search.damai.cn/search.html?keyword=%E5%A1%91%E6%88%91%E6%AD%A4%E7%94%9F%EF%BC%9A%E8%B4%BE%E7%A7%91%E6%A2%85%E8%92%82%E8%89%BA%E6%9C%AF%E5%A4%A7%E5%B1%95",
-   "featured": false,
-   "note": "",
-   "first_seen": "2026-06-22",
-   "kind": "临时",
-   "audience": "公众",
-   "kid_unfit": false,
-   "sessions": []
-  },
-  {
    "title": "中国国家地理·探索 极致发现科学艺术影像展",
    "type": "演出",
    "venue": "「2026版」中国国家地理·探索 极致发现科学艺术影像展",
@@ -1727,6 +1706,27 @@
    "featured": false,
    "note": "",
    "first_seen": "2026-07-13",
+   "kind": "临时",
+   "audience": "公众",
+   "kid_unfit": false,
+   "sessions": []
+  },
+  {
+   "title": "塑我此生：贾科梅蒂艺术大展",
+   "type": "演出",
+   "venue": "【上海民生现代美术馆】塑我此生：贾科梅蒂艺术大展",
+   "district": "",
+   "start_date": "2026-07-17",
+   "end_date": "2026-12-06",
+   "open_ticket_time": "",
+   "price_range": "",
+   "kid_friendly": false,
+   "age_range": "",
+   "tags": [],
+   "official_url": "https://search.damai.cn/search.html?keyword=%E5%A1%91%E6%88%91%E6%AD%A4%E7%94%9F%EF%BC%9A%E8%B4%BE%E7%A7%91%E6%A2%85%E8%92%82%E8%89%BA%E6%9C%AF%E5%A4%A7%E5%B1%95",
+   "featured": false,
+   "note": "",
+   "first_seen": "2026-06-22",
    "kind": "临时",
    "audience": "公众",
    "kid_unfit": false,
@@ -1754,27 +1754,6 @@
    "sessions": []
   },
   {
-   "title": "Johnny Depp：2026上海“边缘形象”艺术展",
-   "type": "演出",
-   "venue": "Johnny Depp·2026上海边缘形象艺术展",
-   "district": "",
-   "start_date": "2026-08-15",
-   "end_date": "2026-12-13",
-   "open_ticket_time": "",
-   "price_range": "",
-   "kid_friendly": false,
-   "age_range": "",
-   "tags": [],
-   "official_url": "https://search.damai.cn/search.html?keyword=Johnny%20Depp%EF%BC%9A%20%E4%B8%8A%E6%B5%B7%E2%80%9C%E8%BE%B9%E7%BC%98%E5%BD%A2%E8%B1%A1%E2%80%9D%E8%89%BA%E6%9C%AF%E5%B1%95",
-   "featured": false,
-   "note": "",
-   "first_seen": "2026-07-31",
-   "kind": "临时",
-   "audience": "公众",
-   "kid_unfit": false,
-   "sessions": []
-  },
-  {
    "title": "《我的世界-实境探险》",
    "type": "演出",
    "venue": "我的世界·实境探险",
@@ -1790,6 +1769,27 @@
    "featured": false,
    "note": "",
    "first_seen": "2026-10-23",
+   "kind": "临时",
+   "audience": "公众",
+   "kid_unfit": false,
+   "sessions": []
+  },
+  {
+   "title": "Johnny Depp：2026上海“边缘形象”艺术展",
+   "type": "演出",
+   "venue": "Johnny Depp·2026上海边缘形象艺术展",
+   "district": "",
+   "start_date": "2026-08-15",
+   "end_date": "2026-12-13",
+   "open_ticket_time": "",
+   "price_range": "",
+   "kid_friendly": false,
+   "age_range": "",
+   "tags": [],
+   "official_url": "https://search.damai.cn/search.html?keyword=Johnny%20Depp%EF%BC%9A%20%E4%B8%8A%E6%B5%B7%E2%80%9C%E8%BE%B9%E7%BC%98%E5%BD%A2%E8%B1%A1%E2%80%9D%E8%89%BA%E6%9C%AF%E5%B1%95",
+   "featured": false,
+   "note": "",
+   "first_seen": "2026-07-31",
    "kind": "临时",
    "audience": "公众",
    "kid_unfit": false,
@@ -1823,7 +1823,7 @@
    "type": "演出",
    "venue": "喜剧玩家",
    "district": "",
-   "start_date": "2026-11-29",
+   "start_date": "2026-12-05",
    "end_date": "2026-12-27",
    "open_ticket_time": "",
    "price_range": "",
@@ -1835,7 +1835,7 @@
    "official_url": "https://search.damai.cn/search.html?keyword=%E4%BA%B2%E5%AD%90%E9%AD%94%E6%9C%AF%20%E6%B2%89%E6%B5%B8%E4%BA%92%E5%8A%A8%E4%B8%A8%E7%88%86%E7%AC%91%E5%96%9C%E5%89%A7%E9%AD%94%E6%9C%AF%E4%B8%A8%E6%B7%AE%E6%B5%B7%E8%B7%AF%E5%BF%85%E7%9C%8B%E4%BA%B2%E5%AD%90",
    "featured": false,
    "note": "",
-   "first_seen": "2026-11-28",
+   "first_seen": "2026-11-29",
    "kind": "临时",
    "audience": "公众",
    "kid_unfit": false,
@@ -2039,27 +2039,6 @@
    "sessions": []
   },
   {
-   "title": "京剧《大唐贵妃》",
-   "type": "演出",
-   "venue": "上海大歌剧院",
-   "district": "",
-   "start_date": "2026-12-04",
-   "end_date": "",
-   "open_ticket_time": "",
-   "price_range": "",
-   "kid_friendly": false,
-   "age_range": "",
-   "tags": [],
-   "official_url": "https://search.damai.cn/search.html?keyword=%E4%BA%AC%E5%89%A7%20%E5%A4%A7%E5%94%90%E8%B4%B5%E5%A6%83",
-   "featured": false,
-   "note": "",
-   "first_seen": "2026-11-12",
-   "kind": "临时",
-   "audience": "公众",
-   "kid_unfit": false,
-   "sessions": []
-  },
-  {
    "title": "滑稽舞台剧《72国房客》",
    "type": "演出",
    "venue": "兰心大戏院",
@@ -2075,6 +2054,27 @@
    "featured": false,
    "note": "",
    "first_seen": "2026-10-12",
+   "kind": "临时",
+   "audience": "公众",
+   "kid_unfit": false,
+   "sessions": []
+  },
+  {
+   "title": "京剧《大唐贵妃》",
+   "type": "演出",
+   "venue": "上海大歌剧院",
+   "district": "",
+   "start_date": "2026-12-04",
+   "end_date": "",
+   "open_ticket_time": "",
+   "price_range": "",
+   "kid_friendly": false,
+   "age_range": "",
+   "tags": [],
+   "official_url": "https://search.damai.cn/search.html?keyword=%E4%BA%AC%E5%89%A7%20%E5%A4%A7%E5%94%90%E8%B4%B5%E5%A6%83",
+   "featured": false,
+   "note": "",
+   "first_seen": "2026-11-12",
    "kind": "临时",
    "audience": "公众",
    "kid_unfit": false,
@@ -2356,27 +2356,6 @@
    "sessions": []
   },
   {
-   "title": "舞剧《永不消逝的电波》",
-   "type": "演出",
-   "venue": "上海大歌剧院",
-   "district": "",
-   "start_date": "2027-01-16",
-   "end_date": "",
-   "open_ticket_time": "",
-   "price_range": "",
-   "kid_friendly": false,
-   "age_range": "",
-   "tags": [],
-   "official_url": "https://search.damai.cn/search.html?keyword=%E8%88%9E%E5%89%A7%20%E6%B0%B8%E4%B8%8D%E6%B6%88%E9%80%9D%E7%9A%84%E7%94%B5%E6%B3%A2",
-   "featured": false,
-   "note": "",
-   "first_seen": "2026-11-21",
-   "kind": "临时",
-   "audience": "公众",
-   "kid_unfit": false,
-   "sessions": []
-  },
-  {
    "title": "《足尖上的200年》——芭蕾明星精品荟萃",
    "type": "演出",
    "venue": "上海东方艺术中心",
@@ -2452,6 +2431,27 @@
    "age_range": "",
    "tags": [],
    "official_url": "https://search.damai.cn/search.html?keyword=%E2%80%9C%E6%A1%83%E6%9D%8E%E7%86%A0%E7%86%A0%E2%80%9D%E7%AC%AC%E5%8D%81%E5%9B%9B%E5%B1%8A%E2%80%9C%E6%A1%83%E6%9D%8E%E6%9D%AF%E2%80%9D%E5%8E%9F%E5%88%9B%E4%BD%9C%E5%93%81",
+   "featured": false,
+   "note": "",
+   "first_seen": "2026-11-25",
+   "kind": "临时",
+   "audience": "公众",
+   "kid_unfit": false,
+   "sessions": []
+  },
+  {
+   "title": "肢体剧场《34°》",
+   "type": "演出",
+   "venue": "上海国际舞蹈中心",
+   "district": "",
+   "start_date": "2026-12-12",
+   "end_date": "",
+   "open_ticket_time": "",
+   "price_range": "",
+   "kid_friendly": false,
+   "age_range": "",
+   "tags": [],
+   "official_url": "https://search.damai.cn/search.html?keyword=%E8%82%A2%E4%BD%93%E5%89%A7%E5%9C%BA%2034%C2%B0",
    "featured": false,
    "note": "",
    "first_seen": "2026-11-25",
@@ -2831,52 +2831,6 @@
    "sessions": []
   },
   {
-   "title": "上海国际储能技术展",
-   "type": "展会",
-   "venue": "新国际博览中心",
-   "district": "",
-   "start_date": "2026-12-03",
-   "end_date": "",
-   "open_ticket_time": "",
-   "price_range": "",
-   "kid_friendly": false,
-   "age_range": "",
-   "tags": [
-    "国际"
-   ],
-   "official_url": "https://www.jufair.com/exhibition/es-shanghai/",
-   "featured": false,
-   "note": "",
-   "first_seen": "2026-06-17",
-   "kind": "临时",
-   "audience": "B2B",
-   "kid_unfit": false,
-   "sessions": []
-  },
-  {
-   "title": "展馆6万m2·6.0万人观众·1500家展商",
-   "type": "展会",
-   "venue": "新国际博览中心",
-   "district": "",
-   "start_date": "2026-12-03",
-   "end_date": "",
-   "open_ticket_time": "",
-   "price_range": "",
-   "kid_friendly": false,
-   "age_range": "",
-   "tags": [
-    "国际"
-   ],
-   "official_url": "https://www.jufair.com/exhibition/es-shanghai/",
-   "featured": false,
-   "note": "",
-   "first_seen": "2026-11-09",
-   "kind": "临时",
-   "audience": "B2B",
-   "kid_unfit": false,
-   "sessions": []
-  },
-  {
    "title": "上海国际钢管工业展览会",
    "type": "展会",
    "venue": "新国际博览中心",
@@ -2940,6 +2894,52 @@
    "featured": false,
    "note": "",
    "first_seen": "2000-01-01",
+   "kind": "临时",
+   "audience": "B2B",
+   "kid_unfit": false,
+   "sessions": []
+  },
+  {
+   "title": "上海国际储能技术展",
+   "type": "展会",
+   "venue": "新国际博览中心",
+   "district": "",
+   "start_date": "2026-12-03",
+   "end_date": "",
+   "open_ticket_time": "",
+   "price_range": "",
+   "kid_friendly": false,
+   "age_range": "",
+   "tags": [
+    "国际"
+   ],
+   "official_url": "https://www.jufair.com/exhibition/es-shanghai/",
+   "featured": false,
+   "note": "",
+   "first_seen": "2026-06-17",
+   "kind": "临时",
+   "audience": "B2B",
+   "kid_unfit": false,
+   "sessions": []
+  },
+  {
+   "title": "展馆6万m2·6.0万人观众·1500家展商",
+   "type": "展会",
+   "venue": "新国际博览中心",
+   "district": "",
+   "start_date": "2026-12-03",
+   "end_date": "",
+   "open_ticket_time": "",
+   "price_range": "",
+   "kid_friendly": false,
+   "age_range": "",
+   "tags": [
+    "国际"
+   ],
+   "official_url": "https://www.jufair.com/exhibition/es-shanghai/",
+   "featured": false,
+   "note": "",
+   "first_seen": "2026-11-09",
    "kind": "临时",
    "audience": "B2B",
    "kid_unfit": false,
@@ -3222,6 +3222,29 @@
    "sessions": []
   },
   {
+   "title": "上海国际冶金工业展",
+   "type": "展会",
+   "venue": "新国际博览中心",
+   "district": "",
+   "start_date": "2026-12-03",
+   "end_date": "",
+   "open_ticket_time": "",
+   "price_range": "",
+   "kid_friendly": false,
+   "age_range": "",
+   "tags": [
+    "国际"
+   ],
+   "official_url": "https://www.jufair.com/exhibition/4509/",
+   "featured": false,
+   "note": "",
+   "first_seen": "2026-11-07",
+   "kind": "临时",
+   "audience": "B2B",
+   "kid_unfit": false,
+   "sessions": []
+  },
+  {
    "title": "上海国际电力设备及技术展览会",
    "type": "展会",
    "venue": "新国际博览中心",
@@ -3262,29 +3285,6 @@
    "featured": false,
    "note": "",
    "first_seen": "2026-11-09",
-   "kind": "临时",
-   "audience": "B2B",
-   "kid_unfit": false,
-   "sessions": []
-  },
-  {
-   "title": "上海国际冶金工业展",
-   "type": "展会",
-   "venue": "新国际博览中心",
-   "district": "",
-   "start_date": "2026-12-03",
-   "end_date": "",
-   "open_ticket_time": "",
-   "price_range": "",
-   "kid_friendly": false,
-   "age_range": "",
-   "tags": [
-    "国际"
-   ],
-   "official_url": "https://www.jufair.com/exhibition/4509/",
-   "featured": false,
-   "note": "",
-   "first_seen": "2026-11-07",
    "kind": "临时",
    "audience": "B2B",
    "kid_unfit": false,
@@ -3429,52 +3429,6 @@
    "sessions": []
   },
   {
-   "title": "中国（上海）国际轴承及其专用装备展览会",
-   "type": "展会",
-   "venue": "国家会展中心",
-   "district": "",
-   "start_date": "2026-12-09",
-   "end_date": "",
-   "open_ticket_time": "",
-   "price_range": "",
-   "kid_friendly": false,
-   "age_range": "",
-   "tags": [
-    "国际"
-   ],
-   "official_url": "https://www.jufair.com/exhibition/cbia/",
-   "featured": false,
-   "note": "",
-   "first_seen": "2000-01-01",
-   "kind": "临时",
-   "audience": "B2B",
-   "kid_unfit": false,
-   "sessions": []
-  },
-  {
-   "title": "展馆5.3万m2·6.0万人观众·1000家展商",
-   "type": "展会",
-   "venue": "国家会展中心",
-   "district": "",
-   "start_date": "2026-12-09",
-   "end_date": "",
-   "open_ticket_time": "",
-   "price_range": "",
-   "kid_friendly": false,
-   "age_range": "",
-   "tags": [
-    "国际"
-   ],
-   "official_url": "https://www.jufair.com/exhibition/cbia/",
-   "featured": false,
-   "note": "",
-   "first_seen": "2026-11-13",
-   "kind": "临时",
-   "audience": "B2B",
-   "kid_unfit": false,
-   "sessions": []
-  },
-  {
    "title": "上海国际客车巴士展览会",
    "type": "展会",
    "venue": "新国际博览中心",
@@ -3512,6 +3466,52 @@
     "国际"
    ],
    "official_url": "https://www.jufair.com/exhibition/china-bus-expo/",
+   "featured": false,
+   "note": "",
+   "first_seen": "2026-11-13",
+   "kind": "临时",
+   "audience": "B2B",
+   "kid_unfit": false,
+   "sessions": []
+  },
+  {
+   "title": "中国（上海）国际轴承及其专用装备展览会",
+   "type": "展会",
+   "venue": "国家会展中心",
+   "district": "",
+   "start_date": "2026-12-09",
+   "end_date": "",
+   "open_ticket_time": "",
+   "price_range": "",
+   "kid_friendly": false,
+   "age_range": "",
+   "tags": [
+    "国际"
+   ],
+   "official_url": "https://www.jufair.com/exhibition/cbia/",
+   "featured": false,
+   "note": "",
+   "first_seen": "2000-01-01",
+   "kind": "临时",
+   "audience": "B2B",
+   "kid_unfit": false,
+   "sessions": []
+  },
+  {
+   "title": "展馆5.3万m2·6.0万人观众·1000家展商",
+   "type": "展会",
+   "venue": "国家会展中心",
+   "district": "",
+   "start_date": "2026-12-09",
+   "end_date": "",
+   "open_ticket_time": "",
+   "price_range": "",
+   "kid_friendly": false,
+   "age_range": "",
+   "tags": [
+    "国际"
+   ],
+   "official_url": "https://www.jufair.com/exhibition/cbia/",
    "featured": false,
    "note": "",
    "first_seen": "2026-11-13",
@@ -3567,7 +3567,7 @@
    "sessions": []
   },
   {
-   "title": "上海国际发泡材料技术工业展览会",
+   "title": "上海洁净技术与设备展览会",
    "type": "展会",
    "venue": "新国际博览中心",
    "district": "",
@@ -3580,7 +3580,7 @@
    "tags": [
     "国际"
    ],
-   "official_url": "https://www.jufair.com/exhibition/interfoam-china/",
+   "official_url": "https://www.jufair.com/exhibition/10182/",
    "featured": false,
    "note": "",
    "first_seen": "2026-10-31",
@@ -3590,7 +3590,7 @@
    "sessions": []
   },
   {
-   "title": "精选·展馆1.15万m2·10000人观众·300家展商",
+   "title": "展馆3.5万m2·5.0万人观众·600家展商",
    "type": "展会",
    "venue": "新国际博览中心",
    "district": "",
@@ -3603,7 +3603,7 @@
    "tags": [
     "国际"
    ],
-   "official_url": "https://www.jufair.com/exhibition/interfoam-china/",
+   "official_url": "https://www.jufair.com/exhibition/10182/",
    "featured": false,
    "note": "",
    "first_seen": "2026-11-13",
@@ -3659,7 +3659,7 @@
    "sessions": []
   },
   {
-   "title": "上海洁净技术与设备展览会",
+   "title": "上海全球国际消费电子博览会",
    "type": "展会",
    "venue": "新国际博览中心",
    "district": "",
@@ -3672,17 +3672,17 @@
    "tags": [
     "国际"
    ],
-   "official_url": "https://www.jufair.com/exhibition/10182/",
+   "official_url": "https://www.jufair.com/exhibition/19629/",
    "featured": false,
    "note": "",
-   "first_seen": "2026-10-31",
+   "first_seen": "2026-11-01",
    "kind": "临时",
    "audience": "B2B",
    "kid_unfit": false,
    "sessions": []
   },
   {
-   "title": "展馆3.5万m2·5.0万人观众·600家展商",
+   "title": "展馆4万m2·4.9万人观众·500家展商",
    "type": "展会",
    "venue": "新国际博览中心",
    "district": "",
@@ -3695,53 +3695,7 @@
    "tags": [
     "国际"
    ],
-   "official_url": "https://www.jufair.com/exhibition/10182/",
-   "featured": false,
-   "note": "",
-   "first_seen": "2026-11-13",
-   "kind": "临时",
-   "audience": "B2B",
-   "kid_unfit": false,
-   "sessions": []
-  },
-  {
-   "title": "上海国际蒸发及结晶技术设备展",
-   "type": "展会",
-   "venue": "新国际博览中心",
-   "district": "",
-   "start_date": "2026-12-09",
-   "end_date": "",
-   "open_ticket_time": "",
-   "price_range": "",
-   "kid_friendly": false,
-   "age_range": "",
-   "tags": [
-    "国际"
-   ],
-   "official_url": "https://www.jufair.com/exhibition/shec-expo/",
-   "featured": false,
-   "note": "",
-   "first_seen": "2026-11-13",
-   "kind": "临时",
-   "audience": "B2B",
-   "kid_unfit": false,
-   "sessions": []
-  },
-  {
-   "title": "展馆2万m2·1.3万人观众·305家展商",
-   "type": "展会",
-   "venue": "新国际博览中心",
-   "district": "",
-   "start_date": "2026-12-09",
-   "end_date": "",
-   "open_ticket_time": "",
-   "price_range": "",
-   "kid_friendly": false,
-   "age_range": "",
-   "tags": [
-    "国际"
-   ],
-   "official_url": "https://www.jufair.com/exhibition/shec-expo/",
+   "official_url": "https://www.jufair.com/exhibition/19629/",
    "featured": false,
    "note": "",
    "first_seen": "2026-11-13",
@@ -3834,6 +3788,52 @@
     "国际"
    ],
    "official_url": "https://www.jufair.com/exhibition/arts/",
+   "featured": false,
+   "note": "",
+   "first_seen": "2026-11-13",
+   "kind": "临时",
+   "audience": "B2B",
+   "kid_unfit": false,
+   "sessions": []
+  },
+  {
+   "title": "上海国际蒸发及结晶技术设备展",
+   "type": "展会",
+   "venue": "新国际博览中心",
+   "district": "",
+   "start_date": "2026-12-09",
+   "end_date": "",
+   "open_ticket_time": "",
+   "price_range": "",
+   "kid_friendly": false,
+   "age_range": "",
+   "tags": [
+    "国际"
+   ],
+   "official_url": "https://www.jufair.com/exhibition/shec-expo/",
+   "featured": false,
+   "note": "",
+   "first_seen": "2026-11-13",
+   "kind": "临时",
+   "audience": "B2B",
+   "kid_unfit": false,
+   "sessions": []
+  },
+  {
+   "title": "展馆2万m2·1.3万人观众·305家展商",
+   "type": "展会",
+   "venue": "新国际博览中心",
+   "district": "",
+   "start_date": "2026-12-09",
+   "end_date": "",
+   "open_ticket_time": "",
+   "price_range": "",
+   "kid_friendly": false,
+   "age_range": "",
+   "tags": [
+    "国际"
+   ],
+   "official_url": "https://www.jufair.com/exhibition/shec-expo/",
    "featured": false,
    "note": "",
    "first_seen": "2026-11-13",
@@ -4027,52 +4027,6 @@
    "sessions": []
   },
   {
-   "title": "上海国际新零售社区社群团购博览会-上海团长大会",
-   "type": "展会",
-   "venue": "世博展览馆",
-   "district": "",
-   "start_date": "2027-03-01",
-   "end_date": "",
-   "open_ticket_time": "",
-   "price_range": "",
-   "kid_friendly": false,
-   "age_range": "",
-   "tags": [
-    "国际"
-   ],
-   "official_url": "https://www.jufair.com/exhibition/shanghai-retail-expo/",
-   "featured": false,
-   "note": "",
-   "first_seen": "2026-11-14",
-   "kind": "临时",
-   "audience": "B2B",
-   "kid_unfit": false,
-   "sessions": []
-  },
-  {
-   "title": "展馆5万m2·6.0万人观众·1000家展商",
-   "type": "展会",
-   "venue": "世博展览馆",
-   "district": "",
-   "start_date": "2027-03-01",
-   "end_date": "",
-   "open_ticket_time": "",
-   "price_range": "",
-   "kid_friendly": false,
-   "age_range": "",
-   "tags": [
-    "国际"
-   ],
-   "official_url": "https://www.jufair.com/exhibition/shanghai-retail-expo/",
-   "featured": false,
-   "note": "",
-   "first_seen": "2026-11-14",
-   "kind": "临时",
-   "audience": "B2B",
-   "kid_unfit": false,
-   "sessions": []
-  },
-  {
    "title": "上海国际工业自动化及机器人展-CMES华机展",
    "type": "展会",
    "venue": "新国际博览中心",
@@ -4113,6 +4067,52 @@
    "featured": false,
    "note": "",
    "first_seen": "2026-11-15",
+   "kind": "临时",
+   "audience": "B2B",
+   "kid_unfit": false,
+   "sessions": []
+  },
+  {
+   "title": "上海国际新零售社区社群团购博览会-上海团长大会",
+   "type": "展会",
+   "venue": "世博展览馆",
+   "district": "",
+   "start_date": "2027-03-01",
+   "end_date": "",
+   "open_ticket_time": "",
+   "price_range": "",
+   "kid_friendly": false,
+   "age_range": "",
+   "tags": [
+    "国际"
+   ],
+   "official_url": "https://www.jufair.com/exhibition/shanghai-retail-expo/",
+   "featured": false,
+   "note": "",
+   "first_seen": "2026-11-14",
+   "kind": "临时",
+   "audience": "B2B",
+   "kid_unfit": false,
+   "sessions": []
+  },
+  {
+   "title": "展馆5万m2·6.0万人观众·1000家展商",
+   "type": "展会",
+   "venue": "世博展览馆",
+   "district": "",
+   "start_date": "2027-03-01",
+   "end_date": "",
+   "open_ticket_time": "",
+   "price_range": "",
+   "kid_friendly": false,
+   "age_range": "",
+   "tags": [
+    "国际"
+   ],
+   "official_url": "https://www.jufair.com/exhibition/shanghai-retail-expo/",
+   "featured": false,
+   "note": "",
+   "first_seen": "2026-11-14",
    "kind": "临时",
    "audience": "B2B",
    "kid_unfit": false,
@@ -4257,29 +4257,6 @@
    "sessions": []
   },
   {
-   "title": "上海国际图文快印展",
-   "type": "展会",
-   "venue": "国家会展中心",
-   "district": "",
-   "start_date": "2027-03-03",
-   "end_date": "",
-   "open_ticket_time": "",
-   "price_range": "",
-   "kid_friendly": false,
-   "age_range": "",
-   "tags": [
-    "国际"
-   ],
-   "official_url": "https://www.jufair.com/exhibition/epg-expo/",
-   "featured": false,
-   "note": "",
-   "first_seen": "2026-11-19",
-   "kind": "临时",
-   "audience": "B2B",
-   "kid_unfit": false,
-   "sessions": []
-  },
-  {
    "title": "上海紧固件专业展FES",
    "type": "展会",
    "venue": "国家会展中心",
@@ -4326,7 +4303,7 @@
    "sessions": []
   },
   {
-   "title": "上海国际数字标识系统及应用展览会",
+   "title": "上海国际图文快印展",
    "type": "展会",
    "venue": "国家会展中心",
    "district": "",
@@ -4339,33 +4316,10 @@
    "tags": [
     "国际"
    ],
-   "official_url": "https://www.jufair.com/exhibition/sdigital-signage/",
+   "official_url": "https://www.jufair.com/exhibition/epg-expo/",
    "featured": false,
    "note": "",
-   "first_seen": "2026-11-20",
-   "kind": "临时",
-   "audience": "B2B",
-   "kid_unfit": false,
-   "sessions": []
-  },
-  {
-   "title": "上海国际印刷包装纸业精品展",
-   "type": "展会",
-   "venue": "国家会展中心",
-   "district": "",
-   "start_date": "2027-03-03",
-   "end_date": "",
-   "open_ticket_time": "",
-   "price_range": "",
-   "kid_friendly": false,
-   "age_range": "",
-   "tags": [
-    "国际"
-   ],
-   "official_url": "https://www.jufair.com/exhibition/cdptp/",
-   "featured": false,
-   "note": "",
-   "first_seen": "2026-11-20",
+   "first_seen": "2026-11-19",
    "kind": "临时",
    "audience": "B2B",
    "kid_unfit": false,
@@ -4409,6 +4363,52 @@
     "国际"
    ],
    "official_url": "https://www.jufair.com/exhibition/appp-expo/",
+   "featured": false,
+   "note": "",
+   "first_seen": "2026-11-20",
+   "kind": "临时",
+   "audience": "B2B",
+   "kid_unfit": false,
+   "sessions": []
+  },
+  {
+   "title": "上海国际印刷包装纸业精品展",
+   "type": "展会",
+   "venue": "国家会展中心",
+   "district": "",
+   "start_date": "2027-03-03",
+   "end_date": "",
+   "open_ticket_time": "",
+   "price_range": "",
+   "kid_friendly": false,
+   "age_range": "",
+   "tags": [
+    "国际"
+   ],
+   "official_url": "https://www.jufair.com/exhibition/cdptp/",
+   "featured": false,
+   "note": "",
+   "first_seen": "2026-11-20",
+   "kind": "临时",
+   "audience": "B2B",
+   "kid_unfit": false,
+   "sessions": []
+  },
+  {
+   "title": "上海国际数字标识系统及应用展览会",
+   "type": "展会",
+   "venue": "国家会展中心",
+   "district": "",
+   "start_date": "2027-03-03",
+   "end_date": "",
+   "open_ticket_time": "",
+   "price_range": "",
+   "kid_friendly": false,
+   "age_range": "",
+   "tags": [
+    "国际"
+   ],
+   "official_url": "https://www.jufair.com/exhibition/sdigital-signage/",
    "featured": false,
    "note": "",
    "first_seen": "2026-11-20",
