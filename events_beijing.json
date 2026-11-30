@@ -1,26 +1,26 @@
 {
- "generatedAt": "2026-11-30 04:26 北京时间",
- "count": 130,
+ "generatedAt": "2026-11-30 16:05 北京时间",
+ "count": 128,
  "health": {
   "curated_beijing": {
    "status": "ok",
    "count": 66,
-   "last_success": "2026-11-29"
+   "last_success": "2026-11-30"
   },
   "bendibao_beijing": {
    "status": "ok",
    "count": 495,
-   "last_success": "2026-11-29"
+   "last_success": "2026-11-30"
   },
   "laoshechaguan": {
    "status": "ok",
    "count": 6,
-   "last_success": "2026-11-29"
+   "last_success": "2026-11-30"
   },
   "showstart_beijing": {
    "status": "ok",
-   "count": 94,
-   "last_success": "2026-11-29"
+   "count": 93,
+   "last_success": "2026-11-30"
   }
  },
  "events": [
@@ -216,11 +216,6 @@
      "t": "Royster Lee 2026巡演 北京站——「ANEMOIA」R牡蛎短篇文艺汇演",
      "d": "2026-12-06",
      "u": "https://www.showstart.com/event/314785"
-    },
-    {
-     "t": "《逢七过》·聲無哀樂七周年概念巡演 北京站",
-     "d": "2026-12-11",
-     "u": "https://www.showstart.com/event/315388"
     }
    ]
   },
@@ -374,7 +369,7 @@
    "programs": [
     {
      "t": "老舍茶馆京味综艺演出《四季北京·茶》",
-     "d": "2026-11-29",
+     "d": "2026-11-30",
      "u": "https://i.laoshechaguan.cn/list/101457.html"
     },
     {
@@ -384,7 +379,7 @@
     },
     {
      "t": "老舍茶馆京味儿相声专场演出",
-     "d": "2026-12-01",
+     "d": "2026-12-02",
      "u": "https://i.laoshechaguan.cn/list/421954981.html"
     },
     {
@@ -694,11 +689,6 @@
    "sessions": [],
    "programs": [
     {
-     "t": "“百老汇与伦敦西区”经典音乐剧&世界名曲交响乐演唱会|剧院魅影·悲惨世界·猫",
-     "d": "2026-11-29",
-     "u": "https://www.showstart.com/event/315032"
-    },
-    {
      "t": "交响版《天空之城》《龙猫》久石让&宫崎骏经典动漫交响音乐会",
      "d": "2026-12-04",
      "u": "https://www.showstart.com/event/317133"
@@ -807,11 +797,6 @@
      "t": "Royster Lee 2026巡演 北京站——「ANEMOIA」R牡蛎短篇文艺汇演",
      "d": "2026-12-06",
      "u": "https://www.showstart.com/event/314785"
-    },
-    {
-     "t": "《逢七过》·聲無哀樂七周年概念巡演 北京站",
-     "d": "2026-12-11",
-     "u": "https://www.showstart.com/event/315388"
     }
    ]
   },
@@ -857,11 +842,6 @@
      "t": "Royster Lee 2026巡演 北京站——「ANEMOIA」R牡蛎短篇文艺汇演",
      "d": "2026-12-06",
      "u": "https://www.showstart.com/event/314785"
-    },
-    {
-     "t": "《逢七过》·聲無哀樂七周年概念巡演 北京站",
-     "d": "2026-12-11",
-     "u": "https://www.showstart.com/event/315388"
     }
    ]
   },
@@ -1895,27 +1875,6 @@
    "sessions": []
   },
   {
-   "title": "侯明昊",
-   "type": "演出",
-   "venue": "华熙生物·润百颜中心",
-   "district": "",
-   "start_date": "2026-11-27",
-   "end_date": "2026-11-29",
-   "open_ticket_time": "",
-   "price_range": "",
-   "kid_friendly": false,
-   "age_range": "",
-   "tags": [],
-   "official_url": "https://bj.bendibao.com/xiuxian/ych/guest.php?guest=侯明昊",
-   "featured": false,
-   "note": "",
-   "first_seen": "2026-11-05",
-   "kind": "临时",
-   "audience": "公众",
-   "kid_unfit": false,
-   "sessions": []
-  },
-  {
    "title": "老舍经典话剧《茶馆》",
    "type": "演出",
    "venue": "老舍茶馆",
@@ -1937,6 +1896,48 @@
    "sessions": []
   },
   {
+   "title": "老舍茶馆京味综艺演出《四季北京·茶》",
+   "type": "演出",
+   "venue": "北京老舍茶馆",
+   "district": "",
+   "start_date": "2026-11-30",
+   "end_date": "2026-12-31",
+   "open_ticket_time": "",
+   "price_range": "171-551起",
+   "kid_friendly": false,
+   "age_range": "",
+   "tags": [],
+   "official_url": "https://i.laoshechaguan.cn/list/101457.html",
+   "featured": false,
+   "note": "",
+   "first_seen": "2026-11-30",
+   "kind": "临时",
+   "audience": "公众",
+   "kid_unfit": false,
+   "sessions": []
+  },
+  {
+   "title": "老舍茶馆京味儿相声专场演出",
+   "type": "演出",
+   "venue": "北京老舍茶馆",
+   "district": "",
+   "start_date": "2026-12-02",
+   "end_date": "2026-12-31",
+   "open_ticket_time": "",
+   "price_range": "114-266起",
+   "kid_friendly": false,
+   "age_range": "",
+   "tags": [],
+   "official_url": "https://i.laoshechaguan.cn/list/421954981.html",
+   "featured": false,
+   "note": "",
+   "first_seen": "2026-11-30",
+   "kind": "临时",
+   "audience": "公众",
+   "kid_unfit": false,
+   "sessions": []
+  },
+  {
    "title": "老舍茶馆 亲子皮影戏",
    "type": "演出",
    "venue": "北京老舍茶馆",
@@ -1951,48 +1952,6 @@
     "亲子"
    ],
    "official_url": "https://i.laoshechaguan.cn/list/306323524.html",
-   "featured": false,
-   "note": "",
-   "first_seen": "2026-11-29",
-   "kind": "临时",
-   "audience": "公众",
-   "kid_unfit": false,
-   "sessions": []
-  },
-  {
-   "title": "老舍茶馆京味儿相声专场演出",
-   "type": "演出",
-   "venue": "北京老舍茶馆",
-   "district": "",
-   "start_date": "2026-12-01",
-   "end_date": "2026-12-31",
-   "open_ticket_time": "",
-   "price_range": "114-266起",
-   "kid_friendly": false,
-   "age_range": "",
-   "tags": [],
-   "official_url": "https://i.laoshechaguan.cn/list/421954981.html",
-   "featured": false,
-   "note": "",
-   "first_seen": "2026-11-29",
-   "kind": "临时",
-   "audience": "公众",
-   "kid_unfit": false,
-   "sessions": []
-  },
-  {
-   "title": "老舍茶馆京味综艺演出《四季北京·茶》",
-   "type": "演出",
-   "venue": "北京老舍茶馆",
-   "district": "",
-   "start_date": "2026-11-29",
-   "end_date": "2026-12-31",
-   "open_ticket_time": "",
-   "price_range": "171-551起",
-   "kid_friendly": false,
-   "age_range": "",
-   "tags": [],
-   "official_url": "https://i.laoshechaguan.cn/list/101457.html",
    "featured": false,
    "note": "",
    "first_seen": "2026-11-29",
@@ -2038,27 +1997,6 @@
    "featured": false,
    "note": "",
    "first_seen": "2026-11-29",
-   "kind": "临时",
-   "audience": "公众",
-   "kid_unfit": false,
-   "sessions": []
-  },
-  {
-   "title": "“百老汇与伦敦西区”经典音乐剧&世界名曲交响乐演唱会|剧院魅影·悲惨世界·猫",
-   "type": "演出",
-   "venue": "五棵松·爱乐汇艺术空间·都市剧场",
-   "district": "",
-   "start_date": "2026-11-29",
-   "end_date": "",
-   "open_ticket_time": "",
-   "price_range": "196起",
-   "kid_friendly": false,
-   "age_range": "",
-   "tags": [],
-   "official_url": "https://www.showstart.com/event/315032",
-   "featured": false,
-   "note": "",
-   "first_seen": "2026-11-22",
    "kind": "临时",
    "audience": "公众",
    "kid_unfit": false,
@@ -3146,6 +3084,27 @@
    "sessions": []
   },
   {
+   "title": "北京丨12.10 The Great Jazz Trios 伟大的爵士三重奏",
+   "type": "演出",
+   "venue": "Blue Note Beijing",
+   "district": "",
+   "start_date": "2026-12-10",
+   "end_date": "",
+   "open_ticket_time": "",
+   "price_range": "200",
+   "kid_friendly": false,
+   "age_range": "",
+   "tags": [],
+   "official_url": "https://www.showstart.com/event/317281",
+   "featured": false,
+   "note": "",
+   "first_seen": "2026-11-30",
+   "kind": "临时",
+   "audience": "公众",
+   "kid_unfit": false,
+   "sessions": []
+  },
+  {
    "title": "NB中文说唱派对【冬季城市专场】北京站",
    "type": "演出",
    "venue": "乐空间",
@@ -3158,27 +3117,6 @@
    "age_range": "",
    "tags": [],
    "official_url": "https://www.showstart.com/event/313511",
-   "featured": false,
-   "note": "",
-   "first_seen": "2026-11-29",
-   "kind": "临时",
-   "audience": "公众",
-   "kid_unfit": false,
-   "sessions": []
-  },
-  {
-   "title": "《逢七过》·聲無哀樂七周年概念巡演 北京站",
-   "type": "演出",
-   "venue": "MAO Livehouse北京（东郎店）",
-   "district": "",
-   "start_date": "2026-12-11",
-   "end_date": "",
-   "open_ticket_time": "",
-   "price_range": "168起",
-   "kid_friendly": false,
-   "age_range": "",
-   "tags": [],
-   "official_url": "https://www.showstart.com/event/315388",
    "featured": false,
    "note": "",
    "first_seen": "2026-11-29",
