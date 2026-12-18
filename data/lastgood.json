@@ -1806,7 +1806,7 @@
     "official_url": "",
     "venue": "梅赛德斯-奔驰文化中心",
     "district": "",
-    "start_date": "2026-12-18",
+    "start_date": "2026-12-19",
     "end_date": "",
     "open_ticket_time": "",
     "price_range": "",
@@ -1824,7 +1824,7 @@
     "first_seen": "",
     "sessions": [],
     "raw_text": "HENRY刘宪华2026 ENJOY THE SHOW 华丽宪场巡回演唱会-上海站",
-    "_id": "3bbd5bf519021c65"
+    "_id": "68a50285fe102a7a"
    },
    {
     "title": "2026-2027 陈小春 BIGMAN人一個巡演 新年限定场",
@@ -1852,33 +1852,6 @@
     "sessions": [],
     "raw_text": "2026-2027 陈小春 BIGMAN人一個巡演 新年限定场",
     "_id": "31ef68d7a0939bd3"
-   },
-   {
-    "title": "梁咏琪 LOVE GiGi爱自己 巡回演唱会-上海站",
-    "type": "演出",
-    "source": "maoyan",
-    "official_url": "",
-    "venue": "梅赛德斯-奔驰文化中心",
-    "district": "",
-    "start_date": "2027-01-09",
-    "end_date": "",
-    "open_ticket_time": "",
-    "price_range": "",
-    "price_min": null,
-    "kid_friendly": false,
-    "age_range": "",
-    "tags": [],
-    "cover": "",
-    "status": "upcoming",
-    "featured": false,
-    "kind": "临时",
-    "audience": "公众",
-    "kid_unfit": false,
-    "note": "",
-    "first_seen": "",
-    "sessions": [],
-    "raw_text": "梁咏琪 LOVE GiGi爱自己 巡回演唱会-上海站",
-    "_id": "61e6e93b085343bd"
    },
    {
     "title": "2026 王一珩New Jazz Club专场音乐会上海站",
@@ -1914,7 +1887,7 @@
     "official_url": "",
     "venue": "浦发银行东方体育中心",
     "district": "",
-    "start_date": "2026-12-18",
+    "start_date": "2026-12-19",
     "end_date": "",
     "open_ticket_time": "",
     "price_range": "",
@@ -1932,7 +1905,34 @@
     "first_seen": "",
     "sessions": [],
     "raw_text": "虞书欣U&S 心迹巡回演唱会-上海站",
-    "_id": "2540d537c46463fa"
+    "_id": "a86774086c36e8cd"
+   },
+   {
+    "title": "2027 Light UP重燃巅峰演唱会-上海站",
+    "type": "演出",
+    "source": "maoyan",
+    "official_url": "",
+    "venue": "国家会展中心（上海）虹馆EH",
+    "district": "",
+    "start_date": "2027-01-16",
+    "end_date": "",
+    "open_ticket_time": "",
+    "price_range": "",
+    "price_min": null,
+    "kid_friendly": false,
+    "age_range": "",
+    "tags": [],
+    "cover": "",
+    "status": "upcoming",
+    "featured": false,
+    "kind": "临时",
+    "audience": "公众",
+    "kid_unfit": false,
+    "note": "",
+    "first_seen": "",
+    "sessions": [],
+    "raw_text": "2027 Light UP重燃巅峰演唱会-上海站",
+    "_id": "f39a934fe8a9bed7"
    },
    {
     "title": "陈粒「一粒」十周年巡回演唱会-上海站",
@@ -1962,67 +1962,13 @@
     "_id": "36a5240549c18f0c"
    },
    {
-    "title": "上海·爆笑悬疑喜剧《谋杀预告》 全新互动叙事丨英式推理&法式心理悬疑丨心理博弈丨爆笑反转丨全员恶人炸裂开演",
-    "type": "演出",
-    "source": "maoyan",
-    "official_url": "",
-    "venue": "adult SoDA 沉浸喜剧空间",
-    "district": "",
-    "start_date": "2026-12-18",
-    "end_date": "",
-    "open_ticket_time": "",
-    "price_range": "",
-    "price_min": null,
-    "kid_friendly": false,
-    "age_range": "",
-    "tags": [],
-    "cover": "",
-    "status": "upcoming",
-    "featured": false,
-    "kind": "临时",
-    "audience": "公众",
-    "kid_unfit": false,
-    "note": "",
-    "first_seen": "",
-    "sessions": [],
-    "raw_text": "上海·爆笑悬疑喜剧《谋杀预告》 全新互动叙事丨英式推理&法式心理悬疑丨心理博弈丨爆笑反转丨全员恶人炸裂开演",
-    "_id": "56d59df293cdaa5d"
-   },
-   {
-    "title": "爆笑悬疑喜剧《神机庙算》高口碑热销｜致命惊悚博弈｜智斗交锋，孰胜孰负",
-    "type": "演出",
-    "source": "maoyan",
-    "official_url": "",
-    "venue": "加场戏剧",
-    "district": "",
-    "start_date": "2026-12-18",
-    "end_date": "",
-    "open_ticket_time": "",
-    "price_range": "",
-    "price_min": null,
-    "kid_friendly": false,
-    "age_range": "",
-    "tags": [],
-    "cover": "",
-    "status": "upcoming",
-    "featured": false,
-    "kind": "临时",
-    "audience": "公众",
-    "kid_unfit": false,
-    "note": "",
-    "first_seen": "",
-    "sessions": [],
-    "raw_text": "爆笑悬疑喜剧《神机庙算》高口碑热销｜致命惊悚博弈｜智斗交锋，孰胜孰负",
-    "_id": "c546f1a6d538d4d1"
-   },
-   {
     "title": "开心麻花惊怂悬疑喜剧《出马》",
     "type": "演出",
     "source": "maoyan",
     "official_url": "",
     "venue": "虹桥艺术中心",
     "district": "",
-    "start_date": "2026-12-18",
+    "start_date": "2026-12-19",
     "end_date": "2027-01-03",
     "open_ticket_time": "",
     "price_range": "",
@@ -2040,16 +1986,16 @@
     "first_seen": "",
     "sessions": [],
     "raw_text": "开心麻花惊怂悬疑喜剧《出马》",
-    "_id": "d176fa9629cc466b"
+    "_id": "4d93888ea27081b1"
    },
    {
-    "title": "上海•爆笑沉浸悬疑喜剧《瞒天过海》丨第四封邀请函丨互动反转丨感官升级丨人性迷宫丨双子复仇全员投胎",
+    "title": "爆笑悬疑喜剧《神机庙算》高口碑热销｜致命惊悚博弈｜智斗交锋，孰胜孰负",
     "type": "演出",
     "source": "maoyan",
     "official_url": "",
-    "venue": "adult SoDA 沉浸喜剧空间",
+    "venue": "加场戏剧",
     "district": "",
-    "start_date": "2026-12-18",
+    "start_date": "2026-12-19",
     "end_date": "",
     "open_ticket_time": "",
     "price_range": "",
@@ -2066,8 +2012,35 @@
     "note": "",
     "first_seen": "",
     "sessions": [],
-    "raw_text": "上海•爆笑沉浸悬疑喜剧《瞒天过海》丨第四封邀请函丨互动反转丨感官升级丨人性迷宫丨双子复仇全员投胎",
-    "_id": "a176aafb69866ef1"
+    "raw_text": "爆笑悬疑喜剧《神机庙算》高口碑热销｜致命惊悚博弈｜智斗交锋，孰胜孰负",
+    "_id": "4408e754e9b64a0c"
+   },
+   {
+    "title": "上海·爆笑悬疑喜剧《谋杀预告》 全新互动叙事丨英式推理&法式心理悬疑丨心理博弈丨爆笑反转丨全员恶人炸裂开演",
+    "type": "演出",
+    "source": "maoyan",
+    "official_url": "",
+    "venue": "adult SoDA 沉浸喜剧空间",
+    "district": "",
+    "start_date": "2026-12-19",
+    "end_date": "",
+    "open_ticket_time": "",
+    "price_range": "",
+    "price_min": null,
+    "kid_friendly": false,
+    "age_range": "",
+    "tags": [],
+    "cover": "",
+    "status": "upcoming",
+    "featured": false,
+    "kind": "临时",
+    "audience": "公众",
+    "kid_unfit": false,
+    "note": "",
+    "first_seen": "",
+    "sessions": [],
+    "raw_text": "上海·爆笑悬疑喜剧《谋杀预告》 全新互动叙事丨英式推理&法式心理悬疑丨心理博弈丨爆笑反转丨全员恶人炸裂开演",
+    "_id": "0d463fcb767a20a0"
    },
    {
     "title": "【收官倒计时】浸入式音乐秀《双城之战》Immersive Arcane",
@@ -2076,7 +2049,7 @@
     "official_url": "",
     "venue": "浸入式音乐秀《双城之战》Immersive Arcane",
     "district": "",
-    "start_date": "2026-12-18",
+    "start_date": "2026-12-19",
     "end_date": "2027-01-03",
     "open_ticket_time": "",
     "price_range": "",
@@ -2094,34 +2067,7 @@
     "first_seen": "",
     "sessions": [],
     "raw_text": "【收官倒计时】浸入式音乐秀《双城之战》Immersive Arcane",
-    "_id": "5a883b977afe19ed"
-   },
-   {
-    "title": "【悬疑巅峰之作】音乐剧《嫌疑人X的献身》-【跨年演出季-缪时客出品】",
-    "type": "演出",
-    "source": "maoyan",
-    "official_url": "",
-    "venue": "黄浦文化中心·大上海剧场",
-    "district": "",
-    "start_date": "2026-12-18",
-    "end_date": "2027-01-03",
-    "open_ticket_time": "",
-    "price_range": "",
-    "price_min": null,
-    "kid_friendly": false,
-    "age_range": "",
-    "tags": [],
-    "cover": "",
-    "status": "upcoming",
-    "featured": false,
-    "kind": "临时",
-    "audience": "公众",
-    "kid_unfit": false,
-    "note": "",
-    "first_seen": "",
-    "sessions": [],
-    "raw_text": "【悬疑巅峰之作】音乐剧《嫌疑人X的献身》-【跨年演出季-缪时客出品】",
-    "_id": "050c232206a76b74"
+    "_id": "f017842af92ebd40"
    },
    {
     "title": "零距离！互动破案！《暴雨将至2》环境式悬疑剧",
@@ -2130,7 +2076,7 @@
     "official_url": "",
     "venue": "喜梦盒剧场",
     "district": "",
-    "start_date": "2026-12-18",
+    "start_date": "2026-12-19",
     "end_date": "",
     "open_ticket_time": "",
     "price_range": "",
@@ -2148,7 +2094,34 @@
     "first_seen": "",
     "sessions": [],
     "raw_text": "零距离！互动破案！《暴雨将至2》环境式悬疑剧",
-    "_id": "cb4095adc8029bcf"
+    "_id": "0e7cf59b5dbed930"
+   },
+   {
+    "title": "【悬疑巅峰之作】音乐剧《嫌疑人X的献身》-【跨年演出季-缪时客出品】",
+    "type": "演出",
+    "source": "maoyan",
+    "official_url": "",
+    "venue": "黄浦文化中心·大上海剧场",
+    "district": "",
+    "start_date": "2026-12-19",
+    "end_date": "2027-01-03",
+    "open_ticket_time": "",
+    "price_range": "",
+    "price_min": null,
+    "kid_friendly": false,
+    "age_range": "",
+    "tags": [],
+    "cover": "",
+    "status": "upcoming",
+    "featured": false,
+    "kind": "临时",
+    "audience": "公众",
+    "kid_unfit": false,
+    "note": "",
+    "first_seen": "",
+    "sessions": [],
+    "raw_text": "【悬疑巅峰之作】音乐剧《嫌疑人X的献身》-【跨年演出季-缪时客出品】",
+    "_id": "08ddd0a3d4ec4dfe"
    },
    {
     "title": "原版音乐剧《剧院魅影》四十周年上海告别季",
@@ -2157,7 +2130,7 @@
     "official_url": "",
     "venue": "上海大剧院",
     "district": "",
-    "start_date": "2026-12-18",
+    "start_date": "2026-12-19",
     "end_date": "",
     "open_ticket_time": "",
     "price_range": "",
@@ -2175,7 +2148,34 @@
     "first_seen": "",
     "sessions": [],
     "raw_text": "原版音乐剧《剧院魅影》四十周年上海告别季",
-    "_id": "f5dc1fdae24be0ad"
+    "_id": "ccaeb3339287330d"
+   },
+   {
+    "title": "中文原创音乐剧《灵魂摆渡之永生》",
+    "type": "演出",
+    "source": "maoyan",
+    "official_url": "",
+    "venue": "上海大剧院",
+    "district": "",
+    "start_date": "2027-03-05",
+    "end_date": "",
+    "open_ticket_time": "",
+    "price_range": "",
+    "price_min": null,
+    "kid_friendly": false,
+    "age_range": "",
+    "tags": [],
+    "cover": "",
+    "status": "upcoming",
+    "featured": false,
+    "kind": "临时",
+    "audience": "公众",
+    "kid_unfit": false,
+    "note": "",
+    "first_seen": "",
+    "sessions": [],
+    "raw_text": "中文原创音乐剧《灵魂摆渡之永生》",
+    "_id": "2cc11b7968c710dd"
    },
    {
     "title": "EVA新世纪福音战士 30周年纪念活动【上海新世界 E展空间】",
@@ -2184,7 +2184,7 @@
     "official_url": "",
     "venue": "新世纪福音战士·30周年纪念活动-上海新世界E展空间",
     "district": "",
-    "start_date": "2026-12-18",
+    "start_date": "2026-12-19",
     "end_date": "2027-01-03",
     "open_ticket_time": "",
     "price_range": "",
@@ -2202,7 +2202,7 @@
     "first_seen": "",
     "sessions": [],
     "raw_text": "EVA新世纪福音战士 30周年纪念活动【上海新世界 E展空间】",
-    "_id": "93d2677cf52acfad"
+    "_id": "cea8bebbf1a8e60f"
    },
    {
     "title": "C罗博物馆",
@@ -2211,7 +2211,7 @@
     "official_url": "",
     "venue": "C罗博物馆",
     "district": "",
-    "start_date": "2026-12-18",
+    "start_date": "2026-12-19",
     "end_date": "2027-01-09",
     "open_ticket_time": "",
     "price_range": "",
@@ -2229,7 +2229,7 @@
     "first_seen": "",
     "sessions": [],
     "raw_text": "C罗博物馆",
-    "_id": "1d9dfc474f6cdb46"
+    "_id": "22b0ce8681c816b9"
    },
    {
     "title": "12/17-12/20 凡几10周年\"Big Little Celebration\"生诞市集",
@@ -2265,7 +2265,7 @@
     "official_url": "",
     "venue": "达明安·赫斯特 声音剧场",
     "district": "",
-    "start_date": "2026-12-18",
+    "start_date": "2026-12-19",
     "end_date": "2027-02-28",
     "open_ticket_time": "",
     "price_range": "",
@@ -2283,7 +2283,7 @@
     "first_seen": "",
     "sessions": [],
     "raw_text": "浦东美术馆指定单日票【达明安·赫斯特+声音剧场】",
-    "_id": "fc8893a8c0ca7bd6"
+    "_id": "71e21b8c6d9992b9"
    },
    {
     "title": "想象现实——蓬皮杜中心典藏展（五）",
@@ -2367,14 +2367,14 @@
     "_id": "a036ff3547ac6799"
    },
    {
-    "title": "「ART SHANGHAI 欧洲国家珍藏展」情以载物：法国宫廷御窑塞弗尔的求臻之旅，1740-1900",
+    "title": "中国国家地理·探索 极致发现科学艺术影像展",
     "type": "演出",
     "source": "maoyan",
     "official_url": "",
-    "venue": "Art Shanghai 欧洲国家珍藏展-外滩源壹号",
+    "venue": "「2026版」中国国家地理·探索 极致发现科学艺术影像展",
     "district": "",
-    "start_date": "2026-12-10",
-    "end_date": "2027-02-28",
+    "start_date": "2026-07-01",
+    "end_date": "2027-01-03",
     "open_ticket_time": "",
     "price_range": "",
     "price_min": null,
@@ -2390,8 +2390,8 @@
     "note": "",
     "first_seen": "",
     "sessions": [],
-    "raw_text": "「ART SHANGHAI 欧洲国家珍藏展」情以载物：法国宫廷御窑塞弗尔的求臻之旅，1740-1900",
-    "_id": "9e37da2f965b6176"
+    "raw_text": "中国国家地理·探索 极致发现科学艺术影像展",
+    "_id": "795dd4a71ae9b685"
    },
    {
     "title": "「亲子魔术」沉浸互动丨爆笑喜剧魔术丨淮海路必看亲子剧《幻梦奇缘》陪Ta走进童话丨亲子魔术秀",
@@ -2481,7 +2481,7 @@
     "official_url": "",
     "venue": "ERA-时空之旅2",
     "district": "",
-    "start_date": "2026-12-18",
+    "start_date": "2026-12-19",
     "end_date": "2027-01-31",
     "open_ticket_time": "",
     "price_range": "",
@@ -2499,34 +2499,7 @@
     "first_seen": "",
     "sessions": [],
     "raw_text": "【点评推荐】ERA时空之旅2",
-    "_id": "752913a2672cb4b8"
-   },
-   {
-    "title": "抓马亲子·圣诞音乐欢唱会《铃儿响叮当》",
-    "type": "演出",
-    "source": "maoyan",
-    "official_url": "",
-    "venue": "DramaKids抓马亲子【兰心大戏院】",
-    "district": "",
-    "start_date": "2026-12-27",
-    "end_date": "",
-    "open_ticket_time": "",
-    "price_range": "",
-    "price_min": null,
-    "kid_friendly": false,
-    "age_range": "",
-    "tags": [],
-    "cover": "",
-    "status": "upcoming",
-    "featured": false,
-    "kind": "临时",
-    "audience": "公众",
-    "kid_unfit": false,
-    "note": "",
-    "first_seen": "",
-    "sessions": [],
-    "raw_text": "抓马亲子·圣诞音乐欢唱会《铃儿响叮当》",
-    "_id": "de3dcf7b2d406d57"
+    "_id": "effd933b91131b7a"
    },
    {
     "title": "【上海闵行站】12月26日奥特曼系列沉浸式互动表演《奥特曼之星穹曙光》",
@@ -2556,6 +2529,33 @@
     "_id": "d1f713dbe3c2bdd9"
    },
    {
+    "title": "抓马亲子·圣诞音乐欢唱会《铃儿响叮当》",
+    "type": "演出",
+    "source": "maoyan",
+    "official_url": "",
+    "venue": "DramaKids抓马亲子【兰心大戏院】",
+    "district": "",
+    "start_date": "2026-12-27",
+    "end_date": "",
+    "open_ticket_time": "",
+    "price_range": "",
+    "price_min": null,
+    "kid_friendly": false,
+    "age_range": "",
+    "tags": [],
+    "cover": "",
+    "status": "upcoming",
+    "featured": false,
+    "kind": "临时",
+    "audience": "公众",
+    "kid_unfit": false,
+    "note": "",
+    "first_seen": "",
+    "sessions": [],
+    "raw_text": "抓马亲子·圣诞音乐欢唱会《铃儿响叮当》",
+    "_id": "de3dcf7b2d406d57"
+   },
+   {
     "title": "『元旦特惠』【静安大悦城】银河魔幻泡泡秀 ·【魔术 | 小丑 | 泡泡 | 气球秀】「银河喜剧」",
     "type": "演出",
     "source": "maoyan",
@@ -2583,13 +2583,13 @@
     "_id": "075646fc68774426"
    },
    {
-    "title": "[全家一起看的舞台动画] 西班牙金奖偶剧《波罗不哭》中文版",
+    "title": "儿童剧《木偶奇遇记》",
     "type": "演出",
     "source": "maoyan",
     "official_url": "",
-    "venue": "品空间·虹口店",
+    "venue": "嘉定影剧院",
     "district": "",
-    "start_date": "2026-12-26",
+    "start_date": "2026-12-19",
     "end_date": "",
     "open_ticket_time": "",
     "price_range": "",
@@ -2606,8 +2606,35 @@
     "note": "",
     "first_seen": "",
     "sessions": [],
-    "raw_text": "[全家一起看的舞台动画] 西班牙金奖偶剧《波罗不哭》中文版",
-    "_id": "f35ed8869fdcfe3f"
+    "raw_text": "儿童剧《木偶奇遇记》",
+    "_id": "41b78ef339053416"
+   },
+   {
+    "title": "沉浸式越剧《牡丹亭》｜海上梨园驻场版",
+    "type": "演出",
+    "source": "maoyan",
+    "official_url": "",
+    "venue": "豫园·海上梨园",
+    "district": "",
+    "start_date": "2026-12-25",
+    "end_date": "2027-01-17",
+    "open_ticket_time": "",
+    "price_range": "",
+    "price_min": null,
+    "kid_friendly": false,
+    "age_range": "",
+    "tags": [],
+    "cover": "",
+    "status": "upcoming",
+    "featured": false,
+    "kind": "临时",
+    "audience": "公众",
+    "kid_unfit": false,
+    "note": "",
+    "first_seen": "",
+    "sessions": [],
+    "raw_text": "沉浸式越剧《牡丹亭》｜海上梨园驻场版",
+    "_id": "5055863a6e40b707"
    },
    {
     "title": "周宏伟、杨霞云、楼胜领衔主演婺剧《三打白骨精》",
@@ -2635,33 +2662,6 @@
     "sessions": [],
     "raw_text": "周宏伟、杨霞云、楼胜领衔主演婺剧《三打白骨精》",
     "_id": "2e3dd7e2bd9a2913"
-   },
-   {
-    "title": "沉浸式越剧《牡丹亭》｜海上梨园驻场版",
-    "type": "演出",
-    "source": "maoyan",
-    "official_url": "",
-    "venue": "豫园·海上梨园",
-    "district": "",
-    "start_date": "2026-12-18",
-    "end_date": "",
-    "open_ticket_time": "",
-    "price_range": "",
-    "price_min": null,
-    "kid_friendly": false,
-    "age_range": "",
-    "tags": [],
-    "cover": "",
-    "status": "upcoming",
-    "featured": false,
-    "kind": "临时",
-    "audience": "公众",
-    "kid_unfit": false,
-    "note": "",
-    "first_seen": "",
-    "sessions": [],
-    "raw_text": "沉浸式越剧《牡丹亭》｜海上梨园驻场版",
-    "_id": "018993b409f994a1"
    },
    {
     "title": "上海越剧院 越剧《红楼梦》",
@@ -2697,7 +2697,7 @@
     "official_url": "",
     "venue": "兰心大戏院",
     "district": "",
-    "start_date": "2026-12-18",
+    "start_date": "2026-12-19",
     "end_date": "",
     "open_ticket_time": "",
     "price_range": "",
@@ -2715,7 +2715,7 @@
     "first_seen": "",
     "sessions": [],
     "raw_text": "滑稽舞台剧《72国房客》",
-    "_id": "0c01eb40962e2a14"
+    "_id": "750e386964577efb"
    },
    {
     "title": "上海京剧院2027年新年演唱会",
@@ -2745,33 +2745,6 @@
     "_id": "0cd685f4cffdf690"
    },
    {
-    "title": "京剧《霸王别姬》",
-    "type": "演出",
-    "source": "maoyan",
-    "official_url": "",
-    "venue": "豫园·海上梨园",
-    "district": "",
-    "start_date": "2027-01-02",
-    "end_date": "",
-    "open_ticket_time": "",
-    "price_range": "",
-    "price_min": null,
-    "kid_friendly": false,
-    "age_range": "",
-    "tags": [],
-    "cover": "",
-    "status": "upcoming",
-    "featured": false,
-    "kind": "临时",
-    "audience": "公众",
-    "kid_unfit": false,
-    "note": "",
-    "first_seen": "",
-    "sessions": [],
-    "raw_text": "京剧《霸王别姬》",
-    "_id": "4fb342f8510a9394"
-   },
-   {
     "title": "独脚戏《石库门的笑声》",
     "type": "演出",
     "source": "maoyan",
@@ -2797,6 +2770,33 @@
     "sessions": [],
     "raw_text": "独脚戏《石库门的笑声》",
     "_id": "a1e220af826ecff7"
+   },
+   {
+    "title": "史依弘领衔 京剧《玉堂春》",
+    "type": "演出",
+    "source": "maoyan",
+    "official_url": "",
+    "venue": "宛平剧院",
+    "district": "",
+    "start_date": "2026-12-20",
+    "end_date": "",
+    "open_ticket_time": "",
+    "price_range": "",
+    "price_min": null,
+    "kid_friendly": false,
+    "age_range": "",
+    "tags": [],
+    "cover": "",
+    "status": "upcoming",
+    "featured": false,
+    "kind": "临时",
+    "audience": "公众",
+    "kid_unfit": false,
+    "note": "",
+    "first_seen": "",
+    "sessions": [],
+    "raw_text": "史依弘领衔 京剧《玉堂春》",
+    "_id": "cc48d3d32831f65f"
    },
    {
     "title": "王珮瑜领衔 上海京剧院 《红鬃烈马》| 第十七届东方名家名剧月开幕演出",
@@ -3015,7 +3015,7 @@
     "_id": "5924622b0fa8b1bd"
    },
    {
-    "title": "奇妙嘿夜“爱乐之城”“自由探戈”世界影视作品曲目LALALAND钢琴&小提琴&大提琴演奏",
+    "title": "奇妙嘿夜烛光音乐会“海上钢琴师”&“汉斯季默”曲目钢琴&小提琴&大提琴三重奏百年历史建筑主题",
     "type": "演出",
     "source": "maoyan",
     "official_url": "",
@@ -3038,8 +3038,8 @@
     "note": "",
     "first_seen": "",
     "sessions": [],
-    "raw_text": "奇妙嘿夜“爱乐之城”“自由探戈”世界影视作品曲目LALALAND钢琴&小提琴&大提琴演奏",
-    "_id": "0ee328c87aecd7b3"
+    "raw_text": "奇妙嘿夜烛光音乐会“海上钢琴师”&“汉斯季默”曲目钢琴&小提琴&大提琴三重奏百年历史建筑主题",
+    "_id": "d19b8bd7c92a7309"
    },
    {
     "title": "国际冰演 Shine On Ice 2026-Dream",
@@ -3048,7 +3048,7 @@
     "official_url": "",
     "venue": "Shine On Ice",
     "district": "",
-    "start_date": "2026-12-18",
+    "start_date": "2026-12-19",
     "end_date": "2027-01-03",
     "open_ticket_time": "",
     "price_range": "",
@@ -3066,7 +3066,7 @@
     "first_seen": "",
     "sessions": [],
     "raw_text": "国际冰演 Shine On Ice 2026-Dream",
-    "_id": "477abf42971fa0a2"
+    "_id": "bc33e9e6a240f41e"
    },
    {
     "title": "俄罗斯芭蕾国家剧院《胡桃夹子》",
@@ -3096,13 +3096,13 @@
     "_id": "973bd3959e267517"
    },
    {
-    "title": "圣彼得堡艾夫曼芭蕾舞团《罪与罚》《叶甫盖尼·奥涅金》《安娜·卡列尼娜》三部曲",
+    "title": "舞剧《咏春》",
     "type": "演出",
     "source": "maoyan",
     "official_url": "",
     "venue": "上海大歌剧院",
     "district": "",
-    "start_date": "2026-12-18",
+    "start_date": "2026-12-19",
     "end_date": "",
     "open_ticket_time": "",
     "price_range": "",
@@ -3119,8 +3119,8 @@
     "note": "",
     "first_seen": "",
     "sessions": [],
-    "raw_text": "圣彼得堡艾夫曼芭蕾舞团《罪与罚》《叶甫盖尼·奥涅金》《安娜·卡列尼娜》三部曲",
-    "_id": "a28aa23cd242e90f"
+    "raw_text": "舞剧《咏春》",
+    "_id": "d48586dca9c741ac"
    },
    {
     "title": "阿根廷国宝级探戈舞团《魅影暗舞2 布宜诺斯艾利斯》 Tango 2 Buenos Aires",
@@ -3148,33 +3148,6 @@
     "sessions": [],
     "raw_text": "阿根廷国宝级探戈舞团《魅影暗舞2 布宜诺斯艾利斯》 Tango 2 Buenos Aires",
     "_id": "6891db3746661a35"
-   },
-   {
-    "title": "舞剧《咏春》",
-    "type": "演出",
-    "source": "maoyan",
-    "official_url": "",
-    "venue": "上海大歌剧院",
-    "district": "",
-    "start_date": "2026-12-18",
-    "end_date": "",
-    "open_ticket_time": "",
-    "price_range": "",
-    "price_min": null,
-    "kid_friendly": false,
-    "age_range": "",
-    "tags": [],
-    "cover": "",
-    "status": "upcoming",
-    "featured": false,
-    "kind": "临时",
-    "audience": "公众",
-    "kid_unfit": false,
-    "note": "",
-    "first_seen": "",
-    "sessions": [],
-    "raw_text": "舞剧《咏春》",
-    "_id": "5c269937c7cac354"
    },
    {
     "title": "芭蕾舞剧《胡桃夹子》",
@@ -3256,6 +3229,33 @@
     "sessions": [],
     "raw_text": "耿子博导演作品 环境式沉浸舞蹈剧场《夜访德古拉》",
     "_id": "d070904b7c341d53"
+   },
+   {
+    "title": "西班牙国宝级舞团 马德里弗拉门戈舞团《卡门》",
+    "type": "演出",
+    "source": "maoyan",
+    "official_url": "",
+    "venue": "上海东方艺术中心",
+    "district": "",
+    "start_date": "2026-12-31",
+    "end_date": "2027-01-03",
+    "open_ticket_time": "",
+    "price_range": "",
+    "price_min": null,
+    "kid_friendly": false,
+    "age_range": "",
+    "tags": [],
+    "cover": "",
+    "status": "upcoming",
+    "featured": false,
+    "kind": "临时",
+    "audience": "公众",
+    "kid_unfit": false,
+    "note": "",
+    "first_seen": "",
+    "sessions": [],
+    "raw_text": "西班牙国宝级舞团 马德里弗拉门戈舞团《卡门》",
+    "_id": "be5ab0026a8df1c7"
    },
    {
     "title": "圣诞大战· 11:30 掘金VS勇士|寰映影城（大融城激光IMAX店）|咪咕NBA第二现场影院观赛派对",
@@ -3691,7 +3691,7 @@
    }
   ],
   "count": 72,
-  "last_success": "2026-12-17"
+  "last_success": "2026-12-18"
  },
  "jufair": {
   "events": [
@@ -3808,11 +3808,11 @@
     "note": "",
     "first_seen": "",
     "sessions": [],
-    "raw_text": "中国上海国际眼镜业展览会SIOF Shanghai International Optics Fair 开展时间 2027.02.23-02.25 举办展馆 上海新国际博览中心 距离开展 67天 展会亮点 中国官方认可和规模最大的国际眼镜工",
+    "raw_text": "中国上海国际眼镜业展览会SIOF Shanghai International Optics Fair 开展时间 2027.02.23-02.25 举办展馆 上海新国际博览中心 距离开展 66天 展会亮点 中国官方认可和规模最大的国际眼镜工",
     "_id": "af0123fb328c5b13"
    },
    {
-    "title": "开展时间2027.02.23-02.25举办展馆上海新国际博览中心距离开展67天",
+    "title": "开展时间2027.02.23-02.25举办展馆上海新国际博览中心距离开展66天",
     "type": "展会",
     "source": "jufair",
     "official_url": "https://www.jufair.com/exhibition/shanghai-optics-fair/",
@@ -3837,8 +3837,8 @@
     "note": "",
     "first_seen": "",
     "sessions": [],
-    "raw_text": "中国上海国际眼镜业展览会SIOF Shanghai International Optics Fair 开展时间 2027.02.23-02.25 举办展馆 上海新国际博览中心 距离开展 67天 展会亮点 中国官方认可和规模最大的国际眼镜工",
-    "_id": "5e6a5e8be9259812"
+    "raw_text": "中国上海国际眼镜业展览会SIOF Shanghai International Optics Fair 开展时间 2027.02.23-02.25 举办展馆 上海新国际博览中心 距离开展 66天 展会亮点 中国官方认可和规模最大的国际眼镜工",
+    "_id": "c9e6e82c7da8db2c"
    },
    {
     "title": "热门·展馆7.2万m2·7.0万人观众·758家展商",
@@ -3866,7 +3866,7 @@
     "note": "",
     "first_seen": "",
     "sessions": [],
-    "raw_text": "中国上海国际眼镜业展览会SIOF Shanghai International Optics Fair 开展时间 2027.02.23-02.25 举办展馆 上海新国际博览中心 距离开展 67天 展会亮点 中国官方认可和规模最大的国际眼镜工",
+    "raw_text": "中国上海国际眼镜业展览会SIOF Shanghai International Optics Fair 开展时间 2027.02.23-02.25 举办展馆 上海新国际博览中心 距离开展 66天 展会亮点 中国官方认可和规模最大的国际眼镜工",
     "_id": "d9bbd35942d52c23"
    },
    {
@@ -3895,11 +3895,11 @@
     "note": "",
     "first_seen": "",
     "sessions": [],
-    "raw_text": "上海华食展 CFIE 开展时间 2027.02.25-02.27 举办展馆 上海国家会展中心 距离开展 69天 展会亮点 面向餐饮供应链及食材加工行业的开年旗舰商贸平台 热门 · 展馆 30万m2 · 25.0万人 观众 · 5000 家展",
+    "raw_text": "上海华食展 CFIE 开展时间 2027.02.25-02.27 举办展馆 上海国家会展中心 距离开展 68天 展会亮点 面向餐饮供应链及食材加工行业的开年旗舰商贸平台 热门 · 展馆 30万m2 · 25.0万人 观众 · 5000 家展",
     "_id": "74df07dd33731fde"
    },
    {
-    "title": "开展时间2027.02.25-02.27举办展馆上海国家会展中心距离开展69天",
+    "title": "开展时间2027.02.25-02.27举办展馆上海国家会展中心距离开展68天",
     "type": "展会",
     "source": "jufair",
     "official_url": "https://www.jufair.com/exhibition/cfie/",
@@ -3924,8 +3924,8 @@
     "note": "",
     "first_seen": "",
     "sessions": [],
-    "raw_text": "上海华食展 CFIE 开展时间 2027.02.25-02.27 举办展馆 上海国家会展中心 距离开展 69天 展会亮点 面向餐饮供应链及食材加工行业的开年旗舰商贸平台 热门 · 展馆 30万m2 · 25.0万人 观众 · 5000 家展",
-    "_id": "05f42268e326f1f4"
+    "raw_text": "上海华食展 CFIE 开展时间 2027.02.25-02.27 举办展馆 上海国家会展中心 距离开展 68天 展会亮点 面向餐饮供应链及食材加工行业的开年旗舰商贸平台 热门 · 展馆 30万m2 · 25.0万人 观众 · 5000 家展",
+    "_id": "8846925b5e7aff33"
    },
    {
     "title": "热门·展馆30万m2·25.0万人观众·5000家展商",
@@ -3953,7 +3953,7 @@
     "note": "",
     "first_seen": "",
     "sessions": [],
-    "raw_text": "上海华食展 CFIE 开展时间 2027.02.25-02.27 举办展馆 上海国家会展中心 距离开展 69天 展会亮点 面向餐饮供应链及食材加工行业的开年旗舰商贸平台 热门 · 展馆 30万m2 · 25.0万人 观众 · 5000 家展",
+    "raw_text": "上海华食展 CFIE 开展时间 2027.02.25-02.27 举办展馆 上海国家会展中心 距离开展 68天 展会亮点 面向餐饮供应链及食材加工行业的开年旗舰商贸平台 热门 · 展馆 30万m2 · 25.0万人 观众 · 5000 家展",
     "_id": "955190bc71058f6f"
    },
    {
@@ -3982,11 +3982,11 @@
     "note": "",
     "first_seen": "",
     "sessions": [],
-    "raw_text": "上海国际房车展 x改装秀 RV SHOW 开展时间 2027.02.26-02.28 举办展馆 上海汽车会展中心 距离开展 70天 展会亮点 面向房车及改装行业的国际化商贸展示与交流平台 热门 · 展馆 9万m2 · 10.0万人 观众 ·",
+    "raw_text": "上海国际房车展 x改装秀 RV SHOW 开展时间 2027.02.26-02.28 举办展馆 上海汽车会展中心 距离开展 69天 展会亮点 面向房车及改装行业的国际化商贸展示与交流平台 热门 · 展馆 9万m2 · 10.0万人 观众 ·",
     "_id": "b7ecdc1e9e151356"
    },
    {
-    "title": "开展时间2027.02.26-02.28举办展馆上海汽车会展中心距离开展70天",
+    "title": "开展时间2027.02.26-02.28举办展馆上海汽车会展中心距离开展69天",
     "type": "展会",
     "source": "jufair",
     "official_url": "https://www.jufair.com/exhibition/rv-show/",
@@ -4011,8 +4011,8 @@
     "note": "",
     "first_seen": "",
     "sessions": [],
-    "raw_text": "上海国际房车展 x改装秀 RV SHOW 开展时间 2027.02.26-02.28 举办展馆 上海汽车会展中心 距离开展 70天 展会亮点 面向房车及改装行业的国际化商贸展示与交流平台 热门 · 展馆 9万m2 · 10.0万人 观众 ·",
-    "_id": "091974f10d50ded1"
+    "raw_text": "上海国际房车展 x改装秀 RV SHOW 开展时间 2027.02.26-02.28 举办展馆 上海汽车会展中心 距离开展 69天 展会亮点 面向房车及改装行业的国际化商贸展示与交流平台 热门 · 展馆 9万m2 · 10.0万人 观众 ·",
+    "_id": "b9acf20bd65766c6"
    },
    {
     "title": "热门·展馆9万m2·10.0万人观众·600家展商",
@@ -4040,7 +4040,7 @@
     "note": "",
     "first_seen": "",
     "sessions": [],
-    "raw_text": "上海国际房车展 x改装秀 RV SHOW 开展时间 2027.02.26-02.28 举办展馆 上海汽车会展中心 距离开展 70天 展会亮点 面向房车及改装行业的国际化商贸展示与交流平台 热门 · 展馆 9万m2 · 10.0万人 观众 ·",
+    "raw_text": "上海国际房车展 x改装秀 RV SHOW 开展时间 2027.02.26-02.28 举办展馆 上海汽车会展中心 距离开展 69天 展会亮点 面向房车及改装行业的国际化商贸展示与交流平台 热门 · 展馆 9万m2 · 10.0万人 观众 ·",
     "_id": "6c6d583239eb4448"
    },
    {
@@ -4069,11 +4069,11 @@
     "note": "",
     "first_seen": "",
     "sessions": [],
-    "raw_text": "上海华东进出口商品交易会-华交会 EAST CHINA FAIR 开展时间 2027.03.01-03.04 举办展馆 上海新国际博览中心 距离开展 73天 展会亮点 国内聚焦纺织服装和轻工产品行业最大的进出口贸易展会 精选 · 展馆 11",
+    "raw_text": "上海华东进出口商品交易会-华交会 EAST CHINA FAIR 开展时间 2027.03.01-03.04 举办展馆 上海新国际博览中心 距离开展 72天 展会亮点 国内聚焦纺织服装和轻工产品行业最大的进出口贸易展会 精选 · 展馆 11",
     "_id": "2271ccc56d4c3ec1"
    },
    {
-    "title": "开展时间2027.03.01-03.04举办展馆上海新国际博览中心距离开展73天",
+    "title": "开展时间2027.03.01-03.04举办展馆上海新国际博览中心距离开展72天",
     "type": "展会",
     "source": "jufair",
     "official_url": "https://www.jufair.com/exhibition/east-china-fair/",
@@ -4098,8 +4098,8 @@
     "note": "",
     "first_seen": "",
     "sessions": [],
-    "raw_text": "上海华东进出口商品交易会-华交会 EAST CHINA FAIR 开展时间 2027.03.01-03.04 举办展馆 上海新国际博览中心 距离开展 73天 展会亮点 国内聚焦纺织服装和轻工产品行业最大的进出口贸易展会 精选 · 展馆 11",
-    "_id": "65b42132c703c62e"
+    "raw_text": "上海华东进出口商品交易会-华交会 EAST CHINA FAIR 开展时间 2027.03.01-03.04 举办展馆 上海新国际博览中心 距离开展 72天 展会亮点 国内聚焦纺织服装和轻工产品行业最大的进出口贸易展会 精选 · 展馆 11",
+    "_id": "7ef69e058f4f2fdb"
    },
    {
     "title": "精选·展馆11.5万m2·4.5万人观众·4000家展商",
@@ -4127,7 +4127,7 @@
     "note": "",
     "first_seen": "",
     "sessions": [],
-    "raw_text": "上海华东进出口商品交易会-华交会 EAST CHINA FAIR 开展时间 2027.03.01-03.04 举办展馆 上海新国际博览中心 距离开展 73天 展会亮点 国内聚焦纺织服装和轻工产品行业最大的进出口贸易展会 精选 · 展馆 11",
+    "raw_text": "上海华东进出口商品交易会-华交会 EAST CHINA FAIR 开展时间 2027.03.01-03.04 举办展馆 上海新国际博览中心 距离开展 72天 展会亮点 国内聚焦纺织服装和轻工产品行业最大的进出口贸易展会 精选 · 展馆 11",
     "_id": "cf96df469a6d7b24"
    },
    {
@@ -4156,11 +4156,11 @@
     "note": "",
     "first_seen": "",
     "sessions": [],
-    "raw_text": "上海国际新零售社区社群团购博览会-上海团长大会 Shanghai Retail Exhibition 开展时间 2027.03.01-03.03 举办展馆 上海世博展览馆 距离开展 73天 展会亮点 面向新零售社区社群团购及私域团长的行业展",
+    "raw_text": "上海国际新零售社区社群团购博览会-上海团长大会 Shanghai Retail Exhibition 开展时间 2027.03.01-03.03 举办展馆 上海世博展览馆 距离开展 72天 展会亮点 面向新零售社区社群团购及私域团长的行业展",
     "_id": "1ef461e04276c68e"
    },
    {
-    "title": "开展时间2027.03.01-03.03举办展馆上海世博展览馆距离开展73天",
+    "title": "开展时间2027.03.01-03.03举办展馆上海世博展览馆距离开展72天",
     "type": "展会",
     "source": "jufair",
     "official_url": "https://www.jufair.com/exhibition/shanghai-retail-expo/",
@@ -4185,8 +4185,8 @@
     "note": "",
     "first_seen": "",
     "sessions": [],
-    "raw_text": "上海国际新零售社区社群团购博览会-上海团长大会 Shanghai Retail Exhibition 开展时间 2027.03.01-03.03 举办展馆 上海世博展览馆 距离开展 73天 展会亮点 面向新零售社区社群团购及私域团长的行业展",
-    "_id": "783094f51a928bf7"
+    "raw_text": "上海国际新零售社区社群团购博览会-上海团长大会 Shanghai Retail Exhibition 开展时间 2027.03.01-03.03 举办展馆 上海世博展览馆 距离开展 72天 展会亮点 面向新零售社区社群团购及私域团长的行业展",
+    "_id": "cef30b317a17f679"
    },
    {
     "title": "展馆5万m2·6.0万人观众·1000家展商",
@@ -4214,7 +4214,7 @@
     "note": "",
     "first_seen": "",
     "sessions": [],
-    "raw_text": "上海国际新零售社区社群团购博览会-上海团长大会 Shanghai Retail Exhibition 开展时间 2027.03.01-03.03 举办展馆 上海世博展览馆 距离开展 73天 展会亮点 面向新零售社区社群团购及私域团长的行业展",
+    "raw_text": "上海国际新零售社区社群团购博览会-上海团长大会 Shanghai Retail Exhibition 开展时间 2027.03.01-03.03 举办展馆 上海世博展览馆 距离开展 72天 展会亮点 面向新零售社区社群团购及私域团长的行业展",
     "_id": "42b710eb626a6790"
    },
    {
@@ -4243,7 +4243,7 @@
     "note": "",
     "first_seen": "",
     "sessions": [],
-    "raw_text": "上海国际工业自动化及机器人展-CMES华机展 CSIE 开展时间 2027.03.01-03.04 举办展馆 上海新国际博览中心 距离开展 73天 展会亮点 面向工业自动化及机器人领域的全球制造业国际化窗口和华东地区工业设备交易平台 展馆 ",
+    "raw_text": "上海国际工业自动化及机器人展-CMES华机展 CSIE 开展时间 2027.03.01-03.04 举办展馆 上海新国际博览中心 距离开展 72天 展会亮点 面向工业自动化及机器人领域的全球制造业国际化窗口和华东地区工业设备交易平台 展馆 ",
     "_id": "03f9e84116a09209"
    },
    {
@@ -4272,7 +4272,7 @@
     "note": "",
     "first_seen": "",
     "sessions": [],
-    "raw_text": "上海国际工业自动化及机器人展-CMES华机展 CSIE 开展时间 2027.03.01-03.04 举办展馆 上海新国际博览中心 距离开展 73天 展会亮点 面向工业自动化及机器人领域的全球制造业国际化窗口和华东地区工业设备交易平台 展馆 ",
+    "raw_text": "上海国际工业自动化及机器人展-CMES华机展 CSIE 开展时间 2027.03.01-03.04 举办展馆 上海新国际博览中心 距离开展 72天 展会亮点 面向工业自动化及机器人领域的全球制造业国际化窗口和华东地区工业设备交易平台 展馆 ",
     "_id": "41e26ecdf28a407d"
    },
    {
@@ -4301,7 +4301,7 @@
     "note": "",
     "first_seen": "",
     "sessions": [],
-    "raw_text": "上海国际机床展-CMES华机展 CMES 开展时间 2027.03.01-03.04 举办展馆 上海新国际博览中心 距离开展 73天 展会亮点 中国最大规模、最全品类、最具影响力的专业机械展之一 热门 · 展馆 4万m2 · 3.0万人 观",
+    "raw_text": "上海国际机床展-CMES华机展 CMES 开展时间 2027.03.01-03.04 举办展馆 上海新国际博览中心 距离开展 72天 展会亮点 中国最大规模、最全品类、最具影响力的专业机械展之一 热门 · 展馆 4万m2 · 3.0万人 观",
     "_id": "11a078ddd202ca76"
    },
    {
@@ -4330,7 +4330,7 @@
     "note": "",
     "first_seen": "",
     "sessions": [],
-    "raw_text": "上海国际机床展-CMES华机展 CMES 开展时间 2027.03.01-03.04 举办展馆 上海新国际博览中心 距离开展 73天 展会亮点 中国最大规模、最全品类、最具影响力的专业机械展之一 热门 · 展馆 4万m2 · 3.0万人 观",
+    "raw_text": "上海国际机床展-CMES华机展 CMES 开展时间 2027.03.01-03.04 举办展馆 上海新国际博览中心 距离开展 72天 展会亮点 中国最大规模、最全品类、最具影响力的专业机械展之一 热门 · 展馆 4万m2 · 3.0万人 观",
     "_id": "2244dbde2ffd7f0a"
    },
    {
@@ -4359,11 +4359,11 @@
     "note": "",
     "first_seen": "",
     "sessions": [],
-    "raw_text": "中国上海纱线针织品展览会 Spinexpo Shanghai 开展时间 2027.03.02-03.04 举办展馆 上海世博展览馆 距离开展 74天 展会亮点 面向纱线纤维与针织品全产业链的国际化专业展会 展馆 2.2万m2 · 1.4万人",
+    "raw_text": "中国上海纱线针织品展览会 Spinexpo Shanghai 开展时间 2027.03.02-03.04 举办展馆 上海世博展览馆 距离开展 73天 展会亮点 面向纱线纤维与针织品全产业链的国际化专业展会 展馆 2.2万m2 · 1.4万人",
     "_id": "311e338e94fdfa0e"
    },
    {
-    "title": "开展时间2027.03.02-03.04举办展馆上海世博展览馆距离开展74天",
+    "title": "开展时间2027.03.02-03.04举办展馆上海世博展览馆距离开展73天",
     "type": "展会",
     "source": "jufair",
     "official_url": "https://www.jufair.com/exhibition/spinexpo-shanghai/",
@@ -4388,8 +4388,8 @@
     "note": "",
     "first_seen": "",
     "sessions": [],
-    "raw_text": "中国上海纱线针织品展览会 Spinexpo Shanghai 开展时间 2027.03.02-03.04 举办展馆 上海世博展览馆 距离开展 74天 展会亮点 面向纱线纤维与针织品全产业链的国际化专业展会 展馆 2.2万m2 · 1.4万人",
-    "_id": "58024a1e4536ac03"
+    "raw_text": "中国上海纱线针织品展览会 Spinexpo Shanghai 开展时间 2027.03.02-03.04 举办展馆 上海世博展览馆 距离开展 73天 展会亮点 面向纱线纤维与针织品全产业链的国际化专业展会 展馆 2.2万m2 · 1.4万人",
+    "_id": "6f7cfc4c57ce6195"
    },
    {
     "title": "展馆2.2万m2·1.4万人观众·501家展商",
@@ -4417,7 +4417,7 @@
     "note": "",
     "first_seen": "",
     "sessions": [],
-    "raw_text": "中国上海纱线针织品展览会 Spinexpo Shanghai 开展时间 2027.03.02-03.04 举办展馆 上海世博展览馆 距离开展 74天 展会亮点 面向纱线纤维与针织品全产业链的国际化专业展会 展馆 2.2万m2 · 1.4万人",
+    "raw_text": "中国上海纱线针织品展览会 Spinexpo Shanghai 开展时间 2027.03.02-03.04 举办展馆 上海世博展览馆 距离开展 73天 展会亮点 面向纱线纤维与针织品全产业链的国际化专业展会 展馆 2.2万m2 · 1.4万人",
     "_id": "159d0e98028da8ca"
    },
    {
@@ -4446,11 +4446,11 @@
     "note": "",
     "first_seen": "",
     "sessions": [],
-    "raw_text": "上海国际数字印花展览会 DIGITAL TEXTILE PRINTING EXPO 开展时间 2027.03.03-03.06 举办展馆 上海国家会展中心 距离开展 75天 展会亮点 全球享有盛誉的数字印花展览会，面向纺织品喷墨印花行业 展",
+    "raw_text": "上海国际数字印花展览会 DIGITAL TEXTILE PRINTING EXPO 开展时间 2027.03.03-03.06 举办展馆 上海国家会展中心 距离开展 74天 展会亮点 全球享有盛誉的数字印花展览会，面向纺织品喷墨印花行业 展",
     "_id": "4bae01da7ea0b6b6"
    },
    {
-    "title": "开展时间2027.03.03-03.06举办展馆上海国家会展中心距离开展75天",
+    "title": "开展时间2027.03.03-03.06举办展馆上海国家会展中心距离开展74天",
     "type": "展会",
     "source": "jufair",
     "official_url": "https://www.jufair.com/exhibition/digital-textile-printing-expo/",
@@ -4475,8 +4475,8 @@
     "note": "",
     "first_seen": "",
     "sessions": [],
-    "raw_text": "上海国际数字印花展览会 DIGITAL TEXTILE PRINTING EXPO 开展时间 2027.03.03-03.06 举办展馆 上海国家会展中心 距离开展 75天 展会亮点 全球享有盛誉的数字印花展览会，面向纺织品喷墨印花行业 展",
-    "_id": "2ffef1b91ab9269e"
+    "raw_text": "上海国际数字印花展览会 DIGITAL TEXTILE PRINTING EXPO 开展时间 2027.03.03-03.06 举办展馆 上海国家会展中心 距离开展 74天 展会亮点 全球享有盛誉的数字印花展览会，面向纺织品喷墨印花行业 展",
+    "_id": "2a5b550b99a7e33b"
    },
    {
     "title": "展馆23万m2·20.9万人观众·2000家展商",
@@ -4504,7 +4504,7 @@
     "note": "",
     "first_seen": "",
     "sessions": [],
-    "raw_text": "上海国际数字印花展览会 DIGITAL TEXTILE PRINTING EXPO 开展时间 2027.03.03-03.06 举办展馆 上海国家会展中心 距离开展 75天 展会亮点 全球享有盛誉的数字印花展览会，面向纺织品喷墨印花行业 展",
+    "raw_text": "上海国际数字印花展览会 DIGITAL TEXTILE PRINTING EXPO 开展时间 2027.03.03-03.06 举办展馆 上海国家会展中心 距离开展 74天 展会亮点 全球享有盛誉的数字印花展览会，面向纺织品喷墨印花行业 展",
     "_id": "a1d2d20c60289bab"
    },
    {
@@ -4533,7 +4533,7 @@
     "note": "",
     "first_seen": "",
     "sessions": [],
-    "raw_text": "上海国际图文快印展 EPG EXPO 开展时间 2027.03.03-03.06 举办展馆 上海国家会展中心 距离开展 75天 展会亮点 面向图文快印及印刷行业的专业展会 展馆 23万m2 · 20.9万人 观众 · 2000 家展商 门票",
+    "raw_text": "上海国际图文快印展 EPG EXPO 开展时间 2027.03.03-03.06 举办展馆 上海国家会展中心 距离开展 74天 展会亮点 面向图文快印及印刷行业的专业展会 展馆 23万m2 · 20.9万人 观众 · 2000 家展商 门票",
     "_id": "973a46138a2ce771"
    },
    {
@@ -4562,11 +4562,11 @@
     "note": "",
     "first_seen": "",
     "sessions": [],
-    "raw_text": "上海紧固件专业展FES Fastener Expo Shanghai 开展时间 2027.03.03-03.05 举办展馆 上海国家会展中心 距离开展 75天 展会亮点 全球三大紧固件专业展之一，面向紧固件全产业链的全球高端紧固件产业创新平",
+    "raw_text": "上海紧固件专业展FES Fastener Expo Shanghai 开展时间 2027.03.03-03.05 举办展馆 上海国家会展中心 距离开展 74天 展会亮点 全球三大紧固件专业展之一，面向紧固件全产业链的全球高端紧固件产业创新平",
     "_id": "c6d3ed695e4a2fba"
    },
    {
-    "title": "开展时间2027.03.03-03.05举办展馆上海国家会展中心距离开展75天",
+    "title": "开展时间2027.03.03-03.05举办展馆上海国家会展中心距离开展74天",
     "type": "展会",
     "source": "jufair",
     "official_url": "https://www.jufair.com/exhibition/fastener-expo-shanghai/",
@@ -4591,8 +4591,8 @@
     "note": "",
     "first_seen": "",
     "sessions": [],
-    "raw_text": "上海紧固件专业展FES Fastener Expo Shanghai 开展时间 2027.03.03-03.05 举办展馆 上海国家会展中心 距离开展 75天 展会亮点 全球三大紧固件专业展之一，面向紧固件全产业链的全球高端紧固件产业创新平",
-    "_id": "0535818400345bdf"
+    "raw_text": "上海紧固件专业展FES Fastener Expo Shanghai 开展时间 2027.03.03-03.05 举办展馆 上海国家会展中心 距离开展 74天 展会亮点 全球三大紧固件专业展之一，面向紧固件全产业链的全球高端紧固件产业创新平",
+    "_id": "ac2e76d8455a4975"
    },
    {
     "title": "热门·展馆7万m2·2.4万人观众·1200家展商",
@@ -4620,8 +4620,37 @@
     "note": "",
     "first_seen": "",
     "sessions": [],
-    "raw_text": "上海紧固件专业展FES Fastener Expo Shanghai 开展时间 2027.03.03-03.05 举办展馆 上海国家会展中心 距离开展 75天 展会亮点 全球三大紧固件专业展之一，面向紧固件全产业链的全球高端紧固件产业创新平",
+    "raw_text": "上海紧固件专业展FES Fastener Expo Shanghai 开展时间 2027.03.03-03.05 举办展馆 上海国家会展中心 距离开展 74天 展会亮点 全球三大紧固件专业展之一，面向紧固件全产业链的全球高端紧固件产业创新平",
     "_id": "f7e9a30c567d93b9"
+   },
+   {
+    "title": "上海国际印刷包装纸业精品展",
+    "type": "展会",
+    "source": "jufair",
+    "official_url": "https://www.jufair.com/exhibition/cdptp/",
+    "venue": "国家会展中心",
+    "district": "",
+    "start_date": "2027-03-03",
+    "end_date": "",
+    "open_ticket_time": "",
+    "price_range": "",
+    "price_min": null,
+    "kid_friendly": false,
+    "age_range": "",
+    "tags": [
+     "国际"
+    ],
+    "cover": "",
+    "status": "upcoming",
+    "featured": false,
+    "kind": "临时",
+    "audience": "公众",
+    "kid_unfit": false,
+    "note": "",
+    "first_seen": "",
+    "sessions": [],
+    "raw_text": "上海国际印刷包装纸业精品展 CDPTP 开展时间 2027.03.03-03.06 举办展馆 上海国家会展中心 距离开展 74天 展会亮点 面向印刷包装纸业及创意设计应用领域的国际化精品展贸平台 展馆 23万m2 · 20.9万人 观众 ·",
+    "_id": "d2da195502162297"
    },
    {
     "title": "上海国际广告技术设备展览会-上海广印展",
@@ -4649,7 +4678,7 @@
     "note": "",
     "first_seen": "",
     "sessions": [],
-    "raw_text": "上海国际广告技术设备展览会-上海广印展 APPP EXPO 开展时间 2027.03.03-03.06 举办展馆 上海国家会展中心 距离开展 75天 展会亮点 面向广告印刷技术设备行业的国际化专业展会 热门 · 展馆 23万m2 · 20.",
+    "raw_text": "上海国际广告技术设备展览会-上海广印展 APPP EXPO 开展时间 2027.03.03-03.06 举办展馆 上海国家会展中心 距离开展 74天 展会亮点 面向广告印刷技术设备行业的国际化专业展会 热门 · 展馆 23万m2 · 20.",
     "_id": "26fa216633c302f3"
    },
    {
@@ -4678,37 +4707,8 @@
     "note": "",
     "first_seen": "",
     "sessions": [],
-    "raw_text": "上海国际广告技术设备展览会-上海广印展 APPP EXPO 开展时间 2027.03.03-03.06 举办展馆 上海国家会展中心 距离开展 75天 展会亮点 面向广告印刷技术设备行业的国际化专业展会 热门 · 展馆 23万m2 · 20.",
+    "raw_text": "上海国际广告技术设备展览会-上海广印展 APPP EXPO 开展时间 2027.03.03-03.06 举办展馆 上海国家会展中心 距离开展 74天 展会亮点 面向广告印刷技术设备行业的国际化专业展会 热门 · 展馆 23万m2 · 20.",
     "_id": "6a41dd81ed42af89"
-   },
-   {
-    "title": "上海国际印刷包装纸业精品展",
-    "type": "展会",
-    "source": "jufair",
-    "official_url": "https://www.jufair.com/exhibition/cdptp/",
-    "venue": "国家会展中心",
-    "district": "",
-    "start_date": "2027-03-03",
-    "end_date": "",
-    "open_ticket_time": "",
-    "price_range": "",
-    "price_min": null,
-    "kid_friendly": false,
-    "age_range": "",
-    "tags": [
-     "国际"
-    ],
-    "cover": "",
-    "status": "upcoming",
-    "featured": false,
-    "kind": "临时",
-    "audience": "公众",
-    "kid_unfit": false,
-    "note": "",
-    "first_seen": "",
-    "sessions": [],
-    "raw_text": "上海国际印刷包装纸业精品展 CDPTP 开展时间 2027.03.03-03.06 举办展馆 上海国家会展中心 距离开展 75天 展会亮点 面向印刷包装纸业及创意设计应用领域的国际化精品展贸平台 展馆 23万m2 · 20.9万人 观众 ·",
-    "_id": "d2da195502162297"
    },
    {
     "title": "上海国际数字标识系统及应用展览会",
@@ -4736,7 +4736,7 @@
     "note": "",
     "first_seen": "",
     "sessions": [],
-    "raw_text": "上海国际数字标识系统及应用展览会 SDigital Signage 开展时间 2027.03.03-03.06 举办展馆 上海国家会展中心 距离开展 75天 展会亮点 华东地区范围最广的数字标识系统及应用展览会 展馆 23万m2 · 20.",
+    "raw_text": "上海国际数字标识系统及应用展览会 SDigital Signage 开展时间 2027.03.03-03.06 举办展馆 上海国家会展中心 距离开展 74天 展会亮点 华东地区范围最广的数字标识系统及应用展览会 展馆 23万m2 · 20.",
     "_id": "920e63dc3c81cac9"
    },
    {
@@ -4765,11 +4765,11 @@
     "note": "",
     "first_seen": "",
     "sessions": [],
-    "raw_text": "设计上海-上海设计展 Design Shanghai 开展时间 2027.03.04-03.07 举办展馆 上海展览中心 距离开展 76天 展会亮点 世界上最负盛名的国际设计盛会之一，也是亚洲首屈一指的设计盛会 热门 · 展馆 3.6万m2",
+    "raw_text": "设计上海-上海设计展 Design Shanghai 开展时间 2027.03.04-03.07 举办展馆 上海展览中心 距离开展 75天 展会亮点 世界上最负盛名的国际设计盛会之一，也是亚洲首屈一指的设计盛会 热门 · 展馆 3.6万m2",
     "_id": "28f69e66130196c9"
    },
    {
-    "title": "开展时间2027.03.04-03.07举办展馆上海展览中心距离开展76天",
+    "title": "开展时间2027.03.04-03.07举办展馆上海展览中心距离开展75天",
     "type": "展会",
     "source": "jufair",
     "official_url": "https://www.jufair.com/exhibition/design-shanghai/",
@@ -4794,8 +4794,8 @@
     "note": "",
     "first_seen": "",
     "sessions": [],
-    "raw_text": "设计上海-上海设计展 Design Shanghai 开展时间 2027.03.04-03.07 举办展馆 上海展览中心 距离开展 76天 展会亮点 世界上最负盛名的国际设计盛会之一，也是亚洲首屈一指的设计盛会 热门 · 展馆 3.6万m2",
-    "_id": "300b8b9793c8b9a0"
+    "raw_text": "设计上海-上海设计展 Design Shanghai 开展时间 2027.03.04-03.07 举办展馆 上海展览中心 距离开展 75天 展会亮点 世界上最负盛名的国际设计盛会之一，也是亚洲首屈一指的设计盛会 热门 · 展馆 3.6万m2",
+    "_id": "21c168c5c09ab661"
    },
    {
     "title": "热门·展馆3.6万m2·8.0万人观众·500家展商",
@@ -4823,7 +4823,7 @@
     "note": "",
     "first_seen": "",
     "sessions": [],
-    "raw_text": "设计上海-上海设计展 Design Shanghai 开展时间 2027.03.04-03.07 举办展馆 上海展览中心 距离开展 76天 展会亮点 世界上最负盛名的国际设计盛会之一，也是亚洲首屈一指的设计盛会 热门 · 展馆 3.6万m2",
+    "raw_text": "设计上海-上海设计展 Design Shanghai 开展时间 2027.03.04-03.07 举办展馆 上海展览中心 距离开展 75天 展会亮点 世界上最负盛名的国际设计盛会之一，也是亚洲首屈一指的设计盛会 热门 · 展馆 3.6万m2",
     "_id": "98b044bb9dd56909"
    },
    {
@@ -4852,11 +4852,11 @@
     "note": "",
     "first_seen": "",
     "sessions": [],
-    "raw_text": "上海国际珠宝首饰展 BJF 开展时间 2027.03.05-03.08 举办展馆 上海世博展览馆 距离开展 77天 展会亮点 面向珠宝首饰行业的华东地区年度一站式采购平台 精选 · 展馆 2万m2 · 3.0万人 观众 · 800 家展商 ",
+    "raw_text": "上海国际珠宝首饰展 BJF 开展时间 2027.03.05-03.08 举办展馆 上海世博展览馆 距离开展 76天 展会亮点 面向珠宝首饰行业的华东地区年度一站式采购平台 精选 · 展馆 2万m2 · 3.0万人 观众 · 800 家展商 ",
     "_id": "61115d3a03f87729"
    },
    {
-    "title": "开展时间2027.03.05-03.08举办展馆上海世博展览馆距离开展77天",
+    "title": "开展时间2027.03.05-03.08举办展馆上海世博展览馆距离开展76天",
     "type": "展会",
     "source": "jufair",
     "official_url": "https://www.jufair.com/exhibition/bjf/",
@@ -4881,8 +4881,8 @@
     "note": "",
     "first_seen": "",
     "sessions": [],
-    "raw_text": "上海国际珠宝首饰展 BJF 开展时间 2027.03.05-03.08 举办展馆 上海世博展览馆 距离开展 77天 展会亮点 面向珠宝首饰行业的华东地区年度一站式采购平台 精选 · 展馆 2万m2 · 3.0万人 观众 · 800 家展商 ",
-    "_id": "37cfd66e616c735e"
+    "raw_text": "上海国际珠宝首饰展 BJF 开展时间 2027.03.05-03.08 举办展馆 上海世博展览馆 距离开展 76天 展会亮点 面向珠宝首饰行业的华东地区年度一站式采购平台 精选 · 展馆 2万m2 · 3.0万人 观众 · 800 家展商 ",
+    "_id": "a146ba39219fe8a6"
    },
    {
     "title": "精选·展馆2万m2·3.0万人观众·800家展商",
@@ -4910,7 +4910,7 @@
     "note": "",
     "first_seen": "",
     "sessions": [],
-    "raw_text": "上海国际珠宝首饰展 BJF 开展时间 2027.03.05-03.08 举办展馆 上海世博展览馆 距离开展 77天 展会亮点 面向珠宝首饰行业的华东地区年度一站式采购平台 精选 · 展馆 2万m2 · 3.0万人 观众 · 800 家展商 ",
+    "raw_text": "上海国际珠宝首饰展 BJF 开展时间 2027.03.05-03.08 举办展馆 上海世博展览馆 距离开展 76天 展会亮点 面向珠宝首饰行业的华东地区年度一站式采购平台 精选 · 展馆 2万m2 · 3.0万人 观众 · 800 家展商 ",
     "_id": "2a02560c9fd3b505"
    },
    {
@@ -4939,11 +4939,11 @@
     "note": "",
     "first_seen": "",
     "sessions": [],
-    "raw_text": "上海国际日用百货（春季）博览会 CCF 开展时间 2027.03.08-03.10 举办展馆 上海新国际博览中心 距离开展 80天 展会亮点 全球家居生活用品旗舰大展，面向家居百货行业的春季选品平台 展馆 10万m2 · 8.0万人 观众 ",
+    "raw_text": "上海国际日用百货（春季）博览会 CCF 开展时间 2027.03.08-03.10 举办展馆 上海新国际博览中心 距离开展 79天 展会亮点 全球家居生活用品旗舰大展，面向家居百货行业的春季选品平台 展馆 10万m2 · 8.0万人 观众 ",
     "_id": "40f0f07fcba49a5f"
    },
    {
-    "title": "开展时间2027.03.08-03.10举办展馆上海新国际博览中心距离开展80天",
+    "title": "开展时间2027.03.08-03.10举办展馆上海新国际博览中心距离开展79天",
     "type": "展会",
     "source": "jufair",
     "official_url": "https://www.jufair.com/exhibition/ccf/",
@@ -4968,8 +4968,8 @@
     "note": "",
     "first_seen": "",
     "sessions": [],
-    "raw_text": "上海国际日用百货（春季）博览会 CCF 开展时间 2027.03.08-03.10 举办展馆 上海新国际博览中心 距离开展 80天 展会亮点 全球家居生活用品旗舰大展，面向家居百货行业的春季选品平台 展馆 10万m2 · 8.0万人 观众 ",
-    "_id": "e0a72051e4d45bda"
+    "raw_text": "上海国际日用百货（春季）博览会 CCF 开展时间 2027.03.08-03.10 举办展馆 上海新国际博览中心 距离开展 79天 展会亮点 全球家居生活用品旗舰大展，面向家居百货行业的春季选品平台 展馆 10万m2 · 8.0万人 观众 ",
+    "_id": "5cd2682dab07405a"
    },
    {
     "title": "展馆10万m2·8.0万人观众·1500家展商",
@@ -4997,7 +4997,7 @@
     "note": "",
     "first_seen": "",
     "sessions": [],
-    "raw_text": "上海国际日用百货（春季）博览会 CCF 开展时间 2027.03.08-03.10 举办展馆 上海新国际博览中心 距离开展 80天 展会亮点 全球家居生活用品旗舰大展，面向家居百货行业的春季选品平台 展馆 10万m2 · 8.0万人 观众 ",
+    "raw_text": "上海国际日用百货（春季）博览会 CCF 开展时间 2027.03.08-03.10 举办展馆 上海新国际博览中心 距离开展 79天 展会亮点 全球家居生活用品旗舰大展，面向家居百货行业的春季选品平台 展馆 10万m2 · 8.0万人 观众 ",
     "_id": "5ff8705028638838"
    },
    {
@@ -5026,11 +5026,11 @@
     "note": "",
     "first_seen": "",
     "sessions": [],
-    "raw_text": "上海国际功能性纺织品展览会 FUNCTIONAL TEXTILES SHANGHAI by PERFORMANCE DAYS 开展时间 2027.03.08-03.09 举办展馆 上海世博展览馆 距离开展 80天 展会亮点 亚洲唯一专注于功",
+    "raw_text": "上海国际功能性纺织品展览会 FUNCTIONAL TEXTILES SHANGHAI by PERFORMANCE DAYS 开展时间 2027.03.08-03.09 举办展馆 上海世博展览馆 距离开展 79天 展会亮点 亚洲唯一专注于功",
     "_id": "2046654aca2d19ec"
    },
    {
-    "title": "开展时间2027.03.08-03.09举办展馆上海世博展览馆距离开展80天",
+    "title": "开展时间2027.03.08-03.09举办展馆上海世博展览馆距离开展79天",
     "type": "展会",
     "source": "jufair",
     "official_url": "https://www.jufair.com/exhibition/shanghai-functional-textiles/",
@@ -5055,8 +5055,8 @@
     "note": "",
     "first_seen": "",
     "sessions": [],
-    "raw_text": "上海国际功能性纺织品展览会 FUNCTIONAL TEXTILES SHANGHAI by PERFORMANCE DAYS 开展时间 2027.03.08-03.09 举办展馆 上海世博展览馆 距离开展 80天 展会亮点 亚洲唯一专注于功",
-    "_id": "b6ccb1c15cf3e7a0"
+    "raw_text": "上海国际功能性纺织品展览会 FUNCTIONAL TEXTILES SHANGHAI by PERFORMANCE DAYS 开展时间 2027.03.08-03.09 举办展馆 上海世博展览馆 距离开展 79天 展会亮点 亚洲唯一专注于功",
+    "_id": "a63a86f1fab23e0c"
    },
    {
     "title": "展馆10000m2·1.3万人观众·158家展商",
@@ -5084,66 +5084,8 @@
     "note": "",
     "first_seen": "",
     "sessions": [],
-    "raw_text": "上海国际功能性纺织品展览会 FUNCTIONAL TEXTILES SHANGHAI by PERFORMANCE DAYS 开展时间 2027.03.08-03.09 举办展馆 上海世博展览馆 距离开展 80天 展会亮点 亚洲唯一专注于功",
+    "raw_text": "上海国际功能性纺织品展览会 FUNCTIONAL TEXTILES SHANGHAI by PERFORMANCE DAYS 开展时间 2027.03.08-03.09 举办展馆 上海世博展览馆 距离开展 79天 展会亮点 亚洲唯一专注于功",
     "_id": "4b5b79d119d9b305"
-   },
-   {
-    "title": "上海国际个护及日化美妆展览会",
-    "type": "展会",
-    "source": "jufair",
-    "official_url": "https://www.jufair.com/exhibition/im/",
-    "venue": "新国际博览中心",
-    "district": "",
-    "start_date": "2027-03-08",
-    "end_date": "",
-    "open_ticket_time": "",
-    "price_range": "",
-    "price_min": null,
-    "kid_friendly": false,
-    "age_range": "",
-    "tags": [
-     "国际"
-    ],
-    "cover": "",
-    "status": "upcoming",
-    "featured": false,
-    "kind": "临时",
-    "audience": "公众",
-    "kid_unfit": false,
-    "note": "",
-    "first_seen": "",
-    "sessions": [],
-    "raw_text": "上海国际个护及日化美妆展览会 IM 开展时间 2027.03.08-03.10 举办展馆 上海新国际博览中心 距离开展 80天 展会亮点 面向个护及日化美妆行业的国际化一站式商贸平台 热门 · 展馆 11万m2 · 12.0万人 观众 · ",
-    "_id": "0af6bc1b5bd85c7b"
-   },
-   {
-    "title": "热门·展馆11万m2·12.0万人观众·1200家展商",
-    "type": "展会",
-    "source": "jufair",
-    "official_url": "https://www.jufair.com/exhibition/im/",
-    "venue": "新国际博览中心",
-    "district": "",
-    "start_date": "2027-03-08",
-    "end_date": "",
-    "open_ticket_time": "",
-    "price_range": "",
-    "price_min": null,
-    "kid_friendly": false,
-    "age_range": "",
-    "tags": [
-     "国际"
-    ],
-    "cover": "",
-    "status": "upcoming",
-    "featured": false,
-    "kind": "临时",
-    "audience": "公众",
-    "kid_unfit": false,
-    "note": "",
-    "first_seen": "",
-    "sessions": [],
-    "raw_text": "上海国际个护及日化美妆展览会 IM 开展时间 2027.03.08-03.10 举办展馆 上海新国际博览中心 距离开展 80天 展会亮点 面向个护及日化美妆行业的国际化一站式商贸平台 热门 · 展馆 11万m2 · 12.0万人 观众 · ",
-    "_id": "4aea9c9409ddf311"
    },
    {
     "title": "慕尼黑上海光博会",
@@ -5171,7 +5113,7 @@
     "note": "",
     "first_seen": "",
     "sessions": [],
-    "raw_text": "慕尼黑上海光博会 LASER Photonics China 开展时间 2027.03.08-03.10 举办展馆 上海新国际博览中心 距离开展 80天 展会亮点 中国领军激光、光学、光电行业盛会，面向中国市场辐射亚太区 热门 · 展馆 8",
+    "raw_text": "慕尼黑上海光博会 LASER Photonics China 开展时间 2027.03.08-03.10 举办展馆 上海新国际博览中心 距离开展 79天 展会亮点 中国领军激光、光学、光电行业盛会，面向中国市场辐射亚太区 热门 · 展馆 8",
     "_id": "03d91f17eca6fabc"
    },
    {
@@ -5200,8 +5142,66 @@
     "note": "",
     "first_seen": "",
     "sessions": [],
-    "raw_text": "慕尼黑上海光博会 LASER Photonics China 开展时间 2027.03.08-03.10 举办展馆 上海新国际博览中心 距离开展 80天 展会亮点 中国领军激光、光学、光电行业盛会，面向中国市场辐射亚太区 热门 · 展馆 8",
+    "raw_text": "慕尼黑上海光博会 LASER Photonics China 开展时间 2027.03.08-03.10 举办展馆 上海新国际博览中心 距离开展 79天 展会亮点 中国领军激光、光学、光电行业盛会，面向中国市场辐射亚太区 热门 · 展馆 8",
     "_id": "35371f29cac805df"
+   },
+   {
+    "title": "上海国际个护及日化美妆展览会",
+    "type": "展会",
+    "source": "jufair",
+    "official_url": "https://www.jufair.com/exhibition/im/",
+    "venue": "新国际博览中心",
+    "district": "",
+    "start_date": "2027-03-08",
+    "end_date": "",
+    "open_ticket_time": "",
+    "price_range": "",
+    "price_min": null,
+    "kid_friendly": false,
+    "age_range": "",
+    "tags": [
+     "国际"
+    ],
+    "cover": "",
+    "status": "upcoming",
+    "featured": false,
+    "kind": "临时",
+    "audience": "公众",
+    "kid_unfit": false,
+    "note": "",
+    "first_seen": "",
+    "sessions": [],
+    "raw_text": "上海国际个护及日化美妆展览会 IM 开展时间 2027.03.08-03.10 举办展馆 上海新国际博览中心 距离开展 79天 展会亮点 面向个护及日化美妆行业的国际化一站式商贸平台 热门 · 展馆 11万m2 · 12.0万人 观众 · ",
+    "_id": "0af6bc1b5bd85c7b"
+   },
+   {
+    "title": "热门·展馆11万m2·12.0万人观众·1200家展商",
+    "type": "展会",
+    "source": "jufair",
+    "official_url": "https://www.jufair.com/exhibition/im/",
+    "venue": "新国际博览中心",
+    "district": "",
+    "start_date": "2027-03-08",
+    "end_date": "",
+    "open_ticket_time": "",
+    "price_range": "",
+    "price_min": null,
+    "kid_friendly": false,
+    "age_range": "",
+    "tags": [
+     "国际"
+    ],
+    "cover": "",
+    "status": "upcoming",
+    "featured": false,
+    "kind": "临时",
+    "audience": "公众",
+    "kid_unfit": false,
+    "note": "",
+    "first_seen": "",
+    "sessions": [],
+    "raw_text": "上海国际个护及日化美妆展览会 IM 开展时间 2027.03.08-03.10 举办展馆 上海新国际博览中心 距离开展 79天 展会亮点 面向个护及日化美妆行业的国际化一站式商贸平台 热门 · 展馆 11万m2 · 12.0万人 观众 · ",
+    "_id": "4aea9c9409ddf311"
    },
    {
     "title": "慕尼黑上海机器人及自动化展览会",
@@ -5229,7 +5229,7 @@
     "note": "",
     "first_seen": "",
     "sessions": [],
-    "raw_text": "慕尼黑上海机器人及自动化展览会 Automatica Shanghai 开展时间 2027.03.08-03.10 举办展馆 上海新国际博览中心 距离开展 80天 展会亮点 覆盖机器人智能制造自动化全产业链的国际化商贸平台 展馆 3万m2 ",
+    "raw_text": "慕尼黑上海机器人及自动化展览会 Automatica Shanghai 开展时间 2027.03.08-03.10 举办展馆 上海新国际博览中心 距离开展 79天 展会亮点 覆盖机器人智能制造自动化全产业链的国际化商贸平台 展馆 3万m2 ",
     "_id": "ccd1b531bc5841db"
    },
    {
@@ -5258,7 +5258,7 @@
     "note": "",
     "first_seen": "",
     "sessions": [],
-    "raw_text": "慕尼黑上海机器人及自动化展览会 Automatica Shanghai 开展时间 2027.03.08-03.10 举办展馆 上海新国际博览中心 距离开展 80天 展会亮点 覆盖机器人智能制造自动化全产业链的国际化商贸平台 展馆 3万m2 ",
+    "raw_text": "慕尼黑上海机器人及自动化展览会 Automatica Shanghai 开展时间 2027.03.08-03.10 举办展馆 上海新国际博览中心 距离开展 79天 展会亮点 覆盖机器人智能制造自动化全产业链的国际化商贸平台 展馆 3万m2 ",
     "_id": "fc90659895ad28f5"
    },
    {
@@ -5287,11 +5287,11 @@
     "note": "",
     "first_seen": "",
     "sessions": [],
-    "raw_text": "中国国际纺织纱线展览会-上海纱线展（春夏） yarnexpo 开展时间 2027.03.10-03.12 举办展馆 上海国家会展中心 距离开展 82天 展会亮点 全球领先纤维纱线商贸平台 展馆 2.65万m2 · 2.8万人 观众 · 50",
+    "raw_text": "中国国际纺织纱线展览会-上海纱线展（春夏） yarnexpo 开展时间 2027.03.10-03.12 举办展馆 上海国家会展中心 距离开展 81天 展会亮点 全球领先纤维纱线商贸平台 展馆 2.65万m2 · 2.8万人 观众 · 50",
     "_id": "3b248be5a0ff419b"
    },
    {
-    "title": "开展时间2027.03.10-03.12举办展馆上海国家会展中心距离开展82天",
+    "title": "开展时间2027.03.10-03.12举办展馆上海国家会展中心距离开展81天",
     "type": "展会",
     "source": "jufair",
     "official_url": "https://www.jufair.com/exhibition/yarnexpo-shanghai-spr/",
@@ -5316,8 +5316,8 @@
     "note": "",
     "first_seen": "",
     "sessions": [],
-    "raw_text": "中国国际纺织纱线展览会-上海纱线展（春夏） yarnexpo 开展时间 2027.03.10-03.12 举办展馆 上海国家会展中心 距离开展 82天 展会亮点 全球领先纤维纱线商贸平台 展馆 2.65万m2 · 2.8万人 观众 · 50",
-    "_id": "ae3b2d1f88d913ae"
+    "raw_text": "中国国际纺织纱线展览会-上海纱线展（春夏） yarnexpo 开展时间 2027.03.10-03.12 举办展馆 上海国家会展中心 距离开展 81天 展会亮点 全球领先纤维纱线商贸平台 展馆 2.65万m2 · 2.8万人 观众 · 50",
+    "_id": "efeec80059c5f3b6"
    },
    {
     "title": "展馆2.65万m2·2.8万人观众·500家展商",
@@ -5345,7 +5345,7 @@
     "note": "",
     "first_seen": "",
     "sessions": [],
-    "raw_text": "中国国际纺织纱线展览会-上海纱线展（春夏） yarnexpo 开展时间 2027.03.10-03.12 举办展馆 上海国家会展中心 距离开展 82天 展会亮点 全球领先纤维纱线商贸平台 展馆 2.65万m2 · 2.8万人 观众 · 50",
+    "raw_text": "中国国际纺织纱线展览会-上海纱线展（春夏） yarnexpo 开展时间 2027.03.10-03.12 举办展馆 上海国家会展中心 距离开展 81天 展会亮点 全球领先纤维纱线商贸平台 展馆 2.65万m2 · 2.8万人 观众 · 50",
     "_id": "7b50e54b0cd44156"
    },
    {
@@ -5374,7 +5374,7 @@
     "note": "",
     "first_seen": "",
     "sessions": [],
-    "raw_text": "中国国际家用纺织品及辅料博览会-上海家纺展 Intertextile 开展时间 2027.03.10-03.12 举办展馆 上海国家会展中心 距离开展 82天 展会亮点 中国唯一国家级家纺行业专业性国际贸易展览会，继法兰克福家纺展后规模最大",
+    "raw_text": "中国国际家用纺织品及辅料博览会-上海家纺展 Intertextile 开展时间 2027.03.10-03.12 举办展馆 上海国家会展中心 距离开展 81天 展会亮点 中国唯一国家级家纺行业专业性国际贸易展览会，继法兰克福家纺展后规模最大",
     "_id": "b73771c44d6a0325"
    },
    {
@@ -5403,7 +5403,7 @@
     "note": "",
     "first_seen": "",
     "sessions": [],
-    "raw_text": "中国国际家用纺织品及辅料博览会-上海家纺展 Intertextile 开展时间 2027.03.10-03.12 举办展馆 上海国家会展中心 距离开展 82天 展会亮点 中国唯一国家级家纺行业专业性国际贸易展览会，继法兰克福家纺展后规模最大",
+    "raw_text": "中国国际家用纺织品及辅料博览会-上海家纺展 Intertextile 开展时间 2027.03.10-03.12 举办展馆 上海国家会展中心 距离开展 81天 展会亮点 中国唯一国家级家纺行业专业性国际贸易展览会，继法兰克福家纺展后规模最大",
     "_id": "13f3e6007aa98541"
    },
    {
@@ -5871,6 +5871,35 @@
     "_id": "45dfe28c0f0e90a3"
    },
    {
+    "title": "开展时间2027.03.10-03.12举办展馆上海国家会展中心距离开展82天",
+    "type": "展会",
+    "source": "jufair",
+    "official_url": "https://www.jufair.com/exhibition/intertextile-shanghai/",
+    "venue": "国家会展中心",
+    "district": "",
+    "start_date": "2027-03-10",
+    "end_date": "",
+    "open_ticket_time": "",
+    "price_range": "",
+    "price_min": null,
+    "kid_friendly": false,
+    "age_range": "",
+    "tags": [
+     "国际"
+    ],
+    "cover": "",
+    "status": "upcoming",
+    "featured": false,
+    "kind": "临时",
+    "audience": "公众",
+    "kid_unfit": false,
+    "note": "",
+    "first_seen": "",
+    "sessions": [],
+    "raw_text": "中国上海国际纺织面料及辅料（春夏）展览会 Intertextile Shanghai 开展时间 2027.03.10-03.12 举办展馆 上海国家会展中心 距离开展 82天 展会亮点 面向纺织面料及辅料行业的国际化商贸平台，汇集全球25个",
+    "_id": "ae3b2d1f88d913ae"
+   },
+   {
     "title": "热门·展馆27.6万m2·7.8万人观众·4538家展商",
     "type": "展会",
     "source": "jufair",
@@ -6306,64 +6335,6 @@
     "_id": "6abaa650baec0772"
    },
    {
-    "title": "中国国际五金博览会",
-    "type": "展会",
-    "source": "jufair",
-    "official_url": "https://www.jufair.com/exhibition/cihf/",
-    "venue": "国家会展中心",
-    "district": "",
-    "start_date": "2027-03-17",
-    "end_date": "",
-    "open_ticket_time": "",
-    "price_range": "",
-    "price_min": null,
-    "kid_friendly": false,
-    "age_range": "",
-    "tags": [
-     "国际"
-    ],
-    "cover": "",
-    "status": "upcoming",
-    "featured": false,
-    "kind": "临时",
-    "audience": "公众",
-    "kid_unfit": false,
-    "note": "",
-    "first_seen": "",
-    "sessions": [],
-    "raw_text": "中国国际五金博览会 CIHF 开展时间 2027.03.17-03.19 举办展馆 上海国家会展中心 距离开展 89天 展会亮点 面向五金机电行业的国际化专业展会，中国规模最大品牌集中度最高的五金专业展会之一 热门 · 展馆 17万m2 ·",
-    "_id": "ddb2c6e1f3ab26bc"
-   },
-   {
-    "title": "热门·展馆17万m2·10.0万人观众·3170家展商",
-    "type": "展会",
-    "source": "jufair",
-    "official_url": "https://www.jufair.com/exhibition/cihf/",
-    "venue": "国家会展中心",
-    "district": "",
-    "start_date": "2027-03-17",
-    "end_date": "",
-    "open_ticket_time": "",
-    "price_range": "",
-    "price_min": null,
-    "kid_friendly": false,
-    "age_range": "",
-    "tags": [
-     "国际"
-    ],
-    "cover": "",
-    "status": "upcoming",
-    "featured": false,
-    "kind": "临时",
-    "audience": "公众",
-    "kid_unfit": false,
-    "note": "",
-    "first_seen": "",
-    "sessions": [],
-    "raw_text": "中国国际五金博览会 CIHF 开展时间 2027.03.17-03.19 举办展馆 上海国家会展中心 距离开展 89天 展会亮点 面向五金机电行业的国际化专业展会，中国规模最大品牌集中度最高的五金专业展会之一 热门 · 展馆 17万m2 ·",
-    "_id": "0b8fa39cd93f60a7"
-   },
-   {
     "title": "上海国际件杂货运输展WBX",
     "type": "展会",
     "source": "jufair",
@@ -6449,6 +6420,64 @@
     "sessions": [],
     "raw_text": "上海国际件杂货运输展WBX World Breakbulk Expo 开展时间 2027.03.17-03.18 举办展馆 上海世博展览馆 距离开展 89天 展会亮点 亚洲最大国际件杂货运输和项目物流B2B展会平台 热门 · 展馆 1.2万",
     "_id": "71c2c6c365ce0e73"
+   },
+   {
+    "title": "中国国际五金博览会",
+    "type": "展会",
+    "source": "jufair",
+    "official_url": "https://www.jufair.com/exhibition/cihf/",
+    "venue": "国家会展中心",
+    "district": "",
+    "start_date": "2027-03-17",
+    "end_date": "",
+    "open_ticket_time": "",
+    "price_range": "",
+    "price_min": null,
+    "kid_friendly": false,
+    "age_range": "",
+    "tags": [
+     "国际"
+    ],
+    "cover": "",
+    "status": "upcoming",
+    "featured": false,
+    "kind": "临时",
+    "audience": "公众",
+    "kid_unfit": false,
+    "note": "",
+    "first_seen": "",
+    "sessions": [],
+    "raw_text": "中国国际五金博览会 CIHF 开展时间 2027.03.17-03.19 举办展馆 上海国家会展中心 距离开展 89天 展会亮点 面向五金机电行业的国际化专业展会，中国规模最大品牌集中度最高的五金专业展会之一 热门 · 展馆 17万m2 ·",
+    "_id": "ddb2c6e1f3ab26bc"
+   },
+   {
+    "title": "热门·展馆17万m2·10.0万人观众·3170家展商",
+    "type": "展会",
+    "source": "jufair",
+    "official_url": "https://www.jufair.com/exhibition/cihf/",
+    "venue": "国家会展中心",
+    "district": "",
+    "start_date": "2027-03-17",
+    "end_date": "",
+    "open_ticket_time": "",
+    "price_range": "",
+    "price_min": null,
+    "kid_friendly": false,
+    "age_range": "",
+    "tags": [
+     "国际"
+    ],
+    "cover": "",
+    "status": "upcoming",
+    "featured": false,
+    "kind": "临时",
+    "audience": "公众",
+    "kid_unfit": false,
+    "note": "",
+    "first_seen": "",
+    "sessions": [],
+    "raw_text": "中国国际五金博览会 CIHF 开展时间 2027.03.17-03.19 举办展馆 上海国家会展中心 距离开展 89天 展会亮点 面向五金机电行业的国际化专业展会，中国规模最大品牌集中度最高的五金专业展会之一 热门 · 展馆 17万m2 ·",
+    "_id": "0b8fa39cd93f60a7"
    },
    {
     "title": "上海国际IP授权产业博览会",
@@ -6741,6 +6770,35 @@
     "_id": "85f246f2cc55ac8b"
    },
    {
+    "title": "上海国际生活时尚内衣展览会",
+    "type": "展会",
+    "source": "jufair",
+    "official_url": "https://www.jufair.com/exhibition/sue/",
+    "venue": "世博展览馆",
+    "district": "",
+    "start_date": "2027-03-22",
+    "end_date": "",
+    "open_ticket_time": "",
+    "price_range": "",
+    "price_min": null,
+    "kid_friendly": false,
+    "age_range": "",
+    "tags": [
+     "国际"
+    ],
+    "cover": "",
+    "status": "upcoming",
+    "featured": false,
+    "kind": "临时",
+    "audience": "公众",
+    "kid_unfit": false,
+    "note": "",
+    "first_seen": "",
+    "sessions": [],
+    "raw_text": "上海国际生活时尚内衣展览会 SUE 开展时间 2027.03.22-03.24 举办展馆 上海世博展览馆 距离开展 94天 展会亮点 面向内衣行业及贴身衣物供应链的华东地区专业商贸平台 展馆 5万m2 · 3.0万人 观众 · 800 家展",
+    "_id": "9f8be4f2ff9f11df"
+   },
+   {
     "title": "上海国际时尚饰品及首饰展",
     "type": "展会",
     "source": "jufair",
@@ -6797,35 +6855,6 @@
     "sessions": [],
     "raw_text": "上海国际时尚饰品及首饰展 FJE Shanghai 开展时间 2027.03.22-03.24 举办展馆 上海世博展览馆 距离开展 94天 展会亮点 面向饰品及首饰行业的开年首场B2B商贸平台 展馆 5万m2 · 3.0万人 观众 · 10",
     "_id": "8de090af4d555bf4"
-   },
-   {
-    "title": "上海国际生活时尚内衣展览会",
-    "type": "展会",
-    "source": "jufair",
-    "official_url": "https://www.jufair.com/exhibition/sue/",
-    "venue": "世博展览馆",
-    "district": "",
-    "start_date": "2027-03-22",
-    "end_date": "",
-    "open_ticket_time": "",
-    "price_range": "",
-    "price_min": null,
-    "kid_friendly": false,
-    "age_range": "",
-    "tags": [
-     "国际"
-    ],
-    "cover": "",
-    "status": "upcoming",
-    "featured": false,
-    "kind": "临时",
-    "audience": "公众",
-    "kid_unfit": false,
-    "note": "",
-    "first_seen": "",
-    "sessions": [],
-    "raw_text": "上海国际生活时尚内衣展览会 SUE 开展时间 2027.03.22-03.24 举办展馆 上海世博展览馆 距离开展 94天 展会亮点 面向内衣行业及贴身衣物供应链的华东地区专业商贸平台 展馆 5万m2 · 3.0万人 观众 · 800 家展",
-    "_id": "9f8be4f2ff9f11df"
    },
    {
     "title": "上海袜交会-上海国际袜业采购交易展",
@@ -6886,122 +6915,6 @@
     "_id": "84f7468181685529"
    },
    {
-    "title": "上海国际增材制造应用技术展览会",
-    "type": "展会",
-    "source": "jufair",
-    "official_url": "https://www.jufair.com/exhibition/am-china/",
-    "venue": "国家会展中心",
-    "district": "",
-    "start_date": "2027-03-24",
-    "end_date": "",
-    "open_ticket_time": "",
-    "price_range": "",
-    "price_min": null,
-    "kid_friendly": false,
-    "age_range": "",
-    "tags": [
-     "国际"
-    ],
-    "cover": "",
-    "status": "upcoming",
-    "featured": false,
-    "kind": "临时",
-    "audience": "公众",
-    "kid_unfit": false,
-    "note": "",
-    "first_seen": "",
-    "sessions": [],
-    "raw_text": "上海国际增材制造应用技术展览会 AM China 开展时间 2027.03.24-03.26 举办展馆 上海国家会展中心 距离开展 96天 展会亮点 以应用需求为导向汇聚全球增材制造行业优秀企业最具影响力的行业盛会之一 展馆 4.5万m2 ",
-    "_id": "67df9bfddb517c2b"
-   },
-   {
-    "title": "开展时间2027.03.24-03.26举办展馆上海国家会展中心距离开展96天",
-    "type": "展会",
-    "source": "jufair",
-    "official_url": "https://www.jufair.com/exhibition/am-china/",
-    "venue": "国家会展中心",
-    "district": "",
-    "start_date": "2027-03-24",
-    "end_date": "",
-    "open_ticket_time": "",
-    "price_range": "",
-    "price_min": null,
-    "kid_friendly": false,
-    "age_range": "",
-    "tags": [
-     "国际"
-    ],
-    "cover": "",
-    "status": "upcoming",
-    "featured": false,
-    "kind": "临时",
-    "audience": "公众",
-    "kid_unfit": false,
-    "note": "",
-    "first_seen": "",
-    "sessions": [],
-    "raw_text": "上海国际增材制造应用技术展览会 AM China 开展时间 2027.03.24-03.26 举办展馆 上海国家会展中心 距离开展 96天 展会亮点 以应用需求为导向汇聚全球增材制造行业优秀企业最具影响力的行业盛会之一 展馆 4.5万m2 ",
-    "_id": "d0418d7703ef799d"
-   },
-   {
-    "title": "展馆4.5万m2·6.5万人观众·900家展商",
-    "type": "展会",
-    "source": "jufair",
-    "official_url": "https://www.jufair.com/exhibition/am-china/",
-    "venue": "国家会展中心",
-    "district": "",
-    "start_date": "2027-03-24",
-    "end_date": "",
-    "open_ticket_time": "",
-    "price_range": "",
-    "price_min": null,
-    "kid_friendly": false,
-    "age_range": "",
-    "tags": [
-     "国际"
-    ],
-    "cover": "",
-    "status": "upcoming",
-    "featured": false,
-    "kind": "临时",
-    "audience": "公众",
-    "kid_unfit": false,
-    "note": "",
-    "first_seen": "",
-    "sessions": [],
-    "raw_text": "上海国际增材制造应用技术展览会 AM China 开展时间 2027.03.24-03.26 举办展馆 上海国家会展中心 距离开展 96天 展会亮点 以应用需求为导向汇聚全球增材制造行业优秀企业最具影响力的行业盛会之一 展馆 4.5万m2 ",
-    "_id": "5ab227449eca283e"
-   },
-   {
-    "title": "上海国际粉体加工与处理展览会",
-    "type": "展会",
-    "source": "jufair",
-    "official_url": "https://www.jufair.com/exhibition/powdex-china/",
-    "venue": "国家会展中心",
-    "district": "",
-    "start_date": "2027-03-24",
-    "end_date": "",
-    "open_ticket_time": "",
-    "price_range": "",
-    "price_min": null,
-    "kid_friendly": false,
-    "age_range": "",
-    "tags": [
-     "国际"
-    ],
-    "cover": "",
-    "status": "upcoming",
-    "featured": false,
-    "kind": "临时",
-    "audience": "公众",
-    "kid_unfit": false,
-    "note": "",
-    "first_seen": "",
-    "sessions": [],
-    "raw_text": "上海国际粉体加工与处理展览会 POWDEX CHINA 开展时间 2027.03.24-03.26 举办展馆 上海国家会展中心 距离开展 96天 展会亮点 面向粉体加工与处理行业的国际化技术装备推广展示平台 展馆 4.5万m2 · 6.5万",
-    "_id": "e1f259418c095c66"
-   },
-   {
     "title": "上海国际磁性材料与应用产业链展览会",
     "type": "展会",
     "source": "jufair",
@@ -7029,6 +6942,64 @@
     "sessions": [],
     "raw_text": "上海国际磁性材料与应用产业链展览会 MMIC CHINA 开展时间 2027.03.24-03.26 举办展馆 上海国家会展中心 距离开展 96天 展会亮点 面向磁性材料与应用产业链的国际化商贸平台 展馆 4.5万m2 · 6.5万人 观众",
     "_id": "e0876c5069556723"
+   },
+   {
+    "title": "开展时间2027.03.24-03.26举办展馆上海国家会展中心距离开展96天",
+    "type": "展会",
+    "source": "jufair",
+    "official_url": "https://www.jufair.com/exhibition/mmic-china/",
+    "venue": "国家会展中心",
+    "district": "",
+    "start_date": "2027-03-24",
+    "end_date": "",
+    "open_ticket_time": "",
+    "price_range": "",
+    "price_min": null,
+    "kid_friendly": false,
+    "age_range": "",
+    "tags": [
+     "国际"
+    ],
+    "cover": "",
+    "status": "upcoming",
+    "featured": false,
+    "kind": "临时",
+    "audience": "公众",
+    "kid_unfit": false,
+    "note": "",
+    "first_seen": "",
+    "sessions": [],
+    "raw_text": "上海国际磁性材料与应用产业链展览会 MMIC CHINA 开展时间 2027.03.24-03.26 举办展馆 上海国家会展中心 距离开展 96天 展会亮点 面向磁性材料与应用产业链的国际化商贸平台 展馆 4.5万m2 · 6.5万人 观众",
+    "_id": "d0418d7703ef799d"
+   },
+   {
+    "title": "展馆4.5万m2·6.5万人观众·900家展商",
+    "type": "展会",
+    "source": "jufair",
+    "official_url": "https://www.jufair.com/exhibition/mmic-china/",
+    "venue": "国家会展中心",
+    "district": "",
+    "start_date": "2027-03-24",
+    "end_date": "",
+    "open_ticket_time": "",
+    "price_range": "",
+    "price_min": null,
+    "kid_friendly": false,
+    "age_range": "",
+    "tags": [
+     "国际"
+    ],
+    "cover": "",
+    "status": "upcoming",
+    "featured": false,
+    "kind": "临时",
+    "audience": "公众",
+    "kid_unfit": false,
+    "note": "",
+    "first_seen": "",
+    "sessions": [],
+    "raw_text": "上海国际磁性材料与应用产业链展览会 MMIC CHINA 开展时间 2027.03.24-03.26 举办展馆 上海国家会展中心 距离开展 96天 展会亮点 面向磁性材料与应用产业链的国际化商贸平台 展馆 4.5万m2 · 6.5万人 观众",
+    "_id": "5ab227449eca283e"
    },
    {
     "title": "中国（上海）机器视觉展览会",
@@ -7116,6 +7087,122 @@
     "sessions": [],
     "raw_text": "中国（上海）机器视觉展览会 VisionChina 开展时间 2027.03.24-03.26 举办展馆 上海新国际博览中心 距离开展 96天 展会亮点 全球机器视觉行业第一大展览会，中外机器视觉企业广泛交流与合作的重要平台 展馆 4万m2",
     "_id": "0b973a205dec1bc3"
+   },
+   {
+    "title": "上海国际增材制造应用技术展览会",
+    "type": "展会",
+    "source": "jufair",
+    "official_url": "https://www.jufair.com/exhibition/am-china/",
+    "venue": "国家会展中心",
+    "district": "",
+    "start_date": "2027-03-24",
+    "end_date": "",
+    "open_ticket_time": "",
+    "price_range": "",
+    "price_min": null,
+    "kid_friendly": false,
+    "age_range": "",
+    "tags": [
+     "国际"
+    ],
+    "cover": "",
+    "status": "upcoming",
+    "featured": false,
+    "kind": "临时",
+    "audience": "公众",
+    "kid_unfit": false,
+    "note": "",
+    "first_seen": "",
+    "sessions": [],
+    "raw_text": "上海国际增材制造应用技术展览会 AM China 开展时间 2027.03.24-03.26 举办展馆 上海国家会展中心 距离开展 96天 展会亮点 以应用需求为导向汇聚全球增材制造行业优秀企业最具影响力的行业盛会之一 展馆 4.5万m2 ",
+    "_id": "67df9bfddb517c2b"
+   },
+   {
+    "title": "上海国际粉体加工与处理展览会",
+    "type": "展会",
+    "source": "jufair",
+    "official_url": "https://www.jufair.com/exhibition/powdex-china/",
+    "venue": "国家会展中心",
+    "district": "",
+    "start_date": "2027-03-24",
+    "end_date": "",
+    "open_ticket_time": "",
+    "price_range": "",
+    "price_min": null,
+    "kid_friendly": false,
+    "age_range": "",
+    "tags": [
+     "国际"
+    ],
+    "cover": "",
+    "status": "upcoming",
+    "featured": false,
+    "kind": "临时",
+    "audience": "公众",
+    "kid_unfit": false,
+    "note": "",
+    "first_seen": "",
+    "sessions": [],
+    "raw_text": "上海国际粉体加工与处理展览会 POWDEX CHINA 开展时间 2027.03.24-03.26 举办展馆 上海国家会展中心 距离开展 96天 展会亮点 面向粉体加工与处理行业的国际化技术装备推广展示平台 展馆 4.5万m2 · 6.5万",
+    "_id": "e1f259418c095c66"
+   },
+   {
+    "title": "中国（上海）国际现代农业科技展览会",
+    "type": "展会",
+    "source": "jufair",
+    "official_url": "https://www.jufair.com/exhibition/agtech/",
+    "venue": "国家会展中心",
+    "district": "",
+    "start_date": "2027-03-24",
+    "end_date": "",
+    "open_ticket_time": "",
+    "price_range": "",
+    "price_min": null,
+    "kid_friendly": false,
+    "age_range": "",
+    "tags": [
+     "国际"
+    ],
+    "cover": "",
+    "status": "upcoming",
+    "featured": false,
+    "kind": "临时",
+    "audience": "公众",
+    "kid_unfit": false,
+    "note": "",
+    "first_seen": "",
+    "sessions": [],
+    "raw_text": "中国（上海）国际现代农业科技展览会 AgTech 开展时间 2027.03.24-03.26 举办展馆 上海国家会展中心 距离开展 96天 展会亮点 聚焦农业科技，涵盖温室、灌溉、农用航空、种业和智慧农业的全球农资行业交流盛会 热门 · 展",
+    "_id": "0a9539158ee1b3cc"
+   },
+   {
+    "title": "热门·展馆9万m2·10.0万人观众·1500家展商",
+    "type": "展会",
+    "source": "jufair",
+    "official_url": "https://www.jufair.com/exhibition/agtech/",
+    "venue": "国家会展中心",
+    "district": "",
+    "start_date": "2027-03-24",
+    "end_date": "",
+    "open_ticket_time": "",
+    "price_range": "",
+    "price_min": null,
+    "kid_friendly": false,
+    "age_range": "",
+    "tags": [
+     "国际"
+    ],
+    "cover": "",
+    "status": "upcoming",
+    "featured": false,
+    "kind": "临时",
+    "audience": "公众",
+    "kid_unfit": false,
+    "note": "",
+    "first_seen": "",
+    "sessions": [],
+    "raw_text": "中国（上海）国际现代农业科技展览会 AgTech 开展时间 2027.03.24-03.26 举办展馆 上海国家会展中心 距离开展 96天 展会亮点 聚焦农业科技，涵盖温室、灌溉、农用航空、种业和智慧农业的全球农资行业交流盛会 热门 · 展",
+    "_id": "9d6580d7f7c5cf78"
    },
    {
     "title": "中国（上海）国际农化装备及植保器械展览会",
@@ -7234,64 +7321,6 @@
     "_id": "0dc12960b5f9bb5d"
    },
    {
-    "title": "中国（上海）国际现代农业科技展览会",
-    "type": "展会",
-    "source": "jufair",
-    "official_url": "https://www.jufair.com/exhibition/agtech/",
-    "venue": "国家会展中心",
-    "district": "",
-    "start_date": "2027-03-24",
-    "end_date": "",
-    "open_ticket_time": "",
-    "price_range": "",
-    "price_min": null,
-    "kid_friendly": false,
-    "age_range": "",
-    "tags": [
-     "国际"
-    ],
-    "cover": "",
-    "status": "upcoming",
-    "featured": false,
-    "kind": "临时",
-    "audience": "公众",
-    "kid_unfit": false,
-    "note": "",
-    "first_seen": "",
-    "sessions": [],
-    "raw_text": "中国（上海）国际现代农业科技展览会 AgTech 开展时间 2027.03.24-03.26 举办展馆 上海国家会展中心 距离开展 96天 展会亮点 聚焦农业科技，涵盖温室、灌溉、农用航空、种业和智慧农业的全球农资行业交流盛会 热门 · 展",
-    "_id": "0a9539158ee1b3cc"
-   },
-   {
-    "title": "热门·展馆9万m2·10.0万人观众·1500家展商",
-    "type": "展会",
-    "source": "jufair",
-    "official_url": "https://www.jufair.com/exhibition/agtech/",
-    "venue": "国家会展中心",
-    "district": "",
-    "start_date": "2027-03-24",
-    "end_date": "",
-    "open_ticket_time": "",
-    "price_range": "",
-    "price_min": null,
-    "kid_friendly": false,
-    "age_range": "",
-    "tags": [
-     "国际"
-    ],
-    "cover": "",
-    "status": "upcoming",
-    "featured": false,
-    "kind": "临时",
-    "audience": "公众",
-    "kid_unfit": false,
-    "note": "",
-    "first_seen": "",
-    "sessions": [],
-    "raw_text": "中国（上海）国际现代农业科技展览会 AgTech 开展时间 2027.03.24-03.26 举办展馆 上海国家会展中心 距离开展 96天 展会亮点 聚焦农业科技，涵盖温室、灌溉、农用航空、种业和智慧农业的全球农资行业交流盛会 热门 · 展",
-    "_id": "9d6580d7f7c5cf78"
-   },
-   {
     "title": "中国（上海）国际农用化学品展览会CAC",
     "type": "展会",
     "source": "jufair",
@@ -7350,7 +7379,7 @@
     "_id": "216c28744bc90633"
    }
   ],
-  "count": 126,
+  "count": 127,
   "last_success": "2026-12-18"
  },
  "shcstheatre": {
