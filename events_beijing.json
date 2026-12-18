@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18 13:10 北京时间",
+ "generatedAt": "2026-12-19 01:40 北京时间",
  "count": 142,
  "health": {
   "curated_beijing": {
@@ -20,7 +20,7 @@
   },
   "showstart_beijing": {
    "status": "ok",
-   "count": 100,
+   "count": 99,
    "last_success": "2026-12-18"
   }
  },
@@ -193,14 +193,14 @@
    "sessions": [],
    "programs": [
     {
-     "t": "严艺丹2026请服仙丹北京站",
-     "d": "2026-12-18",
-     "u": "https://www.showstart.com/event/309292"
-    },
-    {
      "t": "Ruintop说唱派对",
      "d": "2026-12-19",
      "u": "https://www.showstart.com/event/317258"
+    },
+    {
+     "t": "花墙FancyWall「This,That」十周年巡演 北京站",
+     "d": "2026-12-25",
+     "u": "https://www.showstart.com/event/314047"
     }
    ]
   },
@@ -300,6 +300,11 @@
    "sessions": [],
    "programs": [
     {
+     "t": "全景沉浸互动剧场《大真探赵赶鹅》",
+     "d": "2026-12-18",
+     "u": "https://www.showstart.com/event/318889"
+    },
+    {
      "t": "沪剧《短章边》",
      "d": "2026-12-19",
      "u": "https://www.showstart.com/event/312877"
@@ -308,6 +313,11 @@
      "t": "菲莉帕·苏&史蒂文·帕斯奎尔音乐会 Phillipa Soo & Steven Pasquale Live in Con",
      "d": "2026-12-19",
      "u": "https://www.showstart.com/event/316981"
+    },
+    {
+     "t": "婉平国风音乐剧《双姝》｜千年万岁椒花颂声",
+     "d": "2026-12-25",
+     "u": "https://www.showstart.com/event/315599"
     }
    ]
   },
@@ -363,19 +373,19 @@
      "u": "https://i.laoshechaguan.cn/list/327317671.html"
     },
     {
-     "t": "老舍茶馆京味儿相声专场演出",
-     "d": "2026-12-18",
-     "u": "https://i.laoshechaguan.cn/list/421954981.html"
-    },
-    {
-     "t": "老舍茶馆 亲子皮影戏",
-     "d": "2026-12-18",
-     "u": "https://i.laoshechaguan.cn/list/306323524.html"
-    },
-    {
      "t": "老舍茶馆京味综艺演出《四季北京·茶》",
      "d": "2026-12-18",
      "u": "https://i.laoshechaguan.cn/list/101457.html"
+    },
+    {
+     "t": "老舍茶馆 亲子皮影戏",
+     "d": "2026-12-19",
+     "u": "https://i.laoshechaguan.cn/list/306323524.html"
+    },
+    {
+     "t": "老舍茶馆京味儿相声专场演出",
+     "d": "2026-12-19",
+     "u": "https://i.laoshechaguan.cn/list/421954981.html"
     },
     {
      "t": "老舍茶馆评书专场",
@@ -764,14 +774,14 @@
    "sessions": [],
    "programs": [
     {
-     "t": "严艺丹2026请服仙丹北京站",
-     "d": "2026-12-18",
-     "u": "https://www.showstart.com/event/309292"
-    },
-    {
      "t": "Ruintop说唱派对",
      "d": "2026-12-19",
      "u": "https://www.showstart.com/event/317258"
+    },
+    {
+     "t": "花墙FancyWall「This,That」十周年巡演 北京站",
+     "d": "2026-12-25",
+     "u": "https://www.showstart.com/event/314047"
     }
    ]
   },
@@ -799,14 +809,14 @@
    "sessions": [],
    "programs": [
     {
-     "t": "严艺丹2026请服仙丹北京站",
-     "d": "2026-12-18",
-     "u": "https://www.showstart.com/event/309292"
-    },
-    {
      "t": "Ruintop说唱派对",
      "d": "2026-12-19",
      "u": "https://www.showstart.com/event/317258"
+    },
+    {
+     "t": "花墙FancyWall「This,That」十周年巡演 北京站",
+     "d": "2026-12-25",
+     "u": "https://www.showstart.com/event/314047"
     }
    ]
   },
@@ -1095,7 +1105,13 @@
    "audience": "公众",
    "kid_unfit": false,
    "sessions": [],
-   "programs": []
+   "programs": [
+    {
+     "t": "【北京】2027新年音乐会—北京站",
+     "d": "2026-12-25",
+     "u": "https://www.showstart.com/event/303088"
+    }
+   ]
   },
   {
    "title": "中山公园音乐堂",
@@ -1151,11 +1167,6 @@
    "sessions": [],
    "programs": [
     {
-     "t": "北京丨12.18 琴键之间：从摇摆到放克 · 致敬爵士颤音琴先驱",
-     "d": "2026-12-18",
-     "u": "https://www.showstart.com/event/318314"
-    },
-    {
      "t": "北京丨12.19 「多彩巴西Colours of Brazil」杨雪霏 拉丁爵士音乐会",
      "d": "2026-12-19",
      "u": "https://www.showstart.com/event/317093"
@@ -1171,7 +1182,7 @@
      "u": "https://www.showstart.com/event/317473"
     },
     {
-     "t": "北京丨12.24-25 BNCJO 圣诞特别专场",
+     "t": "北京丨12.24-25 BNCJO 冬日限定演出",
      "d": "2026-12-24",
      "u": "https://www.showstart.com/event/318077"
     }
@@ -1200,11 +1211,6 @@
    "kid_unfit": false,
    "sessions": [],
    "programs": [
-    {
-     "t": "大师之夜•浪漫主义的美与激情——叶甫根尼•米哈伊洛夫钢琴独奏新年音乐会",
-     "d": "2026-12-18",
-     "u": "https://www.showstart.com/event/313095"
-    },
     {
      "t": "冬至阳生春又来——古籍国风冬至音乐会",
      "d": "2026-12-20",
@@ -1862,50 +1868,6 @@
    "sessions": []
   },
   {
-   "title": "老舍茶馆京味儿相声专场演出",
-   "type": "演出",
-   "venue": "北京老舍茶馆",
-   "district": "",
-   "start_date": "2026-12-18",
-   "end_date": "",
-   "open_ticket_time": "",
-   "price_range": "114-266起",
-   "kid_friendly": false,
-   "age_range": "",
-   "tags": [],
-   "official_url": "https://i.laoshechaguan.cn/list/421954981.html",
-   "featured": false,
-   "note": "",
-   "first_seen": "2026-12-17",
-   "kind": "临时",
-   "audience": "公众",
-   "kid_unfit": false,
-   "sessions": []
-  },
-  {
-   "title": "老舍茶馆 亲子皮影戏",
-   "type": "演出",
-   "venue": "北京老舍茶馆",
-   "district": "",
-   "start_date": "2026-12-18",
-   "end_date": "",
-   "open_ticket_time": "",
-   "price_range": "76-95起",
-   "kid_friendly": true,
-   "age_range": "",
-   "tags": [
-    "亲子"
-   ],
-   "official_url": "https://i.laoshechaguan.cn/list/306323524.html",
-   "featured": false,
-   "note": "",
-   "first_seen": "2026-12-17",
-   "kind": "临时",
-   "audience": "公众",
-   "kid_unfit": false,
-   "sessions": []
-  },
-  {
    "title": "老舍茶馆京味综艺演出《四季北京·茶》",
    "type": "演出",
    "venue": "北京老舍茶馆",
@@ -1918,6 +1880,50 @@
    "age_range": "",
    "tags": [],
    "official_url": "https://i.laoshechaguan.cn/list/101457.html",
+   "featured": false,
+   "note": "",
+   "first_seen": "2026-12-18",
+   "kind": "临时",
+   "audience": "公众",
+   "kid_unfit": false,
+   "sessions": []
+  },
+  {
+   "title": "老舍茶馆 亲子皮影戏",
+   "type": "演出",
+   "venue": "北京老舍茶馆",
+   "district": "",
+   "start_date": "2026-12-19",
+   "end_date": "",
+   "open_ticket_time": "",
+   "price_range": "76-95起",
+   "kid_friendly": true,
+   "age_range": "",
+   "tags": [
+    "亲子"
+   ],
+   "official_url": "https://i.laoshechaguan.cn/list/306323524.html",
+   "featured": false,
+   "note": "",
+   "first_seen": "2026-12-18",
+   "kind": "临时",
+   "audience": "公众",
+   "kid_unfit": false,
+   "sessions": []
+  },
+  {
+   "title": "老舍茶馆京味儿相声专场演出",
+   "type": "演出",
+   "venue": "北京老舍茶馆",
+   "district": "",
+   "start_date": "2026-12-19",
+   "end_date": "",
+   "open_ticket_time": "",
+   "price_range": "114-266起",
+   "kid_friendly": false,
+   "age_range": "",
+   "tags": [],
+   "official_url": "https://i.laoshechaguan.cn/list/421954981.html",
    "featured": false,
    "note": "",
    "first_seen": "2026-12-18",
@@ -1990,27 +1996,6 @@
    "sessions": []
   },
   {
-   "title": "YangYang 4444 2026 Live Tour-北京站",
-   "type": "演出",
-   "venue": "福浪LIVEHOUSE-浪",
-   "district": "",
-   "start_date": "2026-12-18",
-   "end_date": "",
-   "open_ticket_time": "",
-   "price_range": "108起",
-   "kid_friendly": false,
-   "age_range": "",
-   "tags": [],
-   "official_url": "https://www.showstart.com/event/313339",
-   "featured": false,
-   "note": "",
-   "first_seen": "2026-12-06",
-   "kind": "临时",
-   "audience": "公众",
-   "kid_unfit": false,
-   "sessions": []
-  },
-  {
    "title": "梁龙&空花组 嘉宾|音乐话剧《正在吃草的罗西南多》+孟京辉戏剧摇滚金曲现场|酒水畅饮",
    "type": "演出",
    "venue": "子夜剧场",
@@ -2026,27 +2011,6 @@
    "featured": false,
    "note": "",
    "first_seen": "2026-12-16",
-   "kind": "临时",
-   "audience": "公众",
-   "kid_unfit": false,
-   "sessions": []
-  },
-  {
-   "title": "严艺丹2026请服仙丹北京站",
-   "type": "演出",
-   "venue": "MAO Livehouse北京（东郎店）",
-   "district": "",
-   "start_date": "2026-12-18",
-   "end_date": "",
-   "open_ticket_time": "",
-   "price_range": "68起",
-   "kid_friendly": false,
-   "age_range": "",
-   "tags": [],
-   "official_url": "https://www.showstart.com/event/309292",
-   "featured": false,
-   "note": "",
-   "first_seen": "2026-12-06",
    "kind": "临时",
    "audience": "公众",
    "kid_unfit": false,
@@ -2074,84 +2038,23 @@
    "sessions": []
   },
   {
-   "title": "2027新年音乐会",
+   "title": "全景沉浸互动剧场《大真探赵赶鹅》",
    "type": "演出",
-   "venue": "北京中山音乐堂",
+   "venue": "天桥艺术中心-多功能厅",
    "district": "",
    "start_date": "2026-12-18",
    "end_date": "",
    "open_ticket_time": "",
-   "price_range": "180起",
-   "kid_friendly": false,
+   "price_range": "288起",
+   "kid_friendly": true,
    "age_range": "",
-   "tags": [],
-   "official_url": "https://www.showstart.com/event/306792",
+   "tags": [
+    "亲子"
+   ],
+   "official_url": "https://www.showstart.com/event/318889",
    "featured": false,
    "note": "",
-   "first_seen": "2026-12-06",
-   "kind": "临时",
-   "audience": "公众",
-   "kid_unfit": false,
-   "sessions": []
-  },
-  {
-   "title": "生番「乐来悦好」2026生日派对",
-   "type": "演出",
-   "venue": "魅现场",
-   "district": "",
-   "start_date": "2026-12-18",
-   "end_date": "",
-   "open_ticket_time": "",
-   "price_range": "150",
-   "kid_friendly": false,
-   "age_range": "",
-   "tags": [],
-   "official_url": "https://www.showstart.com/event/318081",
-   "featured": false,
-   "note": "",
-   "first_seen": "2026-12-08",
-   "kind": "临时",
-   "audience": "公众",
-   "kid_unfit": false,
-   "sessions": []
-  },
-  {
-   "title": "一生所爱-《刀剑如梦》《偏爱》经典武侠&影视流行金曲演唱会",
-   "type": "演出",
-   "venue": "三里屯-爱乐汇艺术空间-时空剧场",
-   "district": "",
-   "start_date": "2026-12-18",
-   "end_date": "",
-   "open_ticket_time": "",
-   "price_range": "100起",
-   "kid_friendly": false,
-   "age_range": "",
-   "tags": [],
-   "official_url": "https://www.showstart.com/event/316850",
-   "featured": false,
-   "note": "",
-   "first_seen": "2026-12-06",
-   "kind": "临时",
-   "audience": "公众",
-   "kid_unfit": false,
-   "sessions": []
-  },
-  {
-   "title": "大师之夜•浪漫主义的美与激情——叶甫根尼•米哈伊洛夫钢琴独奏新年音乐会",
-   "type": "演出",
-   "venue": "国图艺术中心",
-   "district": "",
-   "start_date": "2026-12-18",
-   "end_date": "",
-   "open_ticket_time": "",
-   "price_range": "100起",
-   "kid_friendly": false,
-   "age_range": "",
-   "tags": [],
-   "official_url": "https://www.showstart.com/event/313095",
-   "featured": false,
-   "note": "",
-   "first_seen": "2026-12-06",
+   "first_seen": "2026-12-18",
    "kind": "临时",
    "audience": "公众",
    "kid_unfit": false,
@@ -2194,90 +2097,6 @@
    "featured": false,
    "note": "",
    "first_seen": "2026-12-06",
-   "kind": "临时",
-   "audience": "公众",
-   "kid_unfit": false,
-   "sessions": []
-  },
-  {
-   "title": "ALASH「无界时间」2026 巡回演出 北京站",
-   "type": "演出",
-   "venue": "黄昏黎明DDC",
-   "district": "",
-   "start_date": "2026-12-18",
-   "end_date": "",
-   "open_ticket_time": "",
-   "price_range": "170起",
-   "kid_friendly": false,
-   "age_range": "",
-   "tags": [],
-   "official_url": "https://www.showstart.com/event/316786",
-   "featured": false,
-   "note": "",
-   "first_seen": "2026-12-06",
-   "kind": "临时",
-   "audience": "公众",
-   "kid_unfit": false,
-   "sessions": []
-  },
-  {
-   "title": "「返信」Hang Him to the Scales（秤上人）×二向箔 双专场",
-   "type": "演出",
-   "venue": "乐空间",
-   "district": "",
-   "start_date": "2026-12-18",
-   "end_date": "",
-   "open_ticket_time": "",
-   "price_range": "120起",
-   "kid_friendly": false,
-   "age_range": "",
-   "tags": [],
-   "official_url": "https://www.showstart.com/event/318066",
-   "featured": false,
-   "note": "",
-   "first_seen": "2026-12-09",
-   "kind": "临时",
-   "audience": "公众",
-   "kid_unfit": false,
-   "sessions": []
-  },
-  {
-   "title": "放风乐队「大家一起来放风」2026巡演 北京站",
-   "type": "演出",
-   "venue": "菇的LIVE·蘑菇洞",
-   "district": "",
-   "start_date": "2026-12-18",
-   "end_date": "",
-   "open_ticket_time": "",
-   "price_range": "68起",
-   "kid_friendly": false,
-   "age_range": "",
-   "tags": [],
-   "official_url": "https://www.showstart.com/event/317339",
-   "featured": false,
-   "note": "",
-   "first_seen": "2026-12-06",
-   "kind": "临时",
-   "audience": "公众",
-   "kid_unfit": false,
-   "sessions": []
-  },
-  {
-   "title": "北京丨12.18 琴键之间：从摇摆到放克 · 致敬爵士颤音琴先驱",
-   "type": "演出",
-   "venue": "Blue Note Beijing",
-   "district": "",
-   "start_date": "2026-12-18",
-   "end_date": "",
-   "open_ticket_time": "",
-   "price_range": "180起",
-   "kid_friendly": false,
-   "age_range": "",
-   "tags": [],
-   "official_url": "https://www.showstart.com/event/318314",
-   "featured": false,
-   "note": "",
-   "first_seen": "2026-12-11",
    "kind": "临时",
    "audience": "公众",
    "kid_unfit": false,
@@ -2452,27 +2271,6 @@
    "sessions": []
   },
   {
-   "title": "《春江花月夜》“筝鸣四季·古韵新声”---古筝专场音乐会",
-   "type": "演出",
-   "venue": "北京世纪剧院",
-   "district": "",
-   "start_date": "2026-12-19",
-   "end_date": "",
-   "open_ticket_time": "",
-   "price_range": "32起",
-   "kid_friendly": false,
-   "age_range": "",
-   "tags": [],
-   "official_url": "https://www.showstart.com/event/302652",
-   "featured": false,
-   "note": "",
-   "first_seen": "2026-12-13",
-   "kind": "临时",
-   "audience": "公众",
-   "kid_unfit": false,
-   "sessions": []
-  },
-  {
    "title": "MeloFes前夜",
    "type": "演出",
    "venue": "WeShow Live",
@@ -2488,6 +2286,27 @@
    "featured": false,
    "note": "",
    "first_seen": "2026-12-12",
+   "kind": "临时",
+   "audience": "公众",
+   "kid_unfit": false,
+   "sessions": []
+  },
+  {
+   "title": "《春江花月夜》“筝鸣四季·古韵新声”---古筝专场音乐会",
+   "type": "演出",
+   "venue": "北京世纪剧院",
+   "district": "",
+   "start_date": "2026-12-19",
+   "end_date": "",
+   "open_ticket_time": "",
+   "price_range": "32起",
+   "kid_friendly": false,
+   "age_range": "",
+   "tags": [],
+   "official_url": "https://www.showstart.com/event/302652",
+   "featured": false,
+   "note": "",
+   "first_seen": "2026-12-13",
    "kind": "临时",
    "audience": "公众",
    "kid_unfit": false,
@@ -2620,27 +2439,6 @@
    "sessions": []
   },
   {
-   "title": "《爱乐之城》经典电影原声主题音乐会",
-   "type": "演出",
-   "venue": "中华世纪坛剧场",
-   "district": "",
-   "start_date": "2026-12-19",
-   "end_date": "",
-   "open_ticket_time": "",
-   "price_range": "40起",
-   "kid_friendly": false,
-   "age_range": "",
-   "tags": [],
-   "official_url": "https://www.showstart.com/event/314990",
-   "featured": false,
-   "note": "",
-   "first_seen": "2026-12-13",
-   "kind": "临时",
-   "audience": "公众",
-   "kid_unfit": false,
-   "sessions": []
-  },
-  {
    "title": "【北京】长安大戏院12月19日《严凤英母团·天仙配 — 安庆黄梅 原味呈现》",
    "type": "演出",
    "venue": "长安大戏院",
@@ -2653,6 +2451,27 @@
    "age_range": "",
    "tags": [],
    "official_url": "https://www.showstart.com/event/303852",
+   "featured": false,
+   "note": "",
+   "first_seen": "2026-12-13",
+   "kind": "临时",
+   "audience": "公众",
+   "kid_unfit": false,
+   "sessions": []
+  },
+  {
+   "title": "《爱乐之城》经典电影原声主题音乐会",
+   "type": "演出",
+   "venue": "中华世纪坛剧场",
+   "district": "",
+   "start_date": "2026-12-19",
+   "end_date": "",
+   "open_ticket_time": "",
+   "price_range": "40起",
+   "kid_friendly": false,
+   "age_range": "",
+   "tags": [],
+   "official_url": "https://www.showstart.com/event/314990",
    "featured": false,
    "note": "",
    "first_seen": "2026-12-13",
@@ -2958,6 +2777,27 @@
    "sessions": []
   },
   {
+   "title": "三里屯经典民谣专场沉浸式演唱会 晚风赴一场民谣旧约",
+   "type": "演出",
+   "venue": "三里屯-爱乐汇艺术空间-时空剧场",
+   "district": "",
+   "start_date": "2026-12-21",
+   "end_date": "",
+   "open_ticket_time": "",
+   "price_range": "70起",
+   "kid_friendly": false,
+   "age_range": "",
+   "tags": [],
+   "official_url": "https://www.showstart.com/event/318885",
+   "featured": false,
+   "note": "",
+   "first_seen": "2026-12-18",
+   "kind": "临时",
+   "audience": "公众",
+   "kid_unfit": false,
+   "sessions": []
+  },
+  {
    "title": "【国乐有方】一阳初生·冬至音乐会",
    "type": "演出",
    "venue": "一方剧场",
@@ -3210,7 +3050,7 @@
    "sessions": []
   },
   {
-   "title": "奥斯卡金曲之夜《我心永恒》《爱乐之城》银幕经典圣诞演唱会",
+   "title": "奥斯卡金曲之夜《我心永恒》《爱乐之城》银幕经典演唱会",
    "type": "演出",
    "venue": "三里屯-爱乐汇艺术空间-时空剧场",
    "district": "",
@@ -3224,7 +3064,7 @@
    "official_url": "https://www.showstart.com/event/317269",
    "featured": false,
    "note": "",
-   "first_seen": "2026-12-14",
+   "first_seen": "2026-12-18",
    "kind": "临时",
    "audience": "公众",
    "kid_unfit": false,
@@ -3296,7 +3136,7 @@
    "sessions": []
   },
   {
-   "title": "北京丨12.24-25 BNCJO 圣诞特别专场",
+   "title": "北京丨12.24-25 BNCJO 冬日限定演出",
    "type": "演出",
    "venue": "Blue Note Beijing",
    "district": "",
@@ -3310,7 +3150,7 @@
    "official_url": "https://www.showstart.com/event/318077",
    "featured": false,
    "note": "",
-   "first_seen": "2026-12-15",
+   "first_seen": "2026-12-18",
    "kind": "临时",
    "audience": "公众",
    "kid_unfit": false,
@@ -3374,6 +3214,174 @@
    "featured": false,
    "note": "",
    "first_seen": "2026-12-17",
+   "kind": "临时",
+   "audience": "公众",
+   "kid_unfit": false,
+   "sessions": []
+  },
+  {
+   "title": "花墙FancyWall「This,That」十周年巡演 北京站",
+   "type": "演出",
+   "venue": "MAO Livehouse北京（东郎店）",
+   "district": "",
+   "start_date": "2026-12-25",
+   "end_date": "",
+   "open_ticket_time": "",
+   "price_range": "120起",
+   "kid_friendly": false,
+   "age_range": "",
+   "tags": [],
+   "official_url": "https://www.showstart.com/event/314047",
+   "featured": false,
+   "note": "",
+   "first_seen": "2026-12-18",
+   "kind": "临时",
+   "audience": "公众",
+   "kid_unfit": false,
+   "sessions": []
+  },
+  {
+   "title": "五条人 2026「县 城 记」大都会篇 北京站",
+   "type": "演出",
+   "venue": "蛙厂RMMF·北京798店",
+   "district": "",
+   "start_date": "2026-12-25",
+   "end_date": "",
+   "open_ticket_time": "",
+   "price_range": "308",
+   "kid_friendly": false,
+   "age_range": "",
+   "tags": [],
+   "official_url": "https://www.showstart.com/event/317014",
+   "featured": false,
+   "note": "",
+   "first_seen": "2026-12-18",
+   "kind": "临时",
+   "audience": "公众",
+   "kid_unfit": false,
+   "sessions": []
+  },
+  {
+   "title": "大粉乐队十五周年巡演 粉末登场·凝华 北京站",
+   "type": "演出",
+   "venue": "1919 LIVEHOUSE",
+   "district": "",
+   "start_date": "2026-12-25",
+   "end_date": "",
+   "open_ticket_time": "",
+   "price_range": "100起",
+   "kid_friendly": false,
+   "age_range": "",
+   "tags": [],
+   "official_url": "https://www.showstart.com/event/312295",
+   "featured": false,
+   "note": "",
+   "first_seen": "2026-12-18",
+   "kind": "临时",
+   "audience": "公众",
+   "kid_unfit": false,
+   "sessions": []
+  },
+  {
+   "title": "隔壁团乐队十五周年特别专场",
+   "type": "演出",
+   "venue": "MASK",
+   "district": "",
+   "start_date": "2026-12-25",
+   "end_date": "",
+   "open_ticket_time": "",
+   "price_range": "120起",
+   "kid_friendly": false,
+   "age_range": "",
+   "tags": [],
+   "official_url": "https://www.showstart.com/event/313780",
+   "featured": false,
+   "note": "",
+   "first_seen": "2026-12-18",
+   "kind": "临时",
+   "audience": "公众",
+   "kid_unfit": false,
+   "sessions": []
+  },
+  {
+   "title": "【北京】2027新年音乐会—北京站",
+   "type": "演出",
+   "venue": "北京音乐厅",
+   "district": "",
+   "start_date": "2026-12-25",
+   "end_date": "",
+   "open_ticket_time": "",
+   "price_range": "168起",
+   "kid_friendly": false,
+   "age_range": "",
+   "tags": [],
+   "official_url": "https://www.showstart.com/event/303088",
+   "featured": false,
+   "note": "",
+   "first_seen": "2026-12-18",
+   "kind": "临时",
+   "audience": "公众",
+   "kid_unfit": false,
+   "sessions": []
+  },
+  {
+   "title": "婉平国风音乐剧《双姝》｜千年万岁椒花颂声",
+   "type": "演出",
+   "venue": "天桥艺术中心-中剧场",
+   "district": "",
+   "start_date": "2026-12-25",
+   "end_date": "",
+   "open_ticket_time": "",
+   "price_range": "180起",
+   "kid_friendly": false,
+   "age_range": "",
+   "tags": [],
+   "official_url": "https://www.showstart.com/event/315599",
+   "featured": false,
+   "note": "",
+   "first_seen": "2026-12-18",
+   "kind": "临时",
+   "audience": "公众",
+   "kid_unfit": false,
+   "sessions": []
+  },
+  {
+   "title": "“叛逆的青春”经典金曲（乐队）演唱会",
+   "type": "演出",
+   "venue": "中华世纪坛剧场",
+   "district": "",
+   "start_date": "2026-12-25",
+   "end_date": "",
+   "open_ticket_time": "",
+   "price_range": "58起",
+   "kid_friendly": false,
+   "age_range": "",
+   "tags": [],
+   "official_url": "https://www.showstart.com/event/316178",
+   "featured": false,
+   "note": "",
+   "first_seen": "2026-12-18",
+   "kind": "临时",
+   "audience": "公众",
+   "kid_unfit": false,
+   "sessions": []
+  },
+  {
+   "title": "Gibson 之夜 vol.12 西游乐队×仁全道乐队×茶小姐和熊先生",
+   "type": "演出",
+   "venue": "门空间 The Door Space",
+   "district": "",
+   "start_date": "2026-12-25",
+   "end_date": "",
+   "open_ticket_time": "",
+   "price_range": "68起",
+   "kid_friendly": false,
+   "age_range": "",
+   "tags": [],
+   "official_url": "https://www.showstart.com/event/318329",
+   "featured": false,
+   "note": "",
+   "first_seen": "2026-12-18",
    "kind": "临时",
    "audience": "公众",
    "kid_unfit": false,
