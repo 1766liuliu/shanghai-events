@@ -1,41 +1,41 @@
 {
- "generatedAt": "2026-12-19 01:27 北京时间",
- "count": 206,
+ "generatedAt": "2026-12-19 12:03 北京时间",
+ "count": 203,
  "health": {
   "curated": {
    "status": "ok",
    "count": 60,
-   "last_success": "2026-12-18"
+   "last_success": "2026-12-19"
   },
   "maoyan": {
    "status": "ok",
    "count": 72,
-   "last_success": "2026-12-18"
+   "last_success": "2026-12-19"
   },
   "jufair": {
    "status": "ok",
-   "count": 127,
-   "last_success": "2026-12-18"
+   "count": 126,
+   "last_success": "2026-12-19"
   },
   "shcstheatre": {
    "status": "ok",
    "count": 7,
-   "last_success": "2026-12-18"
+   "last_success": "2026-12-19"
   },
   "jussevent": {
    "status": "ok",
    "count": 155,
-   "last_success": "2026-12-18"
+   "last_success": "2026-12-19"
   },
   "cnrelay": {
    "status": "ok",
    "count": 4,
-   "last_success": "2026-12-18"
+   "last_success": "2026-12-19"
   },
   "wenhuayun": {
    "status": "ok",
    "count": 0,
-   "last_success": "2026-12-18"
+   "last_success": "2026-12-19"
   }
  },
  "events": [
@@ -440,6 +440,11 @@
    "kid_unfit": false,
    "sessions": [],
    "programs": [
+    {
+     "t": "俄罗斯鞑靼国家模范剧院芭蕾舞剧《胡桃夹子》交响乐团现场伴奏版",
+     "d": "2026-12-24",
+     "u": "https://search.damai.cn/search.html?keyword=%E4%BF%84%E7%BD%97%E6%96%AF%E9%9E%91%E9%9D%BC%E5%9B%BD%E5%AE%B6%E6%A8%A1%E8%8C%83%E5%89%A7%E9%99%A2%E8%8A%AD%E8%95%BE%E8%88%9E%E5%89%A7%20%E8%83%A1%E6%A1%83%E5%A4%B9%E5%AD%90%20%E4%BA%A4%E5%93%8D%E4%B9%90"
+    },
     {
      "t": "维也纳春之声交响乐团新年音乐会-上海站",
      "d": "2026-12-31",
@@ -1060,13 +1065,7 @@
    "audience": "公众",
    "kid_unfit": false,
    "sessions": [],
-   "programs": [
-    {
-     "t": "江西文演·陆川导演作品 舞剧《天工开物》",
-     "d": "2027-01-29",
-     "u": "https://search.damai.cn/search.html?keyword=%E6%B1%9F%E8%A5%BF%E6%96%87%E6%BC%94%20%E9%99%86%E5%B7%9D%E5%AF%BC%E6%BC%94%E4%BD%9C%E5%93%81%20%E8%88%9E%E5%89%A7%20%E5%A4%A9%E5%B7%A5%E5%BC%80%E7%89%A9"
-    }
-   ]
+   "programs": []
   },
   {
    "title": "上海东方体育中心",
@@ -1734,7 +1733,7 @@
    "type": "演出",
    "venue": "喜剧玩家",
    "district": "",
-   "start_date": "2026-12-19",
+   "start_date": "2026-12-20",
    "end_date": "2026-12-27",
    "open_ticket_time": "",
    "price_range": "",
@@ -1746,7 +1745,7 @@
    "official_url": "https://search.damai.cn/search.html?keyword=%E4%BA%B2%E5%AD%90%E9%AD%94%E6%9C%AF%20%E6%B2%89%E6%B5%B8%E4%BA%92%E5%8A%A8%E4%B8%A8%E7%88%86%E7%AC%91%E5%96%9C%E5%89%A7%E9%AD%94%E6%9C%AF%E4%B8%A8%E6%B7%AE%E6%B5%B7%E8%B7%AF%E5%BF%85%E7%9C%8B%E4%BA%B2%E5%AD%90",
    "featured": false,
    "note": "",
-   "first_seen": "2026-12-16",
+   "first_seen": "2026-12-19",
    "kind": "临时",
    "audience": "公众",
    "kid_unfit": false,
@@ -1843,6 +1842,29 @@
    "sessions": []
   },
   {
+   "title": "儿童剧《木偶奇遇记》",
+   "type": "演出",
+   "venue": "嘉定影剧院",
+   "district": "",
+   "start_date": "2026-12-26",
+   "end_date": "",
+   "open_ticket_time": "",
+   "price_range": "",
+   "kid_friendly": true,
+   "age_range": "",
+   "tags": [
+    "亲子"
+   ],
+   "official_url": "https://search.damai.cn/search.html?keyword=%E5%84%BF%E7%AB%A5%E5%89%A7%20%E6%9C%A8%E5%81%B6%E5%A5%87%E9%81%87%E8%AE%B0",
+   "featured": false,
+   "note": "",
+   "first_seen": "2026-12-19",
+   "kind": "临时",
+   "audience": "公众",
+   "kid_unfit": false,
+   "sessions": []
+  },
+  {
    "title": "抓马亲子·圣诞音乐欢唱会《铃儿响叮当》",
    "type": "演出",
    "venue": "DramaKids抓马亲子【兰心大戏院】",
@@ -1866,12 +1888,12 @@
    "sessions": []
   },
   {
-   "title": "『元旦特惠』【静安大悦城】银河魔幻泡泡秀 ·【魔术 | 小丑 | 泡泡 | 气球秀】「银河喜剧」",
+   "title": "【火爆亲子】魔大星爆笑亲子魔术秀｜南京西路商圈｜自然博物馆旁",
    "type": "演出",
-   "venue": "银河喜剧脱口秀-静安大悦城店",
+   "venue": "魔大星亲子魔术剧场",
    "district": "",
    "start_date": "2026-12-19",
-   "end_date": "2027-01-30",
+   "end_date": "2026-12-27",
    "open_ticket_time": "",
    "price_range": "",
    "kid_friendly": true,
@@ -1879,33 +1901,10 @@
    "tags": [
     "亲子"
    ],
-   "official_url": "https://search.damai.cn/search.html?keyword=%E3%80%8E%E5%85%83%E6%97%A6%E7%89%B9%E6%83%A0%E3%80%8F%20%E9%9D%99%E5%AE%89%E5%A4%A7%E6%82%A6%E5%9F%8E%20%E9%93%B6%E6%B2%B3%E9%AD%94%E5%B9%BB%E6%B3%A1%E6%B3%A1%E7%A7%80%20%E9%AD%94%E6%9C%AF",
+   "official_url": "https://search.damai.cn/search.html?keyword=%E7%81%AB%E7%88%86%E4%BA%B2%E5%AD%90%20%E9%AD%94%E5%A4%A7%E6%98%9F%E7%88%86%E7%AC%91%E4%BA%B2%E5%AD%90%E9%AD%94%E6%9C%AF%E7%A7%80%EF%BD%9C%E5%8D%97%E4%BA%AC%E8%A5%BF%E8%B7%AF%E5%95%86%E5%9C%88%EF%BD%9C%E8%87%AA",
    "featured": false,
    "note": "",
-   "first_seen": "2026-12-16",
-   "kind": "临时",
-   "audience": "公众",
-   "kid_unfit": false,
-   "sessions": []
-  },
-  {
-   "title": "儿童剧《木偶奇遇记》",
-   "type": "演出",
-   "venue": "嘉定影剧院",
-   "district": "",
-   "start_date": "2026-12-19",
-   "end_date": "",
-   "open_ticket_time": "",
-   "price_range": "",
-   "kid_friendly": true,
-   "age_range": "",
-   "tags": [
-    "亲子"
-   ],
-   "official_url": "https://search.damai.cn/search.html?keyword=%E5%84%BF%E7%AB%A5%E5%89%A7%20%E6%9C%A8%E5%81%B6%E5%A5%87%E9%81%87%E8%AE%B0",
-   "featured": false,
-   "note": "",
-   "first_seen": "2026-12-18",
+   "first_seen": "2026-12-19",
    "kind": "临时",
    "audience": "公众",
    "kid_unfit": false,
@@ -2080,27 +2079,6 @@
    "sessions": []
   },
   {
-   "title": "《爱·永恒》理查德·克莱德曼钢琴音乐会-上海站",
-   "type": "演出",
-   "venue": "国家会展中心（上海）虹馆EH",
-   "district": "",
-   "start_date": "2027-01-01",
-   "end_date": "",
-   "open_ticket_time": "",
-   "price_range": "",
-   "kid_friendly": false,
-   "age_range": "",
-   "tags": [],
-   "official_url": "https://search.damai.cn/search.html?keyword=%E7%88%B1%20%E6%B0%B8%E6%81%92%20%E7%90%86%E6%9F%A5%E5%BE%B7%20%E5%85%8B%E8%8E%B1%E5%BE%B7%E6%9B%BC%E9%92%A2%E7%90%B4%E9%9F%B3%E4%B9%90%E4%BC%9A",
-   "featured": false,
-   "note": "",
-   "first_seen": "2026-08-02",
-   "kind": "临时",
-   "audience": "公众",
-   "kid_unfit": false,
-   "sessions": []
-  },
-  {
    "title": "张泽个人音乐会《破格6.0》",
    "type": "演出",
    "venue": "凯迪拉克-上海音乐厅",
@@ -2179,6 +2157,27 @@
    "featured": false,
    "note": "",
    "first_seen": "2026-12-05",
+   "kind": "临时",
+   "audience": "公众",
+   "kid_unfit": false,
+   "sessions": []
+  },
+  {
+   "title": "《爱·永恒》理查德·克莱德曼钢琴音乐会-上海站",
+   "type": "演出",
+   "venue": "国家会展中心（上海）虹馆EH",
+   "district": "",
+   "start_date": "2027-01-01",
+   "end_date": "",
+   "open_ticket_time": "",
+   "price_range": "",
+   "kid_friendly": false,
+   "age_range": "",
+   "tags": [],
+   "official_url": "https://search.damai.cn/search.html?keyword=%E7%88%B1%20%E6%B0%B8%E6%81%92%20%E7%90%86%E6%9F%A5%E5%BE%B7%20%E5%85%8B%E8%8E%B1%E5%BE%B7%E6%9B%BC%E9%92%A2%E7%90%B4%E9%9F%B3%E4%B9%90%E4%BC%9A",
+   "featured": false,
+   "note": "",
+   "first_seen": "2026-08-02",
    "kind": "临时",
    "audience": "公众",
    "kid_unfit": false,
@@ -2353,21 +2352,21 @@
    "sessions": []
   },
   {
-   "title": "江西文演·陆川导演作品 舞剧《天工开物》",
+   "title": "西班牙国宝级舞团 马德里弗拉门戈舞团《卡门》",
    "type": "演出",
-   "venue": "上海西岸大剧院",
+   "venue": "上海东方艺术中心",
    "district": "",
-   "start_date": "2027-01-29",
-   "end_date": "",
+   "start_date": "2026-12-31",
+   "end_date": "2027-01-03",
    "open_ticket_time": "",
    "price_range": "",
    "kid_friendly": false,
    "age_range": "",
    "tags": [],
-   "official_url": "https://search.damai.cn/search.html?keyword=%E6%B1%9F%E8%A5%BF%E6%96%87%E6%BC%94%20%E9%99%86%E5%B7%9D%E5%AF%BC%E6%BC%94%E4%BD%9C%E5%93%81%20%E8%88%9E%E5%89%A7%20%E5%A4%A9%E5%B7%A5%E5%BC%80%E7%89%A9",
+   "official_url": "https://search.damai.cn/search.html?keyword=%E8%A5%BF%E7%8F%AD%E7%89%99%E5%9B%BD%E5%AE%9D%E7%BA%A7%E8%88%9E%E5%9B%A2%20%E9%A9%AC%E5%BE%B7%E9%87%8C%E5%BC%97%E6%8B%89%E9%97%A8%E6%88%88%E8%88%9E%E5%9B%A2%20%E5%8D%A1%E9%97%A8",
    "featured": false,
    "note": "",
-   "first_seen": "2026-12-15",
+   "first_seen": "2026-08-03",
    "kind": "临时",
    "audience": "公众",
    "kid_unfit": false,
@@ -2395,21 +2394,21 @@
    "sessions": []
   },
   {
-   "title": "西班牙国宝级舞团 马德里弗拉门戈舞团《卡门》",
+   "title": "俄罗斯鞑靼国家模范剧院芭蕾舞剧《胡桃夹子》交响乐团现场伴奏版",
    "type": "演出",
    "venue": "上海东方艺术中心",
    "district": "",
-   "start_date": "2026-12-31",
-   "end_date": "2027-01-03",
+   "start_date": "2026-12-24",
+   "end_date": "",
    "open_ticket_time": "",
    "price_range": "",
    "kid_friendly": false,
    "age_range": "",
    "tags": [],
-   "official_url": "https://search.damai.cn/search.html?keyword=%E8%A5%BF%E7%8F%AD%E7%89%99%E5%9B%BD%E5%AE%9D%E7%BA%A7%E8%88%9E%E5%9B%A2%20%E9%A9%AC%E5%BE%B7%E9%87%8C%E5%BC%97%E6%8B%89%E9%97%A8%E6%88%88%E8%88%9E%E5%9B%A2%20%E5%8D%A1%E9%97%A8",
+   "official_url": "https://search.damai.cn/search.html?keyword=%E4%BF%84%E7%BD%97%E6%96%AF%E9%9E%91%E9%9D%BC%E5%9B%BD%E5%AE%B6%E6%A8%A1%E8%8C%83%E5%89%A7%E9%99%A2%E8%8A%AD%E8%95%BE%E8%88%9E%E5%89%A7%20%E8%83%A1%E6%A1%83%E5%A4%B9%E5%AD%90%20%E4%BA%A4%E5%93%8D%E4%B9%90",
    "featured": false,
    "note": "",
-   "first_seen": "2026-08-03",
+   "first_seen": "2026-08-09",
    "kind": "临时",
    "audience": "公众",
    "kid_unfit": false,
@@ -2685,92 +2684,6 @@
    "first_seen": "2026-11-13",
    "kind": "临时",
    "audience": "公众",
-   "kid_unfit": false,
-   "sessions": []
-  },
-  {
-   "title": "上海国际设计周",
-   "type": "展会",
-   "venue": "",
-   "district": "",
-   "start_date": "2026-12-18",
-   "end_date": "",
-   "open_ticket_time": "",
-   "price_range": "",
-   "kid_friendly": false,
-   "age_range": "",
-   "tags": [
-    "国际"
-   ],
-   "official_url": "https://www.jufair.com/exhibition/sidw/",
-   "featured": false,
-   "note": "",
-   "first_seen": "2026-11-13",
-   "kind": "临时",
-   "audience": "B2B",
-   "kid_unfit": false,
-   "sessions": []
-  },
-  {
-   "title": "开展时间2027.03.04-03.07举办展馆上海展览中心距离开展75天",
-   "type": "展会",
-   "venue": "展览中心",
-   "district": "",
-   "start_date": "2026-12-18",
-   "end_date": "",
-   "open_ticket_time": "",
-   "price_range": "",
-   "kid_friendly": false,
-   "age_range": "",
-   "tags": [
-    "国际"
-   ],
-   "official_url": "https://www.jufair.com/exhibition/design-shanghai/",
-   "featured": false,
-   "note": "",
-   "first_seen": "2026-12-18",
-   "kind": "临时",
-   "audience": "B2B",
-   "kid_unfit": false,
-   "sessions": [
-    "2026-12-18",
-    "2027-02-23",
-    "2027-02-25",
-    "2027-02-26",
-    "2027-03-01",
-    "2027-03-02",
-    "2027-03-03",
-    "2027-03-04",
-    "2027-03-05",
-    "2027-03-08",
-    "2027-03-10",
-    "2027-03-12",
-    "2027-03-17",
-    "2027-03-18",
-    "2027-03-22",
-    "2027-03-24"
-   ]
-  },
-  {
-   "title": "展馆3万m2·4.0万人观众·500家展商",
-   "type": "展会",
-   "venue": "",
-   "district": "",
-   "start_date": "2026-12-18",
-   "end_date": "",
-   "open_ticket_time": "",
-   "price_range": "",
-   "kid_friendly": false,
-   "age_range": "",
-   "tags": [
-    "国际"
-   ],
-   "official_url": "https://www.jufair.com/exhibition/sidw/",
-   "featured": false,
-   "note": "",
-   "first_seen": "2026-11-13",
-   "kind": "临时",
-   "audience": "B2B",
    "kid_unfit": false,
    "sessions": []
   },
@@ -3189,29 +3102,6 @@
    "sessions": []
   },
   {
-   "title": "上海国际图文快印展",
-   "type": "展会",
-   "venue": "国家会展中心",
-   "district": "",
-   "start_date": "2027-03-03",
-   "end_date": "",
-   "open_ticket_time": "",
-   "price_range": "",
-   "kid_friendly": false,
-   "age_range": "",
-   "tags": [
-    "国际"
-   ],
-   "official_url": "https://www.jufair.com/exhibition/epg-expo/",
-   "featured": false,
-   "note": "",
-   "first_seen": "2026-11-19",
-   "kind": "临时",
-   "audience": "B2B",
-   "kid_unfit": false,
-   "sessions": []
-  },
-  {
    "title": "上海紧固件专业展FES",
    "type": "展会",
    "venue": "国家会展中心",
@@ -3258,7 +3148,7 @@
    "sessions": []
   },
   {
-   "title": "上海国际印刷包装纸业精品展",
+   "title": "上海国际图文快印展",
    "type": "展会",
    "venue": "国家会展中心",
    "district": "",
@@ -3271,10 +3161,10 @@
    "tags": [
     "国际"
    ],
-   "official_url": "https://www.jufair.com/exhibition/cdptp/",
+   "official_url": "https://www.jufair.com/exhibition/epg-expo/",
    "featured": false,
    "note": "",
-   "first_seen": "2026-11-20",
+   "first_seen": "2026-11-19",
    "kind": "临时",
    "audience": "B2B",
    "kid_unfit": false,
@@ -3318,6 +3208,29 @@
     "国际"
    ],
    "official_url": "https://www.jufair.com/exhibition/appp-expo/",
+   "featured": false,
+   "note": "",
+   "first_seen": "2026-11-20",
+   "kind": "临时",
+   "audience": "B2B",
+   "kid_unfit": false,
+   "sessions": []
+  },
+  {
+   "title": "上海国际印刷包装纸业精品展",
+   "type": "展会",
+   "venue": "国家会展中心",
+   "district": "",
+   "start_date": "2027-03-03",
+   "end_date": "",
+   "open_ticket_time": "",
+   "price_range": "",
+   "kid_friendly": false,
+   "age_range": "",
+   "tags": [
+    "国际"
+   ],
+   "official_url": "https://www.jufair.com/exhibition/cdptp/",
    "featured": false,
    "note": "",
    "first_seen": "2026-11-20",
@@ -4297,29 +4210,6 @@
    "sessions": []
   },
   {
-   "title": "上海国际生活时尚内衣展览会",
-   "type": "展会",
-   "venue": "世博展览馆",
-   "district": "",
-   "start_date": "2027-03-22",
-   "end_date": "",
-   "open_ticket_time": "",
-   "price_range": "",
-   "kid_friendly": false,
-   "age_range": "",
-   "tags": [
-    "国际"
-   ],
-   "official_url": "https://www.jufair.com/exhibition/sue/",
-   "featured": false,
-   "note": "",
-   "first_seen": "2026-12-12",
-   "kind": "临时",
-   "audience": "B2B",
-   "kid_unfit": false,
-   "sessions": []
-  },
-  {
    "title": "上海国际时尚饰品及首饰展",
    "type": "展会",
    "venue": "世博展览馆",
@@ -4357,6 +4247,29 @@
     "国际"
    ],
    "official_url": "https://www.jufair.com/exhibition/19681/",
+   "featured": false,
+   "note": "",
+   "first_seen": "2026-12-12",
+   "kind": "临时",
+   "audience": "B2B",
+   "kid_unfit": false,
+   "sessions": []
+  },
+  {
+   "title": "上海国际生活时尚内衣展览会",
+   "type": "展会",
+   "venue": "世博展览馆",
+   "district": "",
+   "start_date": "2027-03-22",
+   "end_date": "",
+   "open_ticket_time": "",
+   "price_range": "",
+   "kid_friendly": false,
+   "age_range": "",
+   "tags": [
+    "国际"
+   ],
+   "official_url": "https://www.jufair.com/exhibition/sue/",
    "featured": false,
    "note": "",
    "first_seen": "2026-12-12",
@@ -4412,52 +4325,6 @@
    "sessions": []
   },
   {
-   "title": "上海国际磁性材料与应用产业链展览会",
-   "type": "展会",
-   "venue": "国家会展中心",
-   "district": "",
-   "start_date": "2027-03-24",
-   "end_date": "",
-   "open_ticket_time": "",
-   "price_range": "",
-   "kid_friendly": false,
-   "age_range": "",
-   "tags": [
-    "国际"
-   ],
-   "official_url": "https://www.jufair.com/exhibition/mmic-china/",
-   "featured": false,
-   "note": "",
-   "first_seen": "2000-01-01",
-   "kind": "临时",
-   "audience": "B2B",
-   "kid_unfit": false,
-   "sessions": []
-  },
-  {
-   "title": "展馆4.5万m2·6.5万人观众·900家展商",
-   "type": "展会",
-   "venue": "国家会展中心",
-   "district": "",
-   "start_date": "2027-03-24",
-   "end_date": "",
-   "open_ticket_time": "",
-   "price_range": "",
-   "kid_friendly": false,
-   "age_range": "",
-   "tags": [
-    "国际"
-   ],
-   "official_url": "https://www.jufair.com/exhibition/mmic-china/",
-   "featured": false,
-   "note": "",
-   "first_seen": "2026-12-12",
-   "kind": "临时",
-   "audience": "B2B",
-   "kid_unfit": false,
-   "sessions": []
-  },
-  {
    "title": "中国（上海）机器视觉展览会",
    "type": "展会",
    "venue": "新国际博览中心",
@@ -4504,29 +4371,6 @@
    "sessions": []
   },
   {
-   "title": "上海国际增材制造应用技术展览会",
-   "type": "展会",
-   "venue": "国家会展中心",
-   "district": "",
-   "start_date": "2027-03-24",
-   "end_date": "",
-   "open_ticket_time": "",
-   "price_range": "",
-   "kid_friendly": false,
-   "age_range": "",
-   "tags": [
-    "国际"
-   ],
-   "official_url": "https://www.jufair.com/exhibition/am-china/",
-   "featured": false,
-   "note": "",
-   "first_seen": "2026-06-16",
-   "kind": "临时",
-   "audience": "B2B",
-   "kid_unfit": false,
-   "sessions": []
-  },
-  {
    "title": "上海国际粉体加工与处理展览会",
    "type": "展会",
    "venue": "国家会展中心",
@@ -4550,7 +4394,7 @@
    "sessions": []
   },
   {
-   "title": "中国（上海）国际现代农业科技展览会",
+   "title": "展馆4.5万m2·6.5万人观众·900家展商",
    "type": "展会",
    "venue": "国家会展中心",
    "district": "",
@@ -4563,7 +4407,7 @@
    "tags": [
     "国际"
    ],
-   "official_url": "https://www.jufair.com/exhibition/agtech/",
+   "official_url": "https://www.jufair.com/exhibition/powdex-china/",
    "featured": false,
    "note": "",
    "first_seen": "2026-12-12",
@@ -4573,7 +4417,7 @@
    "sessions": []
   },
   {
-   "title": "热门·展馆9万m2·10.0万人观众·1500家展商",
+   "title": "上海国际增材制造应用技术展览会",
    "type": "展会",
    "venue": "国家会展中心",
    "district": "",
@@ -4586,7 +4430,122 @@
    "tags": [
     "国际"
    ],
-   "official_url": "https://www.jufair.com/exhibition/agtech/",
+   "official_url": "https://www.jufair.com/exhibition/am-china/",
+   "featured": false,
+   "note": "",
+   "first_seen": "2026-06-16",
+   "kind": "临时",
+   "audience": "B2B",
+   "kid_unfit": false,
+   "sessions": []
+  },
+  {
+   "title": "上海国际磁性材料与应用产业链展览会",
+   "type": "展会",
+   "venue": "国家会展中心",
+   "district": "",
+   "start_date": "2027-03-24",
+   "end_date": "",
+   "open_ticket_time": "",
+   "price_range": "",
+   "kid_friendly": false,
+   "age_range": "",
+   "tags": [
+    "国际"
+   ],
+   "official_url": "https://www.jufair.com/exhibition/mmic-china/",
+   "featured": false,
+   "note": "",
+   "first_seen": "2000-01-01",
+   "kind": "临时",
+   "audience": "B2B",
+   "kid_unfit": false,
+   "sessions": []
+  },
+  {
+   "title": "中国（上海）国际农用化学品展览会CAC",
+   "type": "展会",
+   "venue": "国家会展中心",
+   "district": "",
+   "start_date": "2027-03-24",
+   "end_date": "",
+   "open_ticket_time": "",
+   "price_range": "",
+   "kid_friendly": false,
+   "age_range": "",
+   "tags": [
+    "国际"
+   ],
+   "official_url": "https://www.jufair.com/exhibition/cac/",
+   "featured": false,
+   "note": "",
+   "first_seen": "2026-12-12",
+   "kind": "临时",
+   "audience": "B2B",
+   "kid_unfit": false,
+   "sessions": []
+  },
+  {
+   "title": "精选·展馆8万m2·5.5万人观众·2300家展商",
+   "type": "展会",
+   "venue": "国家会展中心",
+   "district": "",
+   "start_date": "2027-03-24",
+   "end_date": "",
+   "open_ticket_time": "",
+   "price_range": "",
+   "kid_friendly": false,
+   "age_range": "",
+   "tags": [
+    "国际"
+   ],
+   "official_url": "https://www.jufair.com/exhibition/cac/",
+   "featured": false,
+   "note": "",
+   "first_seen": "2026-12-12",
+   "kind": "临时",
+   "audience": "B2B",
+   "kid_unfit": false,
+   "sessions": []
+  },
+  {
+   "title": "中国（上海）国际植保展览会",
+   "type": "展会",
+   "venue": "国家会展中心",
+   "district": "",
+   "start_date": "2027-03-24",
+   "end_date": "",
+   "open_ticket_time": "",
+   "price_range": "",
+   "kid_friendly": false,
+   "age_range": "",
+   "tags": [
+    "国际"
+   ],
+   "official_url": "https://www.jufair.com/exhibition/cropprotection/",
+   "featured": false,
+   "note": "",
+   "first_seen": "2026-12-12",
+   "kind": "临时",
+   "audience": "B2B",
+   "kid_unfit": false,
+   "sessions": []
+  },
+  {
+   "title": "热门·展馆8万m2·10.0万人观众·1475家展商",
+   "type": "展会",
+   "venue": "国家会展中心",
+   "district": "",
+   "start_date": "2027-03-24",
+   "end_date": "",
+   "open_ticket_time": "",
+   "price_range": "",
+   "kid_friendly": false,
+   "age_range": "",
+   "tags": [
+    "国际"
+   ],
+   "official_url": "https://www.jufair.com/exhibition/cropprotection/",
    "featured": false,
    "note": "",
    "first_seen": "2026-12-12",
@@ -4642,7 +4601,7 @@
    "sessions": []
   },
   {
-   "title": "中国（上海）国际植保展览会",
+   "title": "中国（上海）国际现代农业科技展览会",
    "type": "展会",
    "venue": "国家会展中心",
    "district": "",
@@ -4655,7 +4614,7 @@
    "tags": [
     "国际"
    ],
-   "official_url": "https://www.jufair.com/exhibition/cropprotection/",
+   "official_url": "https://www.jufair.com/exhibition/agtech/",
    "featured": false,
    "note": "",
    "first_seen": "2026-12-12",
@@ -4665,7 +4624,7 @@
    "sessions": []
   },
   {
-   "title": "热门·展馆8万m2·10.0万人观众·1475家展商",
+   "title": "热门·展馆9万m2·10.0万人观众·1500家展商",
    "type": "展会",
    "venue": "国家会展中心",
    "district": "",
@@ -4678,53 +4637,7 @@
    "tags": [
     "国际"
    ],
-   "official_url": "https://www.jufair.com/exhibition/cropprotection/",
-   "featured": false,
-   "note": "",
-   "first_seen": "2026-12-12",
-   "kind": "临时",
-   "audience": "B2B",
-   "kid_unfit": false,
-   "sessions": []
-  },
-  {
-   "title": "中国（上海）国际农用化学品展览会CAC",
-   "type": "展会",
-   "venue": "国家会展中心",
-   "district": "",
-   "start_date": "2027-03-24",
-   "end_date": "",
-   "open_ticket_time": "",
-   "price_range": "",
-   "kid_friendly": false,
-   "age_range": "",
-   "tags": [
-    "国际"
-   ],
-   "official_url": "https://www.jufair.com/exhibition/cac/",
-   "featured": false,
-   "note": "",
-   "first_seen": "2026-12-12",
-   "kind": "临时",
-   "audience": "B2B",
-   "kid_unfit": false,
-   "sessions": []
-  },
-  {
-   "title": "精选·展馆8万m2·5.5万人观众·2300家展商",
-   "type": "展会",
-   "venue": "国家会展中心",
-   "district": "",
-   "start_date": "2027-03-24",
-   "end_date": "",
-   "open_ticket_time": "",
-   "price_range": "",
-   "kid_friendly": false,
-   "age_range": "",
-   "tags": [
-    "国际"
-   ],
-   "official_url": "https://www.jufair.com/exhibition/cac/",
+   "official_url": "https://www.jufair.com/exhibition/agtech/",
    "featured": false,
    "note": "",
    "first_seen": "2026-12-12",
