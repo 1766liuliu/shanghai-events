@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-20 00:57 北京时间",
- "count": 139,
+ "generatedAt": "2026-12-20 12:51 北京时间",
+ "count": 135,
  "health": {
   "curated_beijing": {
    "status": "ok",
    "count": 66,
-   "last_success": "2026-12-19"
+   "last_success": "2026-12-20"
   },
   "bendibao_beijing": {
    "status": "failed",
@@ -16,11 +16,12 @@
   "laoshechaguan": {
    "status": "ok",
    "count": 6,
-   "last_success": "2026-12-19"
+   "last_success": "2026-12-20"
   },
   "showstart_beijing": {
-   "status": "ok",
-   "count": 98,
+   "status": "degraded",
+   "count": 20,
+   "kept": 98,
    "last_success": "2026-12-19"
   }
  },
@@ -306,16 +307,6 @@
    "sessions": [],
    "programs": [
     {
-     "t": "菲莉帕·苏&史蒂文·帕斯奎尔音乐会 Phillipa Soo & Steven Pasquale Live in Con",
-     "d": "2026-12-19",
-     "u": "https://www.showstart.com/event/316981"
-    },
-    {
-     "t": "沪剧《短章边》",
-     "d": "2026-12-19",
-     "u": "https://www.showstart.com/event/312877"
-    },
-    {
      "t": "婉平国风音乐剧《双姝》｜千年万岁椒花颂声",
      "d": "2026-12-25",
      "u": "https://www.showstart.com/event/315599"
@@ -374,11 +365,6 @@
    "sessions": [],
    "programs": [
     {
-     "t": "老舍茶馆京味综艺演出《四季北京·茶》",
-     "d": "2026-12-19",
-     "u": "https://i.laoshechaguan.cn/list/101457.html"
-    },
-    {
      "t": "老舍经典话剧《茶馆》",
      "d": "2026-12-20",
      "u": "https://i.laoshechaguan.cn/list/327317671.html"
@@ -397,6 +383,11 @@
      "t": "老舍茶馆京味儿相声专场演出",
      "d": "2026-12-20",
      "u": "https://i.laoshechaguan.cn/list/421954981.html"
+    },
+    {
+     "t": "老舍茶馆京味综艺演出《四季北京·茶》",
+     "d": "2026-12-20",
+     "u": "https://i.laoshechaguan.cn/list/101457.html"
     }
    ]
   },
@@ -735,11 +726,6 @@
    "sessions": [],
    "programs": [
     {
-     "t": "丁当",
-     "d": "2026-12-19",
-     "u": "https://bj.bendibao.com/xiuxian/ych/guest.php?guest=丁当"
-    },
-    {
      "t": "张震岳",
      "d": "2026-12-31",
      "u": "https://bj.bendibao.com/xiuxian/ych/guest.php?guest=张震岳"
@@ -873,11 +859,6 @@
    "kid_unfit": false,
    "sessions": [],
    "programs": [
-    {
-     "t": "北京 | 12月 环境式悬疑戏剧《剧场怪谈·一夜一生》",
-     "d": "2026-12-19",
-     "u": "https://www.showstart.com/event/318756"
-    },
     {
      "t": "北京 | 12月 沉浸式庭审互动悬疑剧《非常嫌疑人·九龙城寨》",
      "d": "2026-12-24",
@@ -1727,27 +1708,6 @@
    "sessions": []
   },
   {
-   "title": "丁当",
-   "type": "演出",
-   "venue": "首都体育馆",
-   "district": "",
-   "start_date": "2026-12-19",
-   "end_date": "",
-   "open_ticket_time": "",
-   "price_range": "",
-   "kid_friendly": false,
-   "age_range": "",
-   "tags": [],
-   "official_url": "https://bj.bendibao.com/xiuxian/ych/guest.php?guest=丁当",
-   "featured": false,
-   "note": "",
-   "first_seen": "2026-10-06",
-   "kind": "临时",
-   "audience": "公众",
-   "kid_unfit": false,
-   "sessions": []
-  },
-  {
    "title": "张震岳",
    "type": "演出",
    "venue": "首都体育馆",
@@ -1897,27 +1857,6 @@
    "sessions": []
   },
   {
-   "title": "老舍茶馆京味综艺演出《四季北京·茶》",
-   "type": "演出",
-   "venue": "北京老舍茶馆",
-   "district": "",
-   "start_date": "2026-12-19",
-   "end_date": "",
-   "open_ticket_time": "",
-   "price_range": "171-551起",
-   "kid_friendly": false,
-   "age_range": "",
-   "tags": [],
-   "official_url": "https://i.laoshechaguan.cn/list/101457.html",
-   "featured": false,
-   "note": "",
-   "first_seen": "2026-12-19",
-   "kind": "临时",
-   "audience": "公众",
-   "kid_unfit": false,
-   "sessions": []
-  },
-  {
    "title": "北京曲艺团&老舍茶馆《鼓曲》专场",
    "type": "演出",
    "venue": "北京老舍茶馆",
@@ -1960,6 +1899,27 @@
    "sessions": []
   },
   {
+   "title": "老舍茶馆京味综艺演出《四季北京·茶》",
+   "type": "演出",
+   "venue": "北京老舍茶馆",
+   "district": "",
+   "start_date": "2026-12-20",
+   "end_date": "",
+   "open_ticket_time": "",
+   "price_range": "171-551起",
+   "kid_friendly": false,
+   "age_range": "",
+   "tags": [],
+   "official_url": "https://i.laoshechaguan.cn/list/101457.html",
+   "featured": false,
+   "note": "",
+   "first_seen": "2026-12-20",
+   "kind": "临时",
+   "audience": "公众",
+   "kid_unfit": false,
+   "sessions": []
+  },
+  {
    "title": "老舍茶馆评书专场",
    "type": "演出",
    "venue": "老舍茶馆二层艺苑厅",
@@ -1975,69 +1935,6 @@
    "featured": false,
    "note": "",
    "first_seen": "2026-12-19",
-   "kind": "临时",
-   "audience": "公众",
-   "kid_unfit": false,
-   "sessions": []
-  },
-  {
-   "title": "北京 | 12月 环境式悬疑戏剧《剧场怪谈·一夜一生》",
-   "type": "演出",
-   "venue": "繁星戏剧村壹剧场",
-   "district": "",
-   "start_date": "2026-12-19",
-   "end_date": "",
-   "open_ticket_time": "",
-   "price_range": "100起",
-   "kid_friendly": false,
-   "age_range": "",
-   "tags": [],
-   "official_url": "https://www.showstart.com/event/318756",
-   "featured": false,
-   "note": "",
-   "first_seen": "2026-12-17",
-   "kind": "临时",
-   "audience": "公众",
-   "kid_unfit": false,
-   "sessions": []
-  },
-  {
-   "title": "菲莉帕·苏&史蒂文·帕斯奎尔音乐会 Phillipa Soo & Steven Pasquale Live in Con",
-   "type": "演出",
-   "venue": "天桥艺术中心-中剧场",
-   "district": "",
-   "start_date": "2026-12-19",
-   "end_date": "",
-   "open_ticket_time": "",
-   "price_range": "180起",
-   "kid_friendly": false,
-   "age_range": "",
-   "tags": [],
-   "official_url": "https://www.showstart.com/event/316981",
-   "featured": false,
-   "note": "",
-   "first_seen": "2026-12-13",
-   "kind": "临时",
-   "audience": "公众",
-   "kid_unfit": false,
-   "sessions": []
-  },
-  {
-   "title": "沪剧《短章边》",
-   "type": "演出",
-   "venue": "北京 天桥艺术中心小剧场",
-   "district": "",
-   "start_date": "2026-12-19",
-   "end_date": "",
-   "open_ticket_time": "",
-   "price_range": "100起",
-   "kid_friendly": false,
-   "age_range": "",
-   "tags": [],
-   "official_url": "https://www.showstart.com/event/312877",
-   "featured": false,
-   "note": "",
-   "first_seen": "2026-12-13",
    "kind": "临时",
    "audience": "公众",
    "kid_unfit": false,
