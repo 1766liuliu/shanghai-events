@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23 13:52 北京时间",
+ "generatedAt": "2026-12-24 02:58 北京时间",
  "count": 139,
  "health": {
   "curated_beijing": {
@@ -20,7 +20,7 @@
   },
   "showstart_beijing": {
    "status": "ok",
-   "count": 97,
+   "count": 96,
    "last_success": "2026-12-23"
   }
  },
@@ -369,24 +369,24 @@
    "sessions": [],
    "programs": [
     {
-     "t": "老舍茶馆京味儿相声专场演出",
-     "d": "2026-12-23",
-     "u": "https://i.laoshechaguan.cn/list/421954981.html"
-    },
-    {
      "t": "老舍茶馆京味综艺演出《四季北京·茶》",
      "d": "2026-12-23",
      "u": "https://i.laoshechaguan.cn/list/101457.html"
     },
     {
      "t": "老舍茶馆 亲子皮影戏",
-     "d": "2026-12-23",
+     "d": "2026-12-24",
      "u": "https://i.laoshechaguan.cn/list/306323524.html"
     },
     {
      "t": "老舍经典话剧《茶馆》",
      "d": "2026-12-25",
      "u": "https://i.laoshechaguan.cn/list/327317671.html"
+    },
+    {
+     "t": "老舍茶馆京味儿相声专场演出",
+     "d": "2026-12-25",
+     "u": "https://i.laoshechaguan.cn/list/421954981.html"
     },
     {
      "t": "老舍茶馆评书专场",
@@ -698,6 +698,11 @@
      "t": "「再回首2.0」一人一首成名曲-致敬经典老歌演唱会",
      "d": "2026-12-26",
      "u": "https://www.showstart.com/event/315035"
+    },
+    {
+     "t": "「突然好想你」青春金曲大合唱Live演唱会 | 我们的爱·七里香·后来",
+     "d": "2026-12-27",
+     "u": "https://www.showstart.com/event/315034"
     }
    ]
   },
@@ -1169,11 +1174,6 @@
    "sessions": [],
    "programs": [
     {
-     "t": "北京丨12.23 「 冬日仙境」Viviana Zarbo：当爵士乐走进冬夜电影",
-     "d": "2026-12-23",
-     "u": "https://www.showstart.com/event/317473"
-    },
-    {
      "t": "北京丨12.24-25 BNCJO 冬日限定演出",
      "d": "2026-12-24",
      "u": "https://www.showstart.com/event/318077"
@@ -1182,6 +1182,11 @@
      "t": "北京丨12.26 弦外之音-意大利吉他演奏家D.Defranchis吉他和电子独奏会",
      "d": "2026-12-26",
      "u": "https://www.showstart.com/event/317297"
+    },
+    {
+     "t": "北京 | 12.27 牧歌·敖特根图娅长调专场新年音乐会",
+     "d": "2026-12-27",
+     "u": "https://www.showstart.com/event/316918"
     }
    ]
   },
@@ -1839,11 +1844,34 @@
    "sessions": []
   },
   {
+   "title": "老舍茶馆 亲子皮影戏",
+   "type": "演出",
+   "venue": "北京老舍茶馆",
+   "district": "",
+   "start_date": "2026-12-24",
+   "end_date": "",
+   "open_ticket_time": "",
+   "price_range": "76-95起",
+   "kid_friendly": true,
+   "age_range": "",
+   "tags": [
+    "亲子"
+   ],
+   "official_url": "https://i.laoshechaguan.cn/list/306323524.html",
+   "featured": false,
+   "note": "",
+   "first_seen": "2026-12-23",
+   "kind": "临时",
+   "audience": "公众",
+   "kid_unfit": false,
+   "sessions": []
+  },
+  {
    "title": "老舍茶馆京味儿相声专场演出",
    "type": "演出",
    "venue": "北京老舍茶馆",
    "district": "",
-   "start_date": "2026-12-23",
+   "start_date": "2026-12-25",
    "end_date": "",
    "open_ticket_time": "",
    "price_range": "114-266起",
@@ -1853,7 +1881,7 @@
    "official_url": "https://i.laoshechaguan.cn/list/421954981.html",
    "featured": false,
    "note": "",
-   "first_seen": "2026-12-22",
+   "first_seen": "2026-12-23",
    "kind": "临时",
    "audience": "公众",
    "kid_unfit": false,
@@ -1875,29 +1903,6 @@
    "featured": false,
    "note": "",
    "first_seen": "2026-12-23",
-   "kind": "临时",
-   "audience": "公众",
-   "kid_unfit": false,
-   "sessions": []
-  },
-  {
-   "title": "老舍茶馆 亲子皮影戏",
-   "type": "演出",
-   "venue": "北京老舍茶馆",
-   "district": "",
-   "start_date": "2026-12-23",
-   "end_date": "",
-   "open_ticket_time": "",
-   "price_range": "76-95起",
-   "kid_friendly": true,
-   "age_range": "",
-   "tags": [
-    "亲子"
-   ],
-   "official_url": "https://i.laoshechaguan.cn/list/306323524.html",
-   "featured": false,
-   "note": "",
-   "first_seen": "2026-12-22",
    "kind": "临时",
    "audience": "公众",
    "kid_unfit": false,
@@ -1940,69 +1945,6 @@
    "featured": false,
    "note": "",
    "first_seen": "2026-12-20",
-   "kind": "临时",
-   "audience": "公众",
-   "kid_unfit": false,
-   "sessions": []
-  },
-  {
-   "title": "杭盖乐队2026巡演 北京站",
-   "type": "演出",
-   "venue": "1919 LIVEHOUSE",
-   "district": "",
-   "start_date": "2026-12-23",
-   "end_date": "",
-   "open_ticket_time": "",
-   "price_range": "188起",
-   "kid_friendly": false,
-   "age_range": "",
-   "tags": [],
-   "official_url": "https://www.showstart.com/event/314140",
-   "featured": false,
-   "note": "",
-   "first_seen": "2026-12-13",
-   "kind": "临时",
-   "audience": "公众",
-   "kid_unfit": false,
-   "sessions": []
-  },
-  {
-   "title": "北京丨12.23 「 冬日仙境」Viviana Zarbo：当爵士乐走进冬夜电影",
-   "type": "演出",
-   "venue": "Blue Note Beijing",
-   "district": "",
-   "start_date": "2026-12-23",
-   "end_date": "",
-   "open_ticket_time": "",
-   "price_range": "220",
-   "kid_friendly": false,
-   "age_range": "",
-   "tags": [],
-   "official_url": "https://www.showstart.com/event/317473",
-   "featured": false,
-   "note": "",
-   "first_seen": "2026-12-13",
-   "kind": "临时",
-   "audience": "公众",
-   "kid_unfit": false,
-   "sessions": []
-  },
-  {
-   "title": "中国乐势力新乐队计划“远岸”音乐会",
-   "type": "演出",
-   "venue": "福浪LIVEHOUSE-浪",
-   "district": "",
-   "start_date": "2026-12-23",
-   "end_date": "",
-   "open_ticket_time": "",
-   "price_range": "89",
-   "kid_friendly": false,
-   "age_range": "",
-   "tags": [],
-   "official_url": "https://www.showstart.com/event/317432",
-   "featured": false,
-   "note": "",
-   "first_seen": "2026-12-13",
    "kind": "临时",
    "audience": "公众",
    "kid_unfit": false,
@@ -2135,27 +2077,6 @@
    "sessions": []
   },
   {
-   "title": "（限时早鸟六折特惠）2027新年交响音乐会",
-   "type": "演出",
-   "venue": "中山公园音乐堂",
-   "district": "",
-   "start_date": "2026-12-24",
-   "end_date": "",
-   "open_ticket_time": "",
-   "price_range": "108起",
-   "kid_friendly": false,
-   "age_range": "",
-   "tags": [],
-   "official_url": "https://www.showstart.com/event/299377",
-   "featured": false,
-   "note": "",
-   "first_seen": "2026-12-14",
-   "kind": "临时",
-   "audience": "公众",
-   "kid_unfit": false,
-   "sessions": []
-  },
-  {
    "title": "百老汇音乐剧明星GALA新年音乐会 北京站",
    "type": "演出",
    "venue": "国图艺术中心",
@@ -2168,6 +2089,27 @@
    "age_range": "",
    "tags": [],
    "official_url": "https://www.showstart.com/event/316699",
+   "featured": false,
+   "note": "",
+   "first_seen": "2026-12-14",
+   "kind": "临时",
+   "audience": "公众",
+   "kid_unfit": false,
+   "sessions": []
+  },
+  {
+   "title": "（限时早鸟六折特惠）2027新年交响音乐会",
+   "type": "演出",
+   "venue": "中山公园音乐堂",
+   "district": "",
+   "start_date": "2026-12-24",
+   "end_date": "",
+   "open_ticket_time": "",
+   "price_range": "108起",
+   "kid_friendly": false,
+   "age_range": "",
+   "tags": [],
+   "official_url": "https://www.showstart.com/event/299377",
    "featured": false,
    "note": "",
    "first_seen": "2026-12-14",
@@ -3312,6 +3254,69 @@
    "age_range": "",
    "tags": [],
    "official_url": "https://www.showstart.com/event/318606",
+   "featured": false,
+   "note": "",
+   "first_seen": "2026-12-23",
+   "kind": "临时",
+   "audience": "公众",
+   "kid_unfit": false,
+   "sessions": []
+  },
+  {
+   "title": "「突然好想你」青春金曲大合唱Live演唱会 | 我们的爱·七里香·后来",
+   "type": "演出",
+   "venue": "五棵松·爱乐汇艺术空间·都市剧场",
+   "district": "",
+   "start_date": "2026-12-27",
+   "end_date": "",
+   "open_ticket_time": "",
+   "price_range": "100起",
+   "kid_friendly": false,
+   "age_range": "",
+   "tags": [],
+   "official_url": "https://www.showstart.com/event/315034",
+   "featured": false,
+   "note": "",
+   "first_seen": "2026-12-21",
+   "kind": "临时",
+   "audience": "公众",
+   "kid_unfit": false,
+   "sessions": []
+  },
+  {
+   "title": "北京 | 12.27 牧歌·敖特根图娅长调专场新年音乐会",
+   "type": "演出",
+   "venue": "Blue Note Beijing",
+   "district": "",
+   "start_date": "2026-12-27",
+   "end_date": "",
+   "open_ticket_time": "",
+   "price_range": "188起",
+   "kid_friendly": false,
+   "age_range": "",
+   "tags": [],
+   "official_url": "https://www.showstart.com/event/316918",
+   "featured": false,
+   "note": "",
+   "first_seen": "2026-12-20",
+   "kind": "临时",
+   "audience": "公众",
+   "kid_unfit": false,
+   "sessions": []
+  },
+  {
+   "title": "维也纳施特劳斯之夜-2027 新年交响音乐会",
+   "type": "演出",
+   "venue": "北京中山音乐堂",
+   "district": "",
+   "start_date": "2026-12-27",
+   "end_date": "",
+   "open_ticket_time": "",
+   "price_range": "180起",
+   "kid_friendly": false,
+   "age_range": "",
+   "tags": [],
+   "official_url": "https://www.showstart.com/event/312111",
    "featured": false,
    "note": "",
    "first_seen": "2026-12-23",
