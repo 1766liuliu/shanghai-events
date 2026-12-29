@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29 14:58 北京时间",
+ "generatedAt": "2026-12-30 03:53 北京时间",
  "count": 139,
  "health": {
   "curated_beijing": {
@@ -20,7 +20,7 @@
   },
   "showstart_beijing": {
    "status": "ok",
-   "count": 95,
+   "count": 94,
    "last_success": "2026-12-29"
   }
  },
@@ -374,19 +374,19 @@
    "sessions": [],
    "programs": [
     {
-     "t": "老舍茶馆京味儿相声专场演出",
-     "d": "2026-12-29",
-     "u": "https://i.laoshechaguan.cn/list/421954981.html"
-    },
-    {
      "t": "老舍茶馆京味综艺演出《四季北京·茶》",
      "d": "2026-12-29",
      "u": "https://i.laoshechaguan.cn/list/101457.html"
     },
     {
      "t": "老舍茶馆 亲子皮影戏",
-     "d": "2026-12-29",
+     "d": "2026-12-30",
      "u": "https://i.laoshechaguan.cn/list/306323524.html"
+    },
+    {
+     "t": "老舍茶馆京味儿相声专场演出",
+     "d": "2026-12-30",
+     "u": "https://i.laoshechaguan.cn/list/421954981.html"
     },
     {
      "t": "老舍经典话剧《茶馆》",
@@ -1135,13 +1135,7 @@
    "audience": "公众",
    "kid_unfit": false,
    "sessions": [],
-   "programs": [
-    {
-     "t": "大型音乐史诗一东方红",
-     "d": "2026-12-29",
-     "u": "https://www.showstart.com/event/303156"
-    }
-   ]
+   "programs": []
   },
   {
    "title": "Blue Note Beijing",
@@ -1166,11 +1160,6 @@
    "kid_unfit": false,
    "sessions": [],
    "programs": [
-    {
-     "t": "北京丨12.29 「撤掉和声的护栏」DownBeat获奖萨克斯手 Art Baden 登台",
-     "d": "2026-12-29",
-     "u": "https://www.showstart.com/event/317956"
-    },
     {
      "t": "北京丨12.30 「 口琴的无限可能」法国爵士电声四重奏Laurent Maur Soundscape 4tet",
      "d": "2026-12-30",
@@ -1220,6 +1209,11 @@
      "t": "清音启岁——吕鑫与京中室内乐团新年音乐会",
      "d": "2027-01-02",
      "u": "https://www.showstart.com/event/316014"
+    },
+    {
+     "t": "【早鸟5折】施特劳斯圆舞曲2027交响新年音乐会-北京站",
+     "d": "2027-01-03",
+     "u": "https://www.showstart.com/event/313134"
     }
    ]
   },
@@ -1847,11 +1841,34 @@
    "sessions": []
   },
   {
+   "title": "老舍茶馆 亲子皮影戏",
+   "type": "演出",
+   "venue": "北京老舍茶馆",
+   "district": "",
+   "start_date": "2026-12-30",
+   "end_date": "",
+   "open_ticket_time": "",
+   "price_range": "76-95起",
+   "kid_friendly": true,
+   "age_range": "",
+   "tags": [
+    "亲子"
+   ],
+   "official_url": "https://i.laoshechaguan.cn/list/306323524.html",
+   "featured": false,
+   "note": "",
+   "first_seen": "2026-12-29",
+   "kind": "临时",
+   "audience": "公众",
+   "kid_unfit": false,
+   "sessions": []
+  },
+  {
    "title": "老舍茶馆京味儿相声专场演出",
    "type": "演出",
    "venue": "北京老舍茶馆",
    "district": "",
-   "start_date": "2026-12-29",
+   "start_date": "2026-12-30",
    "end_date": "",
    "open_ticket_time": "",
    "price_range": "114-266起",
@@ -1861,7 +1878,7 @@
    "official_url": "https://i.laoshechaguan.cn/list/421954981.html",
    "featured": false,
    "note": "",
-   "first_seen": "2026-12-28",
+   "first_seen": "2026-12-29",
    "kind": "临时",
    "audience": "公众",
    "kid_unfit": false,
@@ -1883,29 +1900,6 @@
    "featured": false,
    "note": "",
    "first_seen": "2026-12-29",
-   "kind": "临时",
-   "audience": "公众",
-   "kid_unfit": false,
-   "sessions": []
-  },
-  {
-   "title": "老舍茶馆 亲子皮影戏",
-   "type": "演出",
-   "venue": "北京老舍茶馆",
-   "district": "",
-   "start_date": "2026-12-29",
-   "end_date": "",
-   "open_ticket_time": "",
-   "price_range": "76-95起",
-   "kid_friendly": true,
-   "age_range": "",
-   "tags": [
-    "亲子"
-   ],
-   "official_url": "https://i.laoshechaguan.cn/list/306323524.html",
-   "featured": false,
-   "note": "",
-   "first_seen": "2026-12-28",
    "kind": "临时",
    "audience": "公众",
    "kid_unfit": false,
@@ -1954,27 +1948,6 @@
    "sessions": []
   },
   {
-   "title": "大型音乐史诗一东方红",
-   "type": "演出",
-   "venue": "中山公园音乐堂",
-   "district": "",
-   "start_date": "2026-12-29",
-   "end_date": "",
-   "open_ticket_time": "",
-   "price_range": "180起",
-   "kid_friendly": false,
-   "age_range": "",
-   "tags": [],
-   "official_url": "https://www.showstart.com/event/303156",
-   "featured": false,
-   "note": "",
-   "first_seen": "2026-12-24",
-   "kind": "临时",
-   "audience": "公众",
-   "kid_unfit": false,
-   "sessions": []
-  },
-  {
    "title": "【燃情岁末】2027北京交响新年音乐会-《喜洋洋》《春节序曲》",
    "type": "演出",
    "venue": "五棵松·爱乐汇艺术空间·都市音乐厅",
@@ -1987,48 +1960,6 @@
    "age_range": "",
    "tags": [],
    "official_url": "https://www.showstart.com/event/319090",
-   "featured": false,
-   "note": "",
-   "first_seen": "2026-12-24",
-   "kind": "临时",
-   "audience": "公众",
-   "kid_unfit": false,
-   "sessions": []
-  },
-  {
-   "title": "大型音乐史诗—东方红",
-   "type": "演出",
-   "venue": "北京中山音乐堂",
-   "district": "",
-   "start_date": "2026-12-29",
-   "end_date": "",
-   "open_ticket_time": "",
-   "price_range": "180起",
-   "kid_friendly": false,
-   "age_range": "",
-   "tags": [],
-   "official_url": "https://www.showstart.com/event/305198",
-   "featured": false,
-   "note": "",
-   "first_seen": "2026-12-24",
-   "kind": "临时",
-   "audience": "公众",
-   "kid_unfit": false,
-   "sessions": []
-  },
-  {
-   "title": "北京丨12.29 「撤掉和声的护栏」DownBeat获奖萨克斯手 Art Baden 登台",
-   "type": "演出",
-   "venue": "Blue Note Beijing",
-   "district": "",
-   "start_date": "2026-12-29",
-   "end_date": "",
-   "open_ticket_time": "",
-   "price_range": "180",
-   "kid_friendly": false,
-   "age_range": "",
-   "tags": [],
-   "official_url": "https://www.showstart.com/event/317956",
    "featured": false,
    "note": "",
    "first_seen": "2026-12-24",
@@ -2087,7 +2018,7 @@
    "start_date": "2026-12-30",
    "end_date": "",
    "open_ticket_time": "",
-   "price_range": "139.30起",
+   "price_range": "99.50起",
    "kid_friendly": false,
    "age_range": "",
    "tags": [],
@@ -2227,7 +2158,7 @@
    "sessions": []
   },
   {
-   "title": "【给未来的自己】2027跨年演唱会 &倒计时—— 此刻将来我们万岁！（北京站）",
+   "title": "【给未来的自己】2027新年演唱会，一起321，此刻将来我们万岁！（北京站）",
    "type": "演出",
    "venue": "疆进酒·OMNI SPACE（北京）",
    "district": "",
@@ -2241,7 +2172,7 @@
    "official_url": "https://www.showstart.com/event/315217",
    "featured": false,
    "note": "",
-   "first_seen": "2026-12-25",
+   "first_seen": "2026-12-29",
    "kind": "临时",
    "audience": "公众",
    "kid_unfit": false,
@@ -2416,27 +2347,6 @@
    "sessions": []
   },
   {
-   "title": "2027新年演唱会「以爱之名」·北京站",
-   "type": "演出",
-   "venue": "魅现场",
-   "district": "",
-   "start_date": "2026-12-31",
-   "end_date": "",
-   "open_ticket_time": "",
-   "price_range": "128起",
-   "kid_friendly": false,
-   "age_range": "",
-   "tags": [],
-   "official_url": "https://www.showstart.com/event/316275",
-   "featured": false,
-   "note": "",
-   "first_seen": "2026-12-27",
-   "kind": "临时",
-   "audience": "公众",
-   "kid_unfit": false,
-   "sessions": []
-  },
-  {
    "title": "大道文化出品 陈佩斯主演话剧《惊梦》",
    "type": "演出",
    "venue": "天桥艺术中心（大剧场）",
@@ -2458,6 +2368,27 @@
    "sessions": []
   },
   {
+   "title": "2027新年演唱会「以爱之名」·北京站",
+   "type": "演出",
+   "venue": "魅现场",
+   "district": "",
+   "start_date": "2026-12-31",
+   "end_date": "",
+   "open_ticket_time": "",
+   "price_range": "128起",
+   "kid_friendly": false,
+   "age_range": "",
+   "tags": [],
+   "official_url": "https://www.showstart.com/event/316275",
+   "featured": false,
+   "note": "",
+   "first_seen": "2026-12-27",
+   "kind": "临时",
+   "audience": "公众",
+   "kid_unfit": false,
+   "sessions": []
+  },
+  {
    "title": "【含跨年场】维也纳圆舞曲乐团 2027北京新年音乐会",
    "type": "演出",
    "venue": "五棵松·爱乐汇艺术空间·都市音乐厅",
@@ -2465,7 +2396,7 @@
    "start_date": "2026-12-31",
    "end_date": "",
    "open_ticket_time": "",
-   "price_range": "144起",
+   "price_range": "153起",
    "kid_friendly": false,
    "age_range": "",
    "tags": [],
@@ -2691,27 +2622,6 @@
    "sessions": []
   },
   {
-   "title": "2027跨年夜·流行金曲狂欢派对·北京",
-   "type": "演出",
-   "venue": "WeShow Live",
-   "district": "",
-   "start_date": "2026-12-31",
-   "end_date": "",
-   "open_ticket_time": "",
-   "price_range": "99起",
-   "kid_friendly": false,
-   "age_range": "",
-   "tags": [],
-   "official_url": "https://www.showstart.com/event/315584",
-   "featured": false,
-   "note": "",
-   "first_seen": "2026-12-26",
-   "kind": "临时",
-   "audience": "公众",
-   "kid_unfit": false,
-   "sessions": []
-  },
-  {
    "title": "北京丨12.31 「霓」好 2027 —— 王霓娜 Nina 新年音乐会",
    "type": "演出",
    "venue": "Blue Note Beijing",
@@ -2766,6 +2676,27 @@
    "age_range": "",
    "tags": [],
    "official_url": "https://www.showstart.com/event/317191",
+   "featured": false,
+   "note": "",
+   "first_seen": "2026-12-26",
+   "kind": "临时",
+   "audience": "公众",
+   "kid_unfit": false,
+   "sessions": []
+  },
+  {
+   "title": "2027跨年夜·流行金曲狂欢派对·北京",
+   "type": "演出",
+   "venue": "WeShow Live",
+   "district": "",
+   "start_date": "2026-12-31",
+   "end_date": "",
+   "open_ticket_time": "",
+   "price_range": "99起",
+   "kid_friendly": false,
+   "age_range": "",
+   "tags": [],
+   "official_url": "https://www.showstart.com/event/315584",
    "featured": false,
    "note": "",
    "first_seen": "2026-12-26",
@@ -3323,6 +3254,69 @@
    "featured": false,
    "note": "",
    "first_seen": "2026-12-28",
+   "kind": "临时",
+   "audience": "公众",
+   "kid_unfit": false,
+   "sessions": []
+  },
+  {
+   "title": "北京站-恒哈图乐队2026-2027巡演《美丽新世界》演唱会",
+   "type": "演出",
+   "venue": "福浪LIVEHOUSE-福",
+   "district": "",
+   "start_date": "2027-01-03",
+   "end_date": "",
+   "open_ticket_time": "",
+   "price_range": "258起",
+   "kid_friendly": false,
+   "age_range": "",
+   "tags": [],
+   "official_url": "https://www.showstart.com/event/317294",
+   "featured": false,
+   "note": "",
+   "first_seen": "2026-12-27",
+   "kind": "临时",
+   "audience": "公众",
+   "kid_unfit": false,
+   "sessions": []
+  },
+  {
+   "title": "比蜜甜-6501乐队2027巡演暨法茹克个人专辑发布 北京站",
+   "type": "演出",
+   "venue": "福浪LIVEHOUSE-浪",
+   "district": "",
+   "start_date": "2027-01-03",
+   "end_date": "",
+   "open_ticket_time": "",
+   "price_range": "100起",
+   "kid_friendly": false,
+   "age_range": "",
+   "tags": [],
+   "official_url": "https://www.showstart.com/event/318023",
+   "featured": false,
+   "note": "",
+   "first_seen": "2026-12-27",
+   "kind": "临时",
+   "audience": "公众",
+   "kid_unfit": false,
+   "sessions": []
+  },
+  {
+   "title": "【早鸟5折】施特劳斯圆舞曲2027交响新年音乐会-北京站",
+   "type": "演出",
+   "venue": "国图艺术中心",
+   "district": "",
+   "start_date": "2027-01-03",
+   "end_date": "",
+   "open_ticket_time": "",
+   "price_range": "240起",
+   "kid_friendly": false,
+   "age_range": "",
+   "tags": [],
+   "official_url": "https://www.showstart.com/event/313134",
+   "featured": false,
+   "note": "",
+   "first_seen": "2026-12-27",
    "kind": "临时",
    "audience": "公众",
    "kid_unfit": false,
